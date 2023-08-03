@@ -1,0 +1,86 @@
+{
+    "list":[
+        {
+            "_id": "AB-PRT-Bear",
+            "_tpl": "AB-PRT-Bear",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
+        },
+        {
+            "_id": "AB-PRT-RUA",
+            "_tpl": "AB-PRT-RUA",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
+        },      
+        {
+            "_id": "AB-PRT-THrd",
+            "_tpl": "AB-PRT-THrd",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
+        },
+        {
+            "_id": "AB-PRT-Alp",
+            "_tpl": "AB-PRT-Alp",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
+        },
+
+        {
+            "_id": "AB-PRT-Usec",
+            "_tpl": "AB-PRT-Usec",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
+        },
+        {
+            "_id": "AB-UN-UNPea",
+            "_tpl": "AB-UN-UNPea",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
+        },
+        {
+            "_id": "AB-PRT-Terra",
+            "_tpl": "AB-PRT-Terra",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
+        },
+        {
+            "_id": "AB-PRT-Labs",
+            "_tpl": "AB-PRT-Labs",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
+        }
+        
+    ]
+}
