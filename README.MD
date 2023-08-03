@@ -1,9 +1,7 @@
 ### Changelog
-- [x] Require AKI 3.6.0
+- [x] Require AKI 3.5.8 or AKI 3.6.0
 - [x] Initial version
-- [x] Compatible with WelcomeGifts
-- [x] Is not the final modname
-- [x] CRC Checksum and Virustotal Scans available below.
+- [x] Compatible with WelcomeGifts and BodyBlessings
 
 #### Revision 2
 - [x] Fix issue with SOF stash
