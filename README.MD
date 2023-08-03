@@ -124,11 +124,6 @@
 |                   | IFAK individual first aid kit > AFAK tactical individual   first aid kit                                 | IFAK individual first aid kit > AFAK tactical individual   first aid kit                                 |
 |                   | Esmarch tourniquet > CAT hemostatic tourniquet                                                           |                                                                                                          |
 
-#### [Virustotal Scan](https://www.virustotal.com/gui/file/fdc4165c2a81a5191b9c5868197d1507ad22f903e44bafd0ae726e35a5390409?nocache=1)
-
-#### Checksums CRC-SHA256
-Mod: `fdc4165c2a81a5191b9c5868197d1507ad22f903e44bafd0ae726e35a5390409`
-
 ### Credits
 
 Thanks to @Kronzky for the way to do this.
