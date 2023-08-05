@@ -80,6 +80,17 @@
                 "UnlimitedCount": true,
                 "StackObjectsCount": 999999
             }
+        },
+
+        {
+            "_id": "HB-CW-GPNVGB",
+            "_tpl": "HB-CW-GPNVGB",
+            "parentId": "hideout",
+            "slotId": "hideout",
+            "upd": {
+                "UnlimitedCount": true,
+                "StackObjectsCount": 999999
+            }
         }
         
     ]

@@ -23,5 +23,10 @@
     "AB-PRT-Terra Description": "From the Protective Collection, the armband for TerraGroup employees.",
     "AB-PRT-Labs Name": "Protective Laboratory Armband",
     "AB-PRT-Labs ShortName": "OpLabs",
-    "AB-PRT-Labs Description": "From the Protective collection, here is an armband for TerraGroup Labs employees, to not cover your body."
+    "AB-PRT-Labs Description": "From the Protective collection, here is an armband for TerraGroup Labs employees, to not cover your body.",
+
+    "HB-CW-GPNVGB Name": "ContractWars GPNVG-18 Night Vision goggles - Black",
+    "HB-CW-GPNVGB ShortName": "CW GPNVG-18B",
+    "HB-CW-GPNVGB Description": "Panoramic night vision goggles GPNVG-18 (Ground Panoramic Night Vision Goggle). The cardinal difference of this NVG from the others is the presence of four separate EOP, two for each eye. Two Central EOPs are directed forward, while two more are directed outward from the center. This innovative solution allowed to expand the scope of the review to 97 degrees. Also featuring a Fancy Black Coating"
+    
 }

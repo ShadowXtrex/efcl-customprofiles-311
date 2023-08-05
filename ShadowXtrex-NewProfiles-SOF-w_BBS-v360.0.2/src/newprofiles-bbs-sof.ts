@@ -1,9 +1,10 @@
+/* eslint-disable @typescript-eslint/no-unused-expressions */
 /*
  * author: ShadowXtrex,
  * Based on code of: Kronzky
- * Version: 360.0.1,
+ * Version: 360.0.2,
  * Compatible with AKI 3.6.0,
- * Date: 03/08/2023
+ * Date: 04/08/2023
 */
 
 import { DependencyContainer } from "tsyringe";
@@ -25,14 +26,16 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
 {
     private modinfo = require("../package.json");
     private logger: ILogger;
+    // eslint-disable-next-line @typescript-eslint/quotes
     private path = require('path');
+    // eslint-disable-next-line @typescript-eslint/quotes
     private modName = this.path.basename(this.path.dirname(__dirname.split('/').pop()));
 
     public preAkiLoad(container: DependencyContainer): void 
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
         this.logger.logWithColor(
-            `Loading: ${this.modinfo.author}-NewProfiles w/BodyBlessings [SOF] v${this.modinfo.version}`,
+            `Loading: ${this.modinfo.author}-NewProfiles[SOF] v${this.modinfo.version} with Mods [BodyBlessings]`,
             LogTextColor.CYAN, 
             LogBackgroundColor.BLACK
         );
@@ -49,12 +52,12 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
         const databaseImporter = container.resolve<ImporterUtil>("ImporterUtil");
         const locales = db.locales.global;
         
-        profiles["Special Operations Forces"] =
-        {
+        profiles["Special Operations Forces"] = {
             "bear": {
                 "character": {
                     "BackendCounters": {},
-                    "Bonuses": [{
+                    "Bonuses": [
+                        {
                             "templateId": "566abbc34bdc2d92178b4576",
                             "type": "StashSize"
                         },
@@ -306,7 +309,8 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                         "UpdateTime": 1608815684
                     },
                     "Hideout": {
-                        "Areas": [{
+                        "Areas": [
+                            {
                                 "active": true,
                                 "completeTime": 0,
                                 "constructing": false,
@@ -579,7 +583,8 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                     "Inventory": {
                         "equipment": "5fe49444ae6628187a2e77b8",
                         "fastPanel": {},
-                        "items": [{
+                        "items": [
+                            {
                                 "_id": "5fe49444ae6628187a2e77b8",
                                 "_tpl": "55d7217a4bdc2d86028b456d"
                             },
@@ -1161,7 +1166,7 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                                 "slotId": "hideout",
                                 "upd": {
                                     "Repairable": {
-                                        "Durability": 10,
+                                    "Durability": 10,
                                         "MaxDurability": 10
                                     }
                                 }
@@ -4319,7 +4324,8 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                         "rating": 0.2
                     },
                     "Skills": {
-                        "Common": [{
+                        "Common": [
+                            {
                                 "Id": "BotReload",
                                 "LastAccess": -2147483648,
                                 "PointsEarnedDuringSession": 0,
@@ -4644,7 +4650,8 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                                 "Progress": 0
                             }
                         ],
-                        "Mastering": [{
+                        "Mastering": [
+                            {
                                 "Id": "AK74",
                                 "Progress": 2000.0
                             },
@@ -4712,7 +4719,8 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
             "usec": {
                 "character": {
                     "BackendCounters": {},
-                    "Bonuses": [{
+                    "Bonuses": [
+                        {
                             "templateId": "566abbc34bdc2d92178b4576",
                             "type": "StashSize"
                         },
@@ -4975,7 +4983,8 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                         "UpdateTime": 1608817166
                     },
                     "Hideout": {
-                        "Areas": [{
+                        "Areas": [
+                            {
                                 "active": true,
                                 "completeTime": 0,
                                 "constructing": false,
@@ -5248,7 +5257,8 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                     "Inventory": {
                         "equipment": "5fe49a0e2694b0755a50476c",
                         "fastPanel": {},
-                        "items": [{
+                        "items": [
+                            {
                                 "_id": "5fe49a0e2694b0755a50476c",
                                 "_tpl": "55d7217a4bdc2d86028b456d"
                             },
@@ -9467,6 +9477,7 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
         const configServer = container.resolve<ConfigServer>("ConfigServer");
         const botConfig = configServer.getConfig<IBotConfig>(ConfigTypes.BOT);
         const handBook = db.templates.handbook.Items;
+        // eslint-disable-next-line @typescript-eslint/no-var-requires
         const { Resources, Blacklist } = require("./config.json");
 
         // Add mod items to their respective inventory category: Armbands.
@@ -9498,7 +9509,7 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                     "AB-PRT-Usec","AB-UN-UNPea","AB-PRT-Terra","AB-PRT-Labs"
                 )
             }
-        };
+        }
                     
         if (typeof Blacklist.Value === "boolean") 
         { 
@@ -9509,7 +9520,7 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                     "AB-PRT-Usec","AB-UN-UNPea","AB-PRT-Terra","AB-PRT-Labs"
                 )
             }
-        };
+        }
 
         if (typeof Blacklist.Value === "boolean") 
         { 
@@ -9520,7 +9531,7 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
                     "AB-PRT-Usec","AB-UN-UNPea","AB-PRT-Terra","AB-PRT-Labs"
                 )
             }
-        };    
+        }
 
         db.templates.items["AB-PRT-Bear"]._props.RepairCost = Resources.RepairCost;
         db.templates.items["AB-PRT-RUA"]._props.RepairCost = Resources.RepairCost;
@@ -9532,6 +9543,7 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
         db.templates.items["AB-PRT-Terra"]._props.RepairCost = Resources.RepairCost;
         db.templates.items["AB-PRT-Labs"]._props.RepairCost = Resources.RepairCost;
 
+        // eslint-disable-next-line no-var
         for ( var i=0; i<handBook.length; i++ )
         {
             if ( handBook[i].Id == "AB-PRT-Bear" ) { handBook[i].Price = Resources.traderPrice; }
@@ -9543,7 +9555,49 @@ class BBSOF implements IPreAkiLoadMod, IPostDBLoadMod
             if ( handBook[i].Id == "AB-UN-UNPea" ) { handBook[i].Price = Resources.traderPrice; }
             if ( handBook[i].Id == "AB-PRT-Terra" ) { handBook[i].Price = Resources.traderPrice; }
             if ( handBook[i].Id == "AB-PRT-Labs" ) { handBook[i].Price = Resources.traderPrice; }
+
+            if ( handBook[i].Id == "HB-CW-GPNVGB" ) { handBook[i].Price = Resources.traderPrice; }
         }
+
+        const fasthelmetblack = db.templates.items["5a154d5cfcdbcb001a3b00da"];
+        const fasttan = db.templates.items["5ac8d6885acfc400180ae7b0"];
+        const replica = db.templates.items["5ea05cf85ad9772e6624305d"];
+        const lshz = db.templates.items["5b432d215acfc4771e1c6624"];
+        const galvion = db.templates.items["5f60b34a41e30a4ab12a6947"];
+        const wendyblack = db.templates.items["5e00c1ad86f774747333222c"];
+        const wendytan = db.templates.items["5e01ef6886f77445f643baa4"];
+        const hjelm = db.templates.items["61bca7cda0eae612383adf57"];
+        const ratnik = db.templates.items["5a7c4850e899ef00150be885"];
+        const ratnikcover = db.templates.items["5aa7cfc0e5b5b00015693143"];
+        const mich2001 = db.templates.items["5d5e7d28a4b936645d161203"];
+        const mich2002 = db.templates.items["5d5e9c74a4b9364855191c40"];
+        const gallet = db.templates.items["5e4bfc1586f774264f7582d3"];
+        const bastion = db.templates.items["5ea17ca01412a1425304d1c0"];
+        const airframe = db.templates.items["5c17a7ed2e2216152142459c"];
+        const bnti = db.templates.items["5d6d3716a4b9361bc8618872"];
+        const mando = db.templates.items["5ea058e01dbce517f324b3e2"];
+        const bastionplate = db.templates.items["5ea18c84ecf1982c7712d9a2"];
+        const troopermsk = db.templates.items["5ea058e01dbce517f324b3e2"];
+
+        fasthelmetblack._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        fasttan._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        mich2001._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        mich2002._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        replica._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        wendyblack._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        wendytan._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        galvion._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        hjelm._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        ratnik._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        ratnikcover._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        gallet._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        bastion._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        airframe._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        lshz._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        bnti._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        mando._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        bastionplate._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        troopermsk._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
     }
 }
 

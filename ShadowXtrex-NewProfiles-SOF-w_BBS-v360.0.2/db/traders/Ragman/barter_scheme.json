@@ -1,36 +1,28 @@
 {
-    "AB-PRT-Bear": [
-        [
+    "AB-PRT-Bear": [[
             {
                 "count": 36946,
                 "_tpl": "5449016a4bdc2d6f028b456f"
             }
-        ]
-    ],
-    "AB-PRT-RUA": [
-        [
+    ]],
+    "AB-PRT-RUA": [[
             {
                 "count": 43319,
                 "_tpl": "5449016a4bdc2d6f028b456f"
             }
-        ]
-    ],
-    "AB-PRT-THrd": [
-        [
+    ]],
+    "AB-PRT-THrd": [[
             {
                 "count": 52415,
                 "_tpl": "5449016a4bdc2d6f028b456f"
             }
-        ]
-    ],
-    "AB-PRT-Alp": [
-        [
+        ]],
+    "AB-PRT-Alp": [[
             {
                 "count": 60852,
                 "_tpl": "5449016a4bdc2d6f028b456f"
             }
-        ]
-    ],
+    ]],
 
     "AB-PRT-Usec":[[
         {
@@ -53,6 +45,13 @@
     "AB-PRT-Labs":[[
         {
             "count": 60852,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+    ]],
+
+    "HB-CW-GPNVGB":[[
+        {
+            "count": 106800,
             "_tpl": "5449016a4bdc2d6f028b456f"
         }
     ]]

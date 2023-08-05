@@ -40,6 +40,12 @@
             "Id": "AB-PRT-Labs",
             "ParentId": "5b3f15d486f77432d0509248",
             "Price": 60852
+        },
+        
+        {
+            "Id": "HB-CW-GPNVGB",
+            "ParentId": "5a2c3a9486f774688b05e574",
+            "Price":  106800
         }
 
     ]
