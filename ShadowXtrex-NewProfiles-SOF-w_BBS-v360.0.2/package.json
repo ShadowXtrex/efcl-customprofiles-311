@@ -1,7 +1,7 @@
 {
-    "name": "newprofiles-bbs-sof",
+    "name": "newprofiles-sof-mod1",
     "version": "360.0.2",
-    "main": "src/newprofiles-bbs-sof.js",
+    "main": "src/newprofiles-sof-mod1.js",
     "license": "MIT",
     "author": "ShadowXtrex",
     "akiVersion": "~3.6",

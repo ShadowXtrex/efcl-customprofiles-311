@@ -1,6 +1,6 @@
 {
     "name": "newprofiles-sof",
-    "version": "360.0.1",
+    "version": "360.0.2",
     "main": "src/newprofiles-sof.js",
     "license": "MIT",
     "author": "ShadowXtrex",

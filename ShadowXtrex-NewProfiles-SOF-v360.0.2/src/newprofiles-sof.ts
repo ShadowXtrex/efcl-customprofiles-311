@@ -1,9 +1,9 @@
 /*
  * author: ShadowXtrex,
  * Based on code of: Kronzky
- * Version: 360.0.1,
+ * Version: 360.0.2,
  * Compatible with AKI 3.6.0,
- * Date: 03/08/2023
+ * Date: 05/08/2023
 */
 
 import { DependencyContainer } from "tsyringe";
@@ -12,13 +12,18 @@ import { ILogger } from "@spt-aki/models/spt/utils/ILogger";
 import { LogTextColor } from "@spt-aki/models/spt/logging/LogTextColor";
 import { LogBackgroundColor } from "@spt-aki/models/spt/logging/LogBackgroundColor";
 import { DatabaseServer } from "@spt-aki/servers/DatabaseServer";
+
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 import { ConfigServer } from "@spt-aki/servers/ConfigServer";
 
+// eslint-disable-next-line @typescript-eslint/naming-convention
 class NewProfiles_SOF implements IPostDBLoadMod 
 {
     private modinfo = require("../package.json");
     private logger: ILogger;
+    // eslint-disable-next-line @typescript-eslint/quotes
     private path = require('path');
+    // eslint-disable-next-line @typescript-eslint/quotes
     private modName = this.path.basename(this.path.dirname(__dirname.split('/').pop()));
 
     public preAkiLoad(container: DependencyContainer): void 
@@ -44,7 +49,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
             "bear": {
                 "character": {
                     "BackendCounters": {},
-                    "Bonuses": [{
+                    "Bonuses": [
+                        {
                             "templateId": "566abbc34bdc2d92178b4576",
                             "type": "StashSize"
                         },
@@ -296,7 +302,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "UpdateTime": 1608815684
                     },
                     "Hideout": {
-                        "Areas": [{
+                        "Areas": [
+                            {
                                 "active": true,
                                 "completeTime": 0,
                                 "constructing": false,
@@ -569,7 +576,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
                     "Inventory": {
                         "equipment": "5fe49444ae6628187a2e77b8",
                         "fastPanel": {},
-                        "items": [{
+                        "items": [
+                            {
                                 "_id": "5fe49444ae6628187a2e77b8",
                                 "_tpl": "55d7217a4bdc2d86028b456d"
                             },
@@ -3683,7 +3691,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                     "StackObjectsCount": 16
                                 }
                             },
-    
+
                             {
                                 "_id": "bf42e9c5e85f7a87a14370cb",
                                 "_tpl": "602a9740da11d6478d5a06dc",
@@ -4286,7 +4294,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                             },
                             {
                                 "_id": "a23d162cbccde6d806d3cfaa",
-                                "_tpl": "619bdd8886e01e16f839a99c",
+                                "_tpl": "619bdfd4c9546643a67df6fa",
                                 "parentId": "5fe49444ae6628187a2e77b8",
                                 "slotId": "ArmBand",
                                 "upd": {
@@ -4309,7 +4317,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "rating": 0.2
                     },
                     "Skills": {
-                        "Common": [{
+                        "Common": [
+                            {
                                 "Id": "BotReload",
                                 "LastAccess": -2147483648,
                                 "PointsEarnedDuringSession": 0,
@@ -4702,7 +4711,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
             "usec": {
                 "character": {
                     "BackendCounters": {},
-                    "Bonuses": [{
+                    "Bonuses": [
+                        {
                             "templateId": "566abbc34bdc2d92178b4576",
                             "type": "StashSize"
                         },
@@ -4729,15 +4739,12 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "Head": "__REPLACEME__"
                     },
                     "Encyclopedia": {
-                        "5447a9cd4bdc2dbd208b4567": false,
                         "5448bd6b4bdc2dfc2f8b4569": false,
                         "5448be9a4bdc2dfd2f8b456a": true,
                         "5448c12b4bdc2d02308b456f": false,
                         "5448fee04bdc2dbc018b4567": false,
                         "5449016a4bdc2d6f028b456f": false,
-                        "54491bb74bdc2d09088b4567": false,
                         "544a11ac4bdc2d470e8b456a": false,
-                        "544a38634bdc2d58388b4568": false,
                         "544a5caa4bdc2d1a388b4568": false,
                         "544a5cde4bdc2d39388b456b": false,
                         "544fb25a4bdc2dfb738b4567": false,
@@ -4751,17 +4758,10 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "557ff21e4bdc2d89578b4586": false,
                         "557ffd194bdc2d28148b457f": false,
                         "55801eed4bdc2d89578b4588": true,
+                        "55802d5f4bdc2dac148b458e": false,
                         "559ba5b34bdc2d1f1a8b4582": true,
-                        "55d355e64bdc2d962f8b4569": false,
-                        "55d3632e4bdc2d972f8b4569": false,
-                        "55d44fd14bdc2d962f8b456e": false,
-                        "55d459824bdc2d892f8b4573": false,
-                        "55d482194bdc2d1d4e8b456b": true,
+                        "55d480c04bdc2d1d4e8b456a": false,
                         "55d4887d4bdc2d962f8b4570": false,
-                        "55d4ae6c4bdc2d8b2f8b456e": false,
-                        "55d4af3a4bdc2d972f8b456f": false,
-                        "55d4b9964bdc2d1d4e8b456e": false,
-                        "55d5f46a4bdc2d1b198b4567": false,
                         "55d7217a4bdc2d86028b456d": false,
                         "56083e1b4bdc2dc8488b4572": true,
                         "56083eab4bdc2d26448b456a": true,
@@ -4772,36 +4772,34 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "5645bcc04bdc2d363b8b4572": false,
                         "5648a7494bdc2d9d488b4583": false,
                         "5648b0744bdc2d363b8b4578": false,
+                        "5648b1504bdc2d9d488b4584": false,
                         "5649aa744bdc2ded0b8b457e": false,
                         "5649ad3f4bdc2df8348b4585": false,
+                        "5649ade84bdc2d1b2b8b4587": false,
                         "5649af094bdc2df8348b4586": false,
                         "5649b0544bdc2d1b2b8b458a": true,
                         "5649b1c04bdc2d16268b457c": false,
-                        "5649be884bdc2d79388b4577": false,
                         "564ca99c4bdc2d16268b4589": false,
                         "567143bf4bdc2d1a0f8b4567": true,
                         "5696686a4bdc2da3298b456a": false,
                         "569668774bdc2da2298b4568": false,
-                        "56d59856d2720bd8418b456a": false,
-                        "56d59948d2720bb7418b4582": false,
                         "56d59d3ad2720bdb418b4577": false,
-                        "56d5a1f7d2720bb3418b456a": false,
-                        "56d5a2bbd2720bb8418b456a": true,
-                        "56d5a407d2720bb3418b456b": true,
-                        "56d5a661d2720bd8418b456b": false,
-                        "56d5a77ed2720b90418b4568": false,
                         "56dfef82d2720bbd668b4567": true,
+                        "56dff3afd2720bba668b4567": false,
+                        "56e294cdd2720b603a8b4575": false,
                         "56ea8222d2720b69698b4567": true,
-                        "56ea8d2fd2720b7c698b4570": false,
                         "570fd6c2d2720bc6458b457f": false,
-                        "572b7fa524597762b747ce82": false,
+                        "5710c24ad2720bc3458b45a3": false,
                         "57347d7224597744596b4e72": false,
                         "57347da92459774491567cf5": false,
                         "573718ba2459775a75491131": false,
                         "5751a25924597722c463c472": false,
                         "5755356824597772cb798962": false,
                         "5755383e24597772cb798966": false,
-                        "57c5ac0824597754771e88a9": false,
+                        "576a581d2459771e7b1bc4f1": true,
+                        "576a5ed62459771e9c2096cb": false,
+                        "576a63cd2459771e796e0e11": false,
+                        "576a7c512459771e796e0e17": true,
                         "57cd379a24597778e7682ecf": false,
                         "57dc2fa62459775949412633": false,
                         "57dc324a24597759501edc20": true,
@@ -4824,75 +4822,77 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "5894a5b586f77426d2590767": true,
                         "5894a73486f77426d259076c": true,
                         "5894a81786f77427140b8347": true,
-                        "58d3db5386f77426186285a0": false,
-                        "58dd3ad986f77403051cba8f": false,
-                        "590c5f0d86f77413997acfab": false,
+                        "590c5d4b86f774784e1b9c45": false,
                         "590c657e86f77412b013051d": true,
                         "590c661e86f7741e566b646a": false,
                         "590c678286f77426c9660122": true,
                         "590c695186f7741e566b64a2": false,
-                        "5926bb2186f7744b1c6c6e60": true,
-                        "5926c0df86f77462f647f764": true,
-                        "5926c32286f774616e42de99": true,
-                        "5926c36d86f77467a92a8629": true,
-                        "5926c3b286f774640d189b6b": true,
-                        "5926d2be86f774134d668e4e": true,
-                        "5926d3c686f77410de68ebc8": true,
-                        "5926e16e86f7742f5a0f7ecb": true,
                         "592c2d1a86f7746dbe2af32a": true,
                         "595cf16b86f77427440c32e2": true,
+                        "59984ab886f7743e98271174": true,
+                        "5998517986f7746017232f7e": false,
+                        "599851db86f77467372f0a18": false,
+                        "5998597786f77414ea6da093": false,
+                        "59985a8086f77414ec448d1a": true,
+                        "599860ac86f77436b225ed1a": false,
+                        "599860e986f7743bb57573a6": true,
                         "59bffbb386f77435b379b9c2": true,
                         "59bffc1f86f77435b128b872": true,
                         "59c6633186f7740cf0493bb9": true,
+                        "59ccd11386f77428f24a488f": true,
                         "59ccfdba86f7747f2109a587": true,
                         "59d36a0086f7747e673f3946": true,
+                        "59e770b986f7742cbd762754": false,
                         "5a0c27731526d80618476ac4": false,
-                        "5aa2a7e8e5b5b00016327c16": false,
-                        "5aa7d03ae5b5b00016327db5": false,
+                        "5aa2b87de5b5b00016327c25": false,
+                        "5aa7cfc0e5b5b00015693143": false,
                         "5aafbde786f774389d0cbc0f": false,
                         "5ab8f39486f7745cd93a1cca": false,
-                        "5ae30bad5acfc400185c2dc4": false,
-                        "5ae30db85acfc408fb139a05": false,
-                        "5ae30e795acfc408fb139a0b": false,
+                        "5ac4cd105acfc40016339859": false,
+                        "5ac50c185acfc400163398d4": false,
+                        "5ac50da15acfc4001718d287": false,
+                        "5ac72e475acfc400180ae6fe": false,
+                        "5ac7655e5acfc40016339a19": false,
                         "5af0454c86f7746bf20992e8": false,
-                        "5b44c8ea86f7742d1627baf1": false,
-                        "5bfea6e90db834001b7347f3": false,
-                        "5bfea7ad0db834001c38f1ee": false,
-                        "5bfeaa0f0db834001b734927": false,
-                        "5bfeb32b0db834001a6694d9": false,
-                        "5bfebc320db8340019668d79": false,
-                        "5bfebc5e0db834001a6694e5": false,
+                        "5b40e5e25acfc4001a599bea": false,
+                        "5b432b965acfc47a8774094e": false,
+                        "5b432d215acfc4771e1c6624": false,
+                        "5bed625c0db834001c062946": false,
+                        "5beec1bd0db834001e6006f3": false,
+                        "5beec3420db834001b095429": false,
+                        "5beec3e30db8340019619424": false,
+                        "5beec8b20db834001961942a": false,
+                        "5beec8c20db834001d2c465c": false,
+                        "5beec8ea0db834001a6f9dbf": false,
+                        "5beec91a0db834001961942d": false,
+                        "5beec9450db83400970084fd": false,
+                        "5beecbb80db834001d2c465e": false,
+                        "5beed0f50db834001c062b12": false,
+                        "5bf3f59f0db834001a6fa060": false,
+                        "5bffdc370db834001d23eca8": false,
+                        "5c0505e00db834001b735073": false,
                         "5c0e530286f7747fa1419862": false,
-                        "5c0e655586f774045612eeb2": false,
-                        "5c0e9f2c86f77432297fe0a3": false,
-                        "5c165d832e2216398b5a7e36": false,
-                        "5c18b90d2e2216152142466b": false,
-                        "5c18b9192e2216398b5a8104": false,
+                        "5c0e53c886f7747fa54205c7": false,
+                        "5c0e722886f7740458316a57": false,
                         "5c488a752e221602b412af63": false,
                         "5c48a14f2e2216152006edd7": false,
                         "5c48a2852e221602b21d5923": false,
                         "5c48a2a42e221602b66d1e07": false,
                         "5c48a2c22e221602b313fb6c": false,
-                        "5cadc190ae921500103bb3b6": false,
-                        "5cadc1c6ae9215000f2775a4": false,
-                        "5cadc2e0ae9215051e1c21e7": false,
-                        "5cadc390ae921500126a77f1": false,
-                        "5cadc431ae921500113bb8d5": false,
-                        "5cadc55cae921500103bb3be": false,
-                        "5cadd919ae921500126a77f3": false,
-                        "5cadd940ae9215051e1c2316": false,
+                        "5ca20abf86f77418567a43f2": false,
+                        "5ca20d5986f774331e7c9602": false,
                         "5d02778e86f774203e7dedbe": false,
                         "5d02797c86f774203f38e30a": false,
+                        "5d0a29fed7ad1a002769ad08": false,
+                        "5d0a3e8cd7ad1a6f6a3d35bd": false,
                         "5d1b36a186f7742523398433": false,
                         "5d1b371186f774253763a656": false,
-                        "5d2f213448f0355009199284": false,
-                        "5d403f9186f7743cac3f229b": false,
+                        "5d40407c86f774318526545a": false,
                         "5d5d85c586f774279a21cbdb": false,
                         "5d5d940f86f7742797262046": false,
                         "5d5e9c74a4b9364855191c40": false,
                         "5e2af47786f7746d404f3aaa": false,
                         "5e2af4a786f7746d3f3c3400": false,
-                        "5e4d34ca86f774264f758330": false,
                         "5e831507ea0a7c419c2f9bd9": false,
                         "5e8488fa988a8701445df1e4": false,
                         "5e870397991fd70db46995c8": false,
@@ -4902,7 +4902,6 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "5e8708d4ae379e67d22e0102": false,
                         "5e87114fe2db31558c75a120": false,
                         "5e87116b81c4ed43e83cefdd": false,
-                        "5e9dcf5986f7746c417435b3": false,
                         "5f4f9eb969cdc30ff33f09db": false
                     },
                     "Health": {
@@ -4965,7 +4964,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "UpdateTime": 1608817166
                     },
                     "Hideout": {
-                        "Areas": [{
+                        "Areas": [
+                            {
                                 "active": true,
                                 "completeTime": 0,
                                 "constructing": false,
@@ -5238,7 +5238,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
                     "Inventory": {
                         "equipment": "5fe49a0e2694b0755a50476c",
                         "fastPanel": {},
-                        "items": [{
+                        "items": [
+                            {
                                 "_id": "5fe49a0e2694b0755a50476c",
                                 "_tpl": "55d7217a4bdc2d86028b456d"
                             },
@@ -9004,7 +9005,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "rating": 0.2
                     },
                     "Skills": {
-                        "Common": [{
+                        "Common": [
+                            {
                                 "Id": "BotReload",
                                 "LastAccess": -2147483648,
                                 "PointsEarnedDuringSession": 0,
