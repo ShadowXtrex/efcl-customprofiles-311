@@ -1,0 +1,13 @@
+{
+    "Enabled": true,
+
+    "Blacklist": {
+        "_COMMENT": "Set to false to add the chance of pmc bots spawning with this items in their inventory.",
+        "Value": true
+    },
+
+    "Resources":{
+        "RepairCost": 2,
+        "traderPrice": 110000
+    }
+}
