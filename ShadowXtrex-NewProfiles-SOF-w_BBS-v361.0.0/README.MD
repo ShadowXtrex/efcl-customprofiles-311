@@ -3,7 +3,7 @@
 - [x] Compatible with WelcomeGifts
 
 ### Content
-#### Special Operations Forces - SOF Mod2 | A remake of EOD Inventory with BodyBlessings Extension and WelcomeGifts [2023] included
+#### Special Operations Forces - SOF Mod2 | A remake of EOD Inventory with BodyBlessings Extension integrated
 
 |       Category      |                                                   USEC                                                   |                                                   BEAR                                                   |
 |:-------------------:|:--------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------:|
