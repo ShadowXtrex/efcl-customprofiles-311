@@ -1,23 +1,25 @@
 ### Changelog
-- [x] Require AKI 3.6.0
-- [x] Initial version
+- [x] Require AKI 3.6.1
 - [x] Compatible with WelcomeGifts
-- [x] Is not the final modname
-- [x] CRC Checksum and Virustotal Scans available below.
-
-#### Revision 2
-- [x] Fix issue with SOF stash
 
 ### Content
+#### Special Operations Forces - SOF | A remake of EOD Inventory
 
-#### SOF - A new EOD profile what I was using from 3.5.8
-
-|                   | USEC                                                                                                     | BEAR                                                                                                     |
-|-------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| Money             | Roubles 10 000 000                                                                                       | Roubles 10 000 000                                                                                       |
-|                   | Dollar 100 000                                                                                           | Dollar 100 000                                                                                           |
+|      Category     |                                                   USEC                                                   |                                                   BEAR                                                   |
+|:-----------------:|:--------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------:|
+| Money             | Roubles 1 000 000                                                                                        | Roubles 1 000 000                                                                                        |
+|                   | Dollar 1 000                                                                                             | Dollar 1 000                                                                                             |
 | HP                | Double ( 880 Total)                                                                                      | Double ( 880 Total)                                                                                      |
-| Hideout           | Workbench Lv 3                                                                                          | Workbench Lv 3                                                                                            |
+| Skills            | Lv 25: Endurance, Strength, Vitality, Health, Metabolism,                                                | Lv 25: Endurance, Strength, Vitality, Health, Metabolism,                                                |
+|                   | Stress Resistance, Immunity, Throwables, Recoil Control,                                                 | Stress Resistance, Immunity, Throwables, Recoil Control,                                                 |
+|                   | Pistols, Revolvers, SMGs, Assault Rifles, Shotguns,                                                      | Pistols, Revolvers, SMGs, Assault Rifles, Shotguns,                                                      |
+|                   | Sniper Rilfes, LMGs, HMGs, Rocket Launchers,                                                             | Sniper Rilfes, LMGs, HMGs, Rocket Launchers,                                                             |
+|                   | Underbarrel Launchers, Melee, DMRs, Covert Movement,                                                     | Underbarrel Launchers, Melee, DMRs, Covert Movement,                                                     |
+|                   | Search, Mag Drills, Perception, Intellect, Charisma,                                                     | Search, Mag Drills, Perception, Intellect, Charisma,                                                     |
+|                   | Memory, Surgery, Aim drills, Hideout management,                                                         | Memory, Surgery, Aim drills, Hideout management,                                                         |
+|                   | Crafting, Attention                                                                                      | Crafting, Attention                                                                                      |
+|                   |                                                                                                          |                                                                                                          |
+| Hideout           | Workbench Lv 3                                                                                           | Workbench Lv 3                                                                                           |
 |                   |                                                                                                          |                                                                                                          |
 | Ammo Changes      | 9x19mm Pst gzh > 9x19mm AP   6.3                                                                         | 9x19mm Pst gzh > 9x19mm AP   6.3                                                                         |
 |                   | 12/70 7mm buckshot -> 12/70   makeshift .50 BMG slug                                                     | 12/70 7mm buckshot -> 12/70   makeshift .50 BMG slug                                                     |

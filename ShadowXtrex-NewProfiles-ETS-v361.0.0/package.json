@@ -1,6 +1,6 @@
 {
     "name": "newprofiles-ets",
-    "version": "360.0.1",
+    "version": "361.0.0",
     "main": "src/newprofiles-ets.js",
     "license": "MIT",
     "author": "ShadowXtrex",

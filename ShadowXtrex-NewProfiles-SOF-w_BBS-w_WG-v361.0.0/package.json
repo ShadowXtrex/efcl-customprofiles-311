@@ -1,7 +1,7 @@
 {
-    "name": "newprofiles-sof",
-    "version": "360.0.2",
-    "main": "src/newprofiles-sof.js",
+    "name": "newprofiles-sof-mod2",
+    "version": "361.0.0",
+    "main": "src/newprofiles-sof-mod2.js",
     "license": "MIT",
     "author": "ShadowXtrex",
     "akiVersion": "~3.6",

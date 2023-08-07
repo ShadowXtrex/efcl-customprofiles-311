@@ -1,26 +1,36 @@
 /*
  * author: ShadowXtrex,
  * Based on code of: Kronzky
- * Version: 360.0.2,
- * Compatible with AKI 3.6.0,
- * Date: 05/08/2023
+ * Version: 361.0.0,
+ * Compatible with AKI 3.6.x,
+ * Date: 06/08/2023
 */
 
 import { DependencyContainer } from "tsyringe";
+import { IPreAkiLoadMod } from "@spt-aki/models/external/IPreAkiLoadMod";
 import { IPostDBLoadMod } from "@spt-aki/models/external/IPostDBLoadMod";
 import { ILogger } from "@spt-aki/models/spt/utils/ILogger";
 import { LogTextColor } from "@spt-aki/models/spt/logging/LogTextColor";
 import { LogBackgroundColor } from "@spt-aki/models/spt/logging/LogBackgroundColor";
 import { DatabaseServer } from "@spt-aki/servers/DatabaseServer";
+import { ImporterUtil } from "@spt-aki/utils/ImporterUtil";
+import { PreAkiModLoader } from "@spt-aki/loaders/PreAkiModLoader";
+import { ConfigTypes } from "@spt-aki/models/enums/ConfigTypes";
+import { IBotConfig } from "@spt-aki/models/spt/config/IBotConfig";
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 import { ConfigServer } from "@spt-aki/servers/ConfigServer";
 
+let bbdb;
+
 // eslint-disable-next-line @typescript-eslint/naming-convention
-class NewProfiles_SOF implements IPostDBLoadMod 
+class NewProfiles_SOF_Mod1 implements IPreAkiLoadMod, IPostDBLoadMod
 {
     private modinfo = require("../package.json");
     private logger: ILogger;
+    private preAkiModLoader: PreAkiModLoader;
+    private databaseImporter: ImporterUtil;
+
     // eslint-disable-next-line @typescript-eslint/quotes
     private path = require('path');
     // eslint-disable-next-line @typescript-eslint/quotes
@@ -30,7 +40,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
         this.logger.logWithColor(
-            `Loading: ${this.modinfo.author}-NewProfiles [SOF] v${this.modinfo.version}`,
+            `Loading: ${this.modinfo.author}-NewProfiles[SOF] v${this.modinfo.version} with Mods(1) [BodyBlessings]`,
             LogTextColor.CYAN, 
             LogBackgroundColor.BLACK
         );
@@ -43,6 +53,11 @@ class NewProfiles_SOF implements IPostDBLoadMod
         this.logger = container.resolve<ILogger>("WinstonLogger");
         const db = container.resolve<DatabaseServer>("DatabaseServer").getTables();
         const profiles = db.templates.profiles;
+
+        this.preAkiModLoader = container.resolve<PreAkiModLoader>("PreAkiModLoader");
+        this.databaseImporter = container.resolve<ImporterUtil>("ImporterUtil");
+
+        const locales = db.locales.global;
         
         profiles["Special Operations Forces"] =
         {
@@ -4294,7 +4309,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                             },
                             {
                                 "_id": "a23d162cbccde6d806d3cfaa",
-                                "_tpl": "619bdfd4c9546643a67df6fa",
+                                "_tpl": "AB-PRT-Bear",
                                 "parentId": "5fe49444ae6628187a2e77b8",
                                 "slotId": "ArmBand",
                                 "upd": {
@@ -8982,7 +8997,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                             },
                             {
                                 "_id": "3a0d0653e54f0a1cac458e7d",
-                                "_tpl": "619bdfd4c9546643a67df6fa",
+                                "_tpl": "AB-PRT-Usec",
                                 "parentId": "5fe49a0e2694b0755a50476c",
                                 "slotId": "ArmBand",
                                 "upd": {
@@ -9331,7 +9346,8 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                 "Progress": 0
                             }
                         ],
-                        "Mastering": [{
+                        "Mastering": [
+                            {
                                 "Id": "AK74",
                                 "Progress": 1000.0
                             },
@@ -9397,7 +9413,216 @@ class NewProfiles_SOF implements IPostDBLoadMod
                 "weaponbuilds": {}
             }
         }
+
+        bbdb = this.databaseImporter.loadRecursive(`${this.preAkiModLoader.getModPath(this.modName)}db/`);
+
+        // eslint-disable-next-line @typescript-eslint/naming-convention
+        for (const i_item in bbdb.templates.items.templates)
+        {
+            db.templates.items[i_item] = bbdb.templates.items.templates[i_item];
+        }
+
+        // eslint-disable-next-line @typescript-eslint/naming-convention
+        for (const h_item of bbdb.templates.handbook.Items)
+        {
+            if (!db.templates.handbook.Items.find(i=>i.Id == h_item.Id))
+            {
+                db.templates.handbook.Items.push(h_item);
+            }
+        }
+
+        for (const localeID in locales)
+        {
+            for (const locale in bbdb.locales.en) 
+            {
+                locales[localeID][locale] = bbdb.locales.en[locale];
+            }
+        }
+
+        // eslint-disable-next-line @typescript-eslint/naming-convention
+        for (const p_item in bbdb.templates.prices) 
+        {
+            db.templates.prices[p_item] = bbdb.templates.prices[p_item];
+        }
+
+        for (const tradeName in db.traders)
+        {
+            // Ragman
+            if ( tradeName === "5ac3b934156ae10c4430e83c" )
+            {
+                // eslint-disable-next-line @typescript-eslint/naming-convention
+                for (const ri_item of bbdb.traders.Ragman.items.list)
+                {
+                    if (!db.traders[tradeName].assort.items.find(i=>i._id == ri_item._id))
+                    {
+                        db.traders[tradeName].assort.items.push(ri_item);
+                    }
+                }
+
+                // eslint-disable-next-line @typescript-eslint/naming-convention
+                for (const rb_item in bbdb.traders.Ragman.barter_scheme)
+                {
+                    db.traders[tradeName].assort.barter_scheme[rb_item] = bbdb.traders.Ragman.barter_scheme[rb_item];
+                }
+
+                // eslint-disable-next-line @typescript-eslint/naming-convention
+                for (const rl_item in bbdb.traders.Ragman.loyal_level_items)
+                {
+                    db.traders[tradeName].assort.loyal_level_items[rl_item] = bbdb.traders.Ragman.loyal_level_items[rl_item];
+                }
+            }
+        }
+
+        this.setConfigOptions(container);
+        this.logger.logWithColor(`[${this.modinfo.name}] Items Cached Successfully`, LogTextColor.GREEN, LogBackgroundColor.BLACK);
+    }
+
+    public setConfigOptions(container: DependencyContainer):void
+    {
+        const db = container.resolve<DatabaseServer>("DatabaseServer").getTables();
+        const configServer = container.resolve<ConfigServer>("ConfigServer");
+        const botConfig = configServer.getConfig<IBotConfig>(ConfigTypes.BOT);
+        const handBook = db.templates.handbook.Items;
+        // eslint-disable-next-line @typescript-eslint/no-var-requires, @typescript-eslint/naming-convention
+        const { Resources, Blacklist } = require("./config.json");
+
+        // Add mod items to their respective inventory category: Armbands.
+        
+        db.templates.items["55d7217a4bdc2d86028b456d"]._props.Slots[14]._props.filters[0].Filter.push("AB-PRT-Bear");
+        db.templates.items["55d7217a4bdc2d86028b456d"]._props.Slots[14]._props.filters[0].Filter.push("AB-PRT-RUA");
+        db.templates.items["55d7217a4bdc2d86028b456d"]._props.Slots[14]._props.filters[0].Filter.push("AB-PRT-THrd");
+        db.templates.items["55d7217a4bdc2d86028b456d"]._props.Slots[14]._props.filters[0].Filter.push("AB-PRT-Alp");
+        
+        db.templates.items["55d7217a4bdc2d86028b456d"]._props.Slots[14]._props.filters[0].Filter.push("AB-PRT-Usec");
+        db.templates.items["55d7217a4bdc2d86028b456d"]._props.Slots[14]._props.filters[0].Filter.push("AB-UN-UNPea");
+        db.templates.items["55d7217a4bdc2d86028b456d"]._props.Slots[14]._props.filters[0].Filter.push("AB-PRT-Terra");
+        db.templates.items["55d7217a4bdc2d86028b456d"]._props.Slots[14]._props.filters[0].Filter.push("AB-PRT-Labs");
+
+        if (typeof Resources.RepairCost === "number") 
+        { 
+            if ((Resources.RepairCost < 1) || (Resources.RepairCost > 9999999)) 
+            { 
+                Resources.RepairCost = 1000; 
+            } 
+        }
+
+        if (typeof Blacklist.Value === "boolean") 
+        { 
+            if ( Blacklist.Value ) 
+            { 
+                botConfig.pmc.vestLoot.blacklist.push("AB-PRT-Bear","AB-PRT-RUA","AB-PRT-THrd","AB-PRT-Alp","AB-PRT-Usec","AB-UN-UNPea","AB-PRT-Terra","AB-PRT-Labs","HB-CW-GPNVGB")
+            }
+        }
+                    
+        if (typeof Blacklist.Value === "boolean") 
+        { 
+            if ( Blacklist.Value ) 
+            { 
+                botConfig.pmc.pocketLoot.blacklist.push("AB-PRT-Bear","AB-PRT-RUA","AB-PRT-THrd","AB-PRT-Alp","AB-PRT-Usec","AB-UN-UNPea","AB-PRT-Terra","AB-PRT-Labs","HB-CW-GPNVGB")
+            }
+        }
+
+        if (typeof Blacklist.Value === "boolean") 
+        { 
+            if ( Blacklist.Value ) 
+            { 
+                botConfig.pmc.backpackLoot.blacklist.push("AB-PRT-Bear","AB-PRT-RUA","AB-PRT-THrd","AB-PRT-Alp","AB-PRT-Usec","AB-UN-UNPea","AB-PRT-Terra","AB-PRT-Labs","HB-CW-GPNVGB")
+            }
+        }
+
+        db.templates.items["AB-PRT-Bear"]._props.RepairCost = Resources.RepairCost;
+        db.templates.items["AB-PRT-RUA"]._props.RepairCost = Resources.RepairCost;
+        db.templates.items["AB-PRT-THrd"]._props.RepairCost = Resources.RepairCost;
+        db.templates.items["AB-PRT-Alp"]._props.RepairCost = Resources.RepairCost;
+
+        db.templates.items["AB-PRT-Usec"]._props.RepairCost = Resources.RepairCost;
+        db.templates.items["AB-UN-UNPea"]._props.RepairCost = Resources.RepairCost;
+        db.templates.items["AB-PRT-Terra"]._props.RepairCost = Resources.RepairCost;
+        db.templates.items["AB-PRT-Labs"]._props.RepairCost = Resources.RepairCost;
+
+        // eslint-disable-next-line no-var
+        for ( var i=0; i<handBook.length; i++ )
+        {
+            if ( handBook[i].Id == "AB-PRT-Bear")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+            if ( handBook[i].Id == "AB-PRT-RUA")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+            if ( handBook[i].Id == "AB-PRT-THrd")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+            if ( handBook[i].Id == "AB-PRT-Alp")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+
+            if ( handBook[i].Id == "AB-PRT-Usec")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+            if ( handBook[i].Id == "AB-UN-UNPea")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+            if ( handBook[i].Id == "AB-PRT-Terra")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+            if ( handBook[i].Id == "AB-PRT-Labs")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+
+            if ( handBook[i].Id == "HB-CW-GPNVGB")
+            { 
+                handBook[i].Price = Resources.traderPrice;
+            }
+        }
+
+        const fasthelmetblack = db.templates.items["5a154d5cfcdbcb001a3b00da"];
+        const fasttan = db.templates.items["5ac8d6885acfc400180ae7b0"];
+        const replica = db.templates.items["5ea05cf85ad9772e6624305d"];
+        const lshz = db.templates.items["5b432d215acfc4771e1c6624"];
+        const galvion = db.templates.items["5f60b34a41e30a4ab12a6947"];
+        const wendyblack = db.templates.items["5e00c1ad86f774747333222c"];
+        const wendytan = db.templates.items["5e01ef6886f77445f643baa4"];
+        const hjelm = db.templates.items["61bca7cda0eae612383adf57"];
+        const ratnik = db.templates.items["5a7c4850e899ef00150be885"];
+        const ratnikcover = db.templates.items["5aa7cfc0e5b5b00015693143"];
+        const mich2001 = db.templates.items["5d5e7d28a4b936645d161203"];
+        const mich2002 = db.templates.items["5d5e9c74a4b9364855191c40"];
+        const gallet = db.templates.items["5e4bfc1586f774264f7582d3"];
+        const bastion = db.templates.items["5ea17ca01412a1425304d1c0"];
+        const airframe = db.templates.items["5c17a7ed2e2216152142459c"];
+        const bnti = db.templates.items["5d6d3716a4b9361bc8618872"];
+        const mando = db.templates.items["5ea058e01dbce517f324b3e2"];
+        const bastionplate = db.templates.items["5ea18c84ecf1982c7712d9a2"];
+        const troopermsk = db.templates.items["5ea058e01dbce517f324b3e2"];
+
+        fasthelmetblack._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        fasttan._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        mich2001._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        mich2002._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        replica._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        wendyblack._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        wendytan._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        galvion._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        hjelm._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        ratnik._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        ratnikcover._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        gallet._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        bastion._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        airframe._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        lshz._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        bnti._props.Slots[1]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        mando._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        bastionplate._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
+        troopermsk._props.Slots[0]._props.filters[0].Filter.push("HB-CW-GPNVGB");
     }
 }
 
-module.exports = { mod: new NewProfiles_SOF }
+module.exports = { mod: new NewProfiles_SOF_Mod1 }
