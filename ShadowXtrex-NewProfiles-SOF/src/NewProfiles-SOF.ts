@@ -1,9 +1,9 @@
 /*
  * author: ShadowXtrex,
  * Based on code of: Kronzky
- * Version: 361.0.3,
- * Compatible with AKI 3.6.x,
- * Date: 19/08/2023
+ * Version: 370.1,
+ * Compatible with AKI 3.7.x,
+ * Date: 08/10/2023
 */
 
 import { DependencyContainer } from "tsyringe";
@@ -51,18 +51,22 @@ class NewProfiles_SOF implements IPostDBLoadMod
                     "BackendCounters": {},
                     "Bonuses": [
                         {
+                            "id": "64f5b9e5fa34f11b380756c0",
                             "templateId": "566abbc34bdc2d92178b4576",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c2",
                             "templateId": "5811ce572459770cba1a34ea",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c4",
                             "templateId": "5811ce662459770f6f490f32",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c6",
                             "templateId": "5811ce772459770e9e5f9532",
                             "type": "StashSize"
                         }
@@ -240,7 +244,9 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "5e8708d4ae379e67d22e0102": false,
                         "5e87114fe2db31558c75a120": false,
                         "5e87116b81c4ed43e83cefdd": false,
-                        "5f4f9eb969cdc30ff33f09db": false
+                        "5f4f9eb969cdc30ff33f09db": false,
+                        "61faa91878830f069b6b7967": false,
+                        "627a4e6b255f7527fb05a0f6": false
                     },
                     "Health": {
                         "BodyParts": {
@@ -469,16 +475,6 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                 "constructing": false,
                                 "lastRecipe": "",
                                 "level": 0,
-                                "passiveBonusesEnabled": true,
-                                "slots": [],
-                                "type": 16
-                            },
-                            {
-                                "active": true,
-                                "completeTime": 0,
-                                "constructing": false,
-                                "lastRecipe": "",
-                                "level": 0,
                                 "passiveBonusesEnabled": false,
                                 "slots": [],
                                 "type": 17
@@ -542,10 +538,31 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                 "passiveBonusesEnabled": true,
                                 "slots": [],
                                 "type": 23
+                            },
+                            {
+                                "active": true,
+                                "completeTime": 0,
+                                "constructing": false,
+                                "lastRecipe": "",
+                                "level": 0,
+                                "passiveBonusesEnabled": true,
+                                "slots": [],
+                                "type": 24
+                            },
+                            {
+                                "active": true,
+                                "completeTime": 0,
+                                "constructing": false,
+                                "lastRecipe": "",
+                                "level": 0,
+                                "passiveBonusesEnabled": true,
+                                "slots": [],
+                                "type": 25
                             }
                         ],
-                        "Improvements": {},
-                        "Production": {}
+                        "Improvement": {},
+                        "Production": {},
+                        "Seed": 222222222
                     },
                     "Info": {
                         "AccountType": 0,
@@ -559,16 +576,20 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "Level": 1,
                         "LowerNickname": "__REPLACEME__",
                         "MemberCategory": 2,
+                        "NeedWipeOptions": [],
                         "Nickname": "__REPLACEME__",
                         "NicknameChangeDate": 0,
                         "RegistrationDate": "__REPLACEME__",
                         "SavageLockTime": 0,
                         "Settings": {
+                            "AggressorBonus": 0,
                             "BotDifficulty": "easy",
                             "Experience": -1,
-                            "Role": "assault"
+                            "Role": "assault",
+                            "StandingForKill": 0
                         },
                         "Side": "Bear",
+                        "SquadInviteRestriction": false,
                         "Voice": "__REPLACEME__",
                         "lockedMoveCommands": false
                     },
@@ -576,6 +597,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                     "Inventory": {
                         "equipment": "5fe49444ae6628187a2e77b8",
                         "fastPanel": {},
+                        "hideoutAreaStashes": {},
                         "items": [
                             {
                                 "_id": "5fe49444ae6628187a2e77b8",
@@ -3691,7 +3713,6 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                     "StackObjectsCount": 16
                                 }
                             },
-
                             {
                                 "_id": "bf42e9c5e85f7a87a14370cb",
                                 "_tpl": "602a9740da11d6478d5a06dc",
@@ -4334,7 +4355,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                 "Id": "Endurance",
                                 "LastAccess": 0,
                                 "PointsEarnedDuringSession": 0,
-                                "Progress": 5090
+                                "Progress": 2500
                             },
                             {
                                 "Id": "Strength",
@@ -4646,11 +4667,11 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "Mastering": [
                             {
                                 "Id": "AK74",
-                                "Progress": 2000.0
+                                "Progress": 2000
                             },
                             {
                                 "Id": "M4",
-                                "Progress": 1000.0
+                                "Progress": 1000
                             },
                             {
                                 "Id": "MCX",
@@ -4668,35 +4689,43 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "Points": 0
                     },
                     "Stats": {
-                        "Aggressor": null,
-                        "CarriedQuestItems": [],
-                        "DamageHistory": {
-                            "BodyParts": [],
-                            "LethalDamage": null,
-                            "LethalDamagePart": "Head"
-                        },
-                        "DroppedItems": [],
-                        "ExperienceBonusMult": 0,
-                        "FoundInRaidItems": [],
-                        "LastPlayerState": null,
-                        "LastSessionDate": 0,
-                        "OverallCounters": {
-                            "Items": []
-                        },
-                        "SessionCounters": null,
-                        "SessionExperienceMult": 0,
-                        "SurvivorClass": "Unknown",
-                        "TotalInGameTime": 0,
-                        "TotalSessionExperience": 0,
-                        "Victims": []
+                        "Eft": {
+                            "Aggressor": null,
+                            "CarriedQuestItems": [],
+                            "DamageHistory": {
+                                "BodyParts": [],
+                                "LethalDamage": null,
+                                "LethalDamagePart": "Head"
+                            },
+                            "DroppedItems": [],
+                            "ExperienceBonusMult": 0,
+                            "FoundInRaidItems": [],
+                            "LastPlayerState": null,
+                            "LastSessionDate": 0,
+                            "OverallCounters": {
+                                "Items": []
+                            },
+                            "SessionCounters": {
+                                "Items": []
+                            },
+                            "SessionExperienceMult": 0,
+                            "SurvivorClass": "Unknown",
+                            "TotalInGameTime": 0,
+                            "TotalSessionExperience": 0,
+                            "Victims": []
+                        }
                     },
                     "TradersInfo": {},
+                    "UnlockedInfo": {
+                        "unlockedProductionRecipe": []
+                    },
                     "WishList": [],
                     "_id": "__REPLACEME__",
                     "aid": "__REPLACEME__",
                     "savage": "__REPLACEME__"
                 },
                 "dialogues": {},
+                "equipmentBuilds": {},
                 "suits": [
                     "5cd946231388ce000d572fe3",
                     "5cd945d71388ce000a659dfb"
@@ -4714,18 +4743,22 @@ class NewProfiles_SOF implements IPostDBLoadMod
                     "BackendCounters": {},
                     "Bonuses": [
                         {
+                            "id": "64f5b9e5fa34f11b380756c0",
                             "templateId": "566abbc34bdc2d92178b4576",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c2",
                             "templateId": "5811ce572459770cba1a34ea",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c4",
                             "templateId": "5811ce662459770f6f490f32",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c6",
                             "templateId": "5811ce772459770e9e5f9532",
                             "type": "StashSize"
                         }
@@ -4903,7 +4936,9 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "5e8708d4ae379e67d22e0102": false,
                         "5e87114fe2db31558c75a120": false,
                         "5e87116b81c4ed43e83cefdd": false,
-                        "5f4f9eb969cdc30ff33f09db": false
+                        "5f4f9eb969cdc30ff33f09db": false,
+                        "61faa91878830f069b6b7967": false,
+                        "627a4e6b255f7527fb05a0f6": false
                     },
                     "Health": {
                         "BodyParts": {
@@ -5132,16 +5167,6 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                 "constructing": false,
                                 "lastRecipe": "",
                                 "level": 0,
-                                "passiveBonusesEnabled": true,
-                                "slots": [],
-                                "type": 16
-                            },
-                            {
-                                "active": true,
-                                "completeTime": 0,
-                                "constructing": false,
-                                "lastRecipe": "",
-                                "level": 0,
                                 "passiveBonusesEnabled": false,
                                 "slots": [],
                                 "type": 17
@@ -5205,10 +5230,31 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                 "passiveBonusesEnabled": true,
                                 "slots": [],
                                 "type": 23
+                            },
+                            {
+                                "active": true,
+                                "completeTime": 0,
+                                "constructing": false,
+                                "lastRecipe": "",
+                                "level": 0,
+                                "passiveBonusesEnabled": true,
+                                "slots": [],
+                                "type": 24
+                            },
+                            {
+                                "active": true,
+                                "completeTime": 0,
+                                "constructing": false,
+                                "lastRecipe": "",
+                                "level": 0,
+                                "passiveBonusesEnabled": true,
+                                "slots": [],
+                                "type": 25
                             }
                         ],
-                        "Improvements": {},
-                        "Production": {}
+                        "Improvement": {},
+                        "Production": {},
+                        "Seed": 111111111
                     },
                     "Info": {
                         "AccountType": 0,
@@ -5222,6 +5268,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "Level": 1,
                         "LowerNickname": "__REPLACEME__",
                         "MemberCategory": 2,
+                        "NeedWipeOptions": [],
                         "Nickname": "__REPLACEME__",
                         "NicknameChangeDate": 0,
                         "RegistrationDate": "__REPLACEME__",
@@ -5232,6 +5279,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                             "Role": "assault"
                         },
                         "Side": "Usec",
+                        "SquadInviteRestriction": false,
                         "Voice": "__REPLACEME__",
                         "lockedMoveCommands": false
                     },
@@ -5239,6 +5287,7 @@ class NewProfiles_SOF implements IPostDBLoadMod
                     "Inventory": {
                         "equipment": "5fe49a0e2694b0755a50476c",
                         "fastPanel": {},
+                        "hideoutAreaStashes": {},
                         "items": [
                             {
                                 "_id": "5fe49a0e2694b0755a50476c",
@@ -9332,13 +9381,14 @@ class NewProfiles_SOF implements IPostDBLoadMod
                                 "Progress": 0
                             }
                         ],
-                        "Mastering": [{
+                        "Mastering": [
+                            {
                                 "Id": "AK74",
-                                "Progress": 1000.0
+                                "Progress": 1000
                             },
                             {
                                 "Id": "M4",
-                                "Progress": 2000.0
+                                "Progress": 2000
                             },
                             {
                                 "Id": "MCX",
@@ -9356,42 +9406,50 @@ class NewProfiles_SOF implements IPostDBLoadMod
                         "Points": 0
                     },
                     "Stats": {
-                        "Aggressor": null,
-                        "CarriedQuestItems": [],
-                        "DamageHistory": {
-                            "BodyParts": [],
-                            "LethalDamage": null,
-                            "LethalDamagePart": "Head"
-                        },
-                        "DroppedItems": [],
-                        "ExperienceBonusMult": 0,
-                        "FoundInRaidItems": [],
-                        "LastPlayerState": null,
-                        "LastSessionDate": 0,
-                        "OverallCounters": {
-                            "Items": []
-                        },
-                        "SessionCounters": null,
-                        "SessionExperienceMult": 0,
-                        "SurvivorClass": "Unknown",
-                        "TotalInGameTime": 0,
-                        "TotalSessionExperience": 0,
-                        "Victims": []
+                        "Eft": {
+                            "Aggressor": null,
+                            "CarriedQuestItems": [],
+                            "DamageHistory": {
+                                "BodyParts": [],
+                                "LethalDamage": null,
+                                "LethalDamagePart": "Head"
+                            },
+                            "DroppedItems": [],
+                            "ExperienceBonusMult": 0,
+                            "FoundInRaidItems": [],
+                            "LastPlayerState": null,
+                            "LastSessionDate": 0,
+                            "OverallCounters": {
+                                "Items": []
+                            },
+                            "SessionCounters": {
+                                "Items": []
+                            },
+                            "SessionExperienceMult": 0,
+                            "SurvivorClass": "Unknown",
+                            "TotalInGameTime": 0,
+                            "TotalSessionExperience": 0,
+                            "Victims": []
+                        }
                     },
                     "TradersInfo": {},
+                    "UnlockedInfo": {
+                        "unlockedProductionRecipe": []
+                    },
                     "WishList": [],
                     "_id": "__REPLACEME__",
                     "aid": "__REPLACEME__",
                     "savage": "__REPLACEME__"
                 },
                 "dialogues": {},
+                "equipmentBuilds": {},
                 "suits": [
                     "5cde9ec17d6c8b04723cf479",
                     "5cde9e957d6c8b0474535da7"
                 ],
                 "trader": {
                     "initialLoyaltyLevel": 1,
-                    "initialSalesSum": 2600000,
+                    "initialSalesSum": 0,
                     "initialStanding": 0.2,
                     "jaegerUnlocked": false
                 },
