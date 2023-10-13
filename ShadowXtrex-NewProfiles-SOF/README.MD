@@ -1,6 +1,5 @@
 ### Changelog
-- [x] Require AKI 3.6.1
-- [x] Compatible with WelcomeGifts
+- [x] Require AKI 3.7.0
 
 ### Content
 #### Special Operations Forces - SOF | A remake of EOD Inventory
