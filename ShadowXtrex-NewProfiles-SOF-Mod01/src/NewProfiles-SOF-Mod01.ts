@@ -1,9 +1,9 @@
 /*
  * author: ShadowXtrex,
  * Based on code of: Kronzky
- * Version: 361.0.3,
- * Compatible with AKI 3.6.x,
- * Date: 19/08/2023
+ * Version: 371.0.1,
+ * Compatible with AKI 3.7.x,
+ * Date: 16/10/2023
 */
 
 import { DependencyContainer } from "tsyringe";
@@ -17,7 +17,7 @@ import { DatabaseServer } from "@spt-aki/servers/DatabaseServer";
 import { ConfigServer } from "@spt-aki/servers/ConfigServer";
 
 // eslint-disable-next-line @typescript-eslint/naming-convention
-class NewProfiles_SOF_Mod01 implements IPostDBLoadMod 
+class NewProfiles_SOF implements IPostDBLoadMod 
 {
     private modinfo = require("../package.json");
     private logger: ILogger;
@@ -30,7 +30,7 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
         this.logger.logWithColor(
-            `Loading: ${this.modinfo.author}-NewProfiles [SOF] v${this.modinfo.version} - MOD01 [DoubleHP]`,
+            `Loading: ${this.modinfo.author}-NewProfiles [SOF] v${this.modinfo.version} Mod-01 {WelcomeGifts}`,
             LogTextColor.CYAN, 
             LogBackgroundColor.BLACK
         );
@@ -44,25 +44,29 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
         const db = container.resolve<DatabaseServer>("DatabaseServer").getTables();
         const profiles = db.templates.profiles;
         
-        profiles["Special Operations Forces"] =
+        profiles["[Mod01]Special Operations Forces"] =
         {
             "bear": {
                 "character": {
                     "BackendCounters": {},
                     "Bonuses": [
                         {
+                            "id": "64f5b9e5fa34f11b380756c0",
                             "templateId": "566abbc34bdc2d92178b4576",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c2",
                             "templateId": "5811ce572459770cba1a34ea",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c4",
                             "templateId": "5811ce662459770f6f490f32",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c6",
                             "templateId": "5811ce772459770e9e5f9532",
                             "type": "StashSize"
                         }
@@ -240,50 +244,52 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                         "5e8708d4ae379e67d22e0102": false,
                         "5e87114fe2db31558c75a120": false,
                         "5e87116b81c4ed43e83cefdd": false,
-                        "5f4f9eb969cdc30ff33f09db": false
+                        "5f4f9eb969cdc30ff33f09db": false,
+                        "61faa91878830f069b6b7967": false,
+                        "627a4e6b255f7527fb05a0f6": false
                     },
                     "Health": {
                         "BodyParts": {
                             "Chest": {
                                 "Health": {
-                                    "Current": 170,
-                                    "Maximum": 170
+                                    "Current": 85,
+                                    "Maximum": 85
                                 }
                             },
                             "Head": {
                                 "Health": {
-                                    "Current": 70,
-                                    "Maximum": 70
+                                    "Current": 35,
+                                    "Maximum": 35
                                 }
                             },
                             "LeftArm": {
                                 "Health": {
-                                    "Current": 120,
-                                    "Maximum": 120
+                                    "Current": 60,
+                                    "Maximum": 60
                                 }
                             },
                             "LeftLeg": {
                                 "Health": {
-                                    "Current": 130,
-                                    "Maximum": 130
+                                    "Current": 65,
+                                    "Maximum": 65
                                 }
                             },
                             "RightArm": {
                                 "Health": {
-                                    "Current": 120,
-                                    "Maximum": 120
+                                    "Current": 60,
+                                    "Maximum": 60
                                 }
                             },
                             "RightLeg": {
                                 "Health": {
-                                    "Current": 130,
-                                    "Maximum": 130
+                                    "Current": 65,
+                                    "Maximum": 65
                                 }
                             },
                             "Stomach": {
                                 "Health": {
-                                    "Current": 140,
-                                    "Maximum": 140
+                                    "Current": 70,
+                                    "Maximum": 70
                                 }
                             }
                         },
@@ -469,16 +475,6 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "constructing": false,
                                 "lastRecipe": "",
                                 "level": 0,
-                                "passiveBonusesEnabled": true,
-                                "slots": [],
-                                "type": 16
-                            },
-                            {
-                                "active": true,
-                                "completeTime": 0,
-                                "constructing": false,
-                                "lastRecipe": "",
-                                "level": 0,
                                 "passiveBonusesEnabled": false,
                                 "slots": [],
                                 "type": 17
@@ -542,10 +538,31 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "passiveBonusesEnabled": true,
                                 "slots": [],
                                 "type": 23
+                            },
+                            {
+                                "active": true,
+                                "completeTime": 0,
+                                "constructing": false,
+                                "lastRecipe": "",
+                                "level": 0,
+                                "passiveBonusesEnabled": true,
+                                "slots": [],
+                                "type": 24
+                            },
+                            {
+                                "active": true,
+                                "completeTime": 0,
+                                "constructing": false,
+                                "lastRecipe": "",
+                                "level": 0,
+                                "passiveBonusesEnabled": true,
+                                "slots": [],
+                                "type": 25
                             }
                         ],
-                        "Improvements": {},
-                        "Production": {}
+                        "Improvement": {},
+                        "Production": {},
+                        "Seed": 222222222
                     },
                     "Info": {
                         "AccountType": 0,
@@ -559,16 +576,20 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                         "Level": 1,
                         "LowerNickname": "__REPLACEME__",
                         "MemberCategory": 2,
+                        "NeedWipeOptions": [],
                         "Nickname": "__REPLACEME__",
                         "NicknameChangeDate": 0,
                         "RegistrationDate": "__REPLACEME__",
                         "SavageLockTime": 0,
                         "Settings": {
+                            "AggressorBonus": 0,
                             "BotDifficulty": "easy",
                             "Experience": -1,
-                            "Role": "assault"
+                            "Role": "assault",
+                            "StandingForKill": 0
                         },
                         "Side": "Bear",
+                        "SquadInviteRestriction": false,
                         "Voice": "__REPLACEME__",
                         "lockedMoveCommands": false
                     },
@@ -576,6 +597,7 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                     "Inventory": {
                         "equipment": "5fe49444ae6628187a2e77b8",
                         "fastPanel": {},
+                        "hideoutAreaStashes": {},
                         "items": [
                             {
                                 "_id": "5fe49444ae6628187a2e77b8",
@@ -600,6 +622,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 }
                             },
                             {
+                                "_id": "6b0df767656631d79447ccd0",
+                                "_tpl": "6130ca3fd92c473c77020dbd",
+                                "parentId": "a797e819df958aad39cdbd3c",
+                                "slotId": "mod_charge",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "43e3a7bd752424eaa0c800e0",
                                 "_tpl": "59c6633186f7740cf0493bb9",
                                 "parentId": "a797e819df958aad39cdbd3c",
@@ -610,6 +641,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "_tpl": "5cf4e3f3d7f00c06595bc7f0",
                                 "parentId": "43e3a7bd752424eaa0c800e0",
                                 "slotId": "mod_handguard"
+                            },
+                            {
+                                "_id": "953f69ab28a149e09b57d672",
+                                "_tpl": "5c1bc5af2e221602b412949b",
+                                "parentId": "1cdd4c79345d24be45ae4e5f",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
                             },
                             {
                                 "_id": "a20279119c4931eceb8a097e",
@@ -2366,29 +2406,6 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 }
                             },
                             {
-                                "_id": "f5de5b058e07bcacee8c97d0",
-                                "_tpl": "5b2389515acfc4771e1be0c0",
-                                "parentId": "60c86df7ed1a4e3ce394a0f6",
-                                "slotId": "mod_scope"
-                            },
-                            {
-                                "_id": "397548000c256475a0813829",
-                                "_tpl": "5b3b99475acfc432ff4dcbee",
-                                "parentId": "f5de5b058e07bcacee8c97d0",
-                                "slotId": "mod_scope_000",
-                                "upd": {
-                                    "Sight": {
-                                        "ScopesCurrentCalibPointIndexes": [
-                                            0
-                                        ],
-                                        "ScopesSelectedModes": [
-                                            0
-                                        ],
-                                        "SelectedScope": 0
-                                    }
-                                }
-                            },
-                            {
                                 "_id": "612d78111fdcbf34bd2d7b28",
                                 "_tpl": "5e32f56fcb6d5863cc5e5ee4",
                                 "location": {
@@ -3423,8 +3440,8 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "upd": {
                                     "StackObjectsCount": 1,
                                     "Repairable": {
-                                        "Durability": 66,
-                                        "MaxDurability": 98
+                                        "Durability": 100,
+                                        "MaxDurability": 100
                                     },
                                     "FireMode": {
                                         "FireMode": "single"
@@ -3526,6 +3543,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 }
                             },
                             {
+                                "_id": "21196bac2ed56b4277cbe14b",
+                                "_tpl": "6130ca3fd92c473c77020dbd",
+                                "parentId": "aee2db2a5b61e09942c5b7d7",
+                                "slotId": "mod_charge",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "e73fe8ced9426d992f6bb3c0",
                                 "_tpl": "5649ae4a4bdc2d1b2b8b4588",
                                 "parentId": "aee2db2a5b61e09942c5b7d7",
@@ -3600,6 +3626,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "slotId": "mod_handguard"
                             },
                             {
+                                "_id": "3bc8147e54882de4699d7a91",
+                                "_tpl": "5c1bc4812e22164bef5cfde7",
+                                "parentId": "6ae2eff0b14c553cdaf9c4be",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "90ae4e4bb3246802b5934c64",
                                 "_tpl": "602a9740da11d6478d5a06dc",
                                 "parentId": "5fe49444ae6628187a2e78b8",
@@ -3613,8 +3648,8 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "upd": {
                                     "StackObjectsCount": 1,
                                     "Repairable": {
-                                        "Durability": 88,
-                                        "MaxDurability": 88
+                                        "Durability": 100,
+                                        "MaxDurability": 100
                                     },
                                     "FireMode": {
                                         "FireMode": "single"
@@ -3691,7 +3726,6 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                     "StackObjectsCount": 16
                                 }
                             },
-
                             {
                                 "_id": "bf42e9c5e85f7a87a14370cb",
                                 "_tpl": "602a9740da11d6478d5a06dc",
@@ -3706,8 +3740,8 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "upd": {
                                     "StackObjectsCount": 1,
                                     "Repairable": {
-                                        "Durability": 61,
-                                        "MaxDurability": 73
+                                        "Durability": 100,
+                                        "MaxDurability": 100
                                     },
                                     "FireMode": {
                                         "FireMode": "single"
@@ -3809,6 +3843,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 }
                             },
                             {
+                                "_id": "8b58dc5cb748f813bc68ad33",
+                                "_tpl": "6130ca3fd92c473c77020dbd",
+                                "parentId": "b81104333cd5e913c1abd001",
+                                "slotId": "mod_charge",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "caae6d1eec454357902beeba",
                                 "_tpl": "5649ae4a4bdc2d1b2b8b4588",
                                 "parentId": "b81104333cd5e913c1abd001",
@@ -3883,6 +3926,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "slotId": "mod_handguard"
                             },
                             {
+                                "_id": "c07e37f8ae9e350d5e625b90",
+                                "_tpl": "5c1bc4812e22164bef5cfde7",
+                                "parentId": "f19cdda8faee5021d4a08f81",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "88d67c13e89abba40c550ef1",
                                 "_tpl": "5ac4cd105acfc40016339859",
                                 "location": {
@@ -3907,6 +3959,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 }
                             },
                             {
+                                "_id": "b1ebead3109ea1b90c135f41",
+                                "_tpl": "6130ca3fd92c473c77020dbd",
+                                "parentId": "88d67c13e89abba40c550ef1",
+                                "slotId": "mod_charge",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "ec876c03e80b8c3c46e59399",
                                 "_tpl": "59c6633186f7740cf0493bb9",
                                 "parentId": "88d67c13e89abba40c550ef1",
@@ -3917,6 +3978,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "_tpl": "5cf4e3f3d7f00c06595bc7f0",
                                 "parentId": "ec876c03e80b8c3c46e59399",
                                 "slotId": "mod_handguard"
+                            },
+                            {
+                                "_id": "2453acde82b81f65423c1abb",
+                                "_tpl": "5c1bc5af2e221602b412949b",
+                                "parentId": "da186a0d6c299a65a317ed61",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
                             },
                             {
                                 "_id": "cfacc8f134240e1223fcb615",
@@ -4120,6 +4190,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 }
                             },
                             {
+                                "_id": "8975915109576b6ce42a0286",
+                                "_tpl": "6130ca3fd92c473c77020dbd",
+                                "parentId": "b2edecbf14e5350dfd6e6e5e",
+                                "slotId": "mod_charge",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "64ffc5ccbc2251b698f0fea2",
                                 "_tpl": "6087e663132d4d12c81fd96b",
                                 "parentId": "b2edecbf14e5350dfd6e6e5e",
@@ -4197,6 +4276,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "_tpl": "5beec3e30db8340019619424",
                                 "parentId": "b2edecbf14e5350dfd6e6e5e",
                                 "slotId": "mod_handguard"
+                            },
+                            {
+                                "_id": "2f307870d11cf27c3e62cf29",
+                                "_tpl": "5c1bc5af2e221602b412949b",
+                                "parentId": "c441884a6e358fd88e34aa25",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
                             },
                             {
                                 "_id": "185af9bc73a14483a29c9535",
@@ -4300,6 +4388,848 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "upd": {
                                     "StackObjectsCount": 1
                                 }
+                            },
+                            {
+                                "_id": "2e94b311e061af6717f86b60",
+                                "_tpl": "619cbf9e0a7c3a1a2731940a",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "4227952b1d9e4dda46ef9257",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 1,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "29e8d3fcb398d47b70238241",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 2,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "0beb07e9b7272539ba30c880",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 3,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "8893b2888449818f39086cb3",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 4,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "0a0862fa96f1d0be143aa976",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 5,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "2d60f551e6c32b18e850653f",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 6,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "d5813a5137ffe3394488051b",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 7,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "b74bf80e067fdb46f98f4461",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 8,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "8dfba17873225d0cb9b6975f",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 9,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "3701aebb74db6774a5cffebd",
+                                "_tpl": "5b6d9ce188a4501afc1b2b25",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 44,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "4cf51598c9278e0a63578171",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 5,
+                                    "y": 44,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "d15073082c8b614fa3060c0c",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 6,
+                                    "y": 45,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "e3be5e728fc7af804846ad3e",
+                                "_tpl": "55802f5d4bdc2dac148b458f",
+                                "parentId": "674411edba69b043b76a8c38",
+                                "slotId": "mod_pistol_grip"
+                            },
+                            {
+                                "_id": "0ffbe3ad0d510e3a66341f26",
+                                "_tpl": "5aaa5dfee5b5b000140293d3",
+                                "parentId": "674411edba69b043b76a8c38",
+                                "slotId": "mod_magazine"
+                            },
+                            {
+                                "_id": "67902b24505e98a7af5abd67",
+                                "_tpl": "58d268fc86f774111273f8c2",
+                                "parentId": "3420c9ca024ad80de6032b87",
+                                "slotId": "mod_scope",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "3420c9ca024ad80de6032b87",
+                                "_tpl": "544a3a774bdc2d3a388b4567",
+                                "parentId": "0afaaa8834b0ac55c2672276",
+                                "slotId": "mod_scope",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "10de1f7f05a2ea6333446170",
+                                "_tpl": "56ea6fafd2720b844b8b4593",
+                                "parentId": "d2ae05143453c2f8f0d19a1c",
+                                "slotId": "mod_muzzle"
+                            },
+                            {
+                                "_id": "a115acbdfd9b4c55302079c3",
+                                "_tpl": "61816fcad92c473c770215cc",
+                                "parentId": "d2ae05143453c2f8f0d19a1c",
+                                "slotId": "mod_sight_front",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "d2ae05143453c2f8f0d19a1c",
+                                "_tpl": "6183fd911cb55961fa0fdce9",
+                                "parentId": "0afaaa8834b0ac55c2672276",
+                                "slotId": "mod_barrel"
+                            },
+                            {
+                                "_id": "ec1b52b0aa06ef86a1a58ad1",
+                                "_tpl": "61817865d3a39d50044c13a4",
+                                "parentId": "0afaaa8834b0ac55c2672276",
+                                "slotId": "mod_sight_rear",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "9a215979c0e490a5aae7b0ce",
+                                "_tpl": "5c1bc5612e221602b5429350",
+                                "parentId": "92363130c2664c9be329ed50",
+                                "slotId": "mod_foregrip"
+                            },
+                            {
+                                "_id": "577aa8c6d66db2bd5beac5ad",
+                                "_tpl": "61965d9058ef8c428c287e0d",
+                                "parentId": "92363130c2664c9be329ed50",
+                                "slotId": "mod_mount"
+                            },
+                            {
+                                "_id": "92363130c2664c9be329ed50",
+                                "_tpl": "61816df1d3a39d50044c139e",
+                                "parentId": "0afaaa8834b0ac55c2672276",
+                                "slotId": "mod_mount_000"
+                            },
+                            {
+                                "_id": "21998376b7a0e17026f2c688",
+                                "_tpl": "61816dfa6ef05c2ce828f1ad",
+                                "parentId": "0afaaa8834b0ac55c2672276",
+                                "slotId": "mod_mount_001"
+                            },
+                            {
+                                "_id": "0afaaa8834b0ac55c2672276",
+                                "_tpl": "618405198004cc50514c3594",
+                                "parentId": "674411edba69b043b76a8c38",
+                                "slotId": "mod_reciever"
+                            },
+                            {
+                                "_id": "3ca9a8c2b320a61b78fb5416",
+                                "_tpl": "618167616ef05c2ce828f1a8",
+                                "parentId": "04a84001f0289c74df23c2d1",
+                                "slotId": "mod_stock"
+                            },
+                            {
+                                "_id": "04a84001f0289c74df23c2d1",
+                                "_tpl": "61825d136ef05c2ce828f1cc",
+                                "parentId": "b03c13e7786897f9e4d253be",
+                                "slotId": "mod_stock_001"
+                            },
+                            {
+                                "_id": "66fa2a55f6f37877e736edcf",
+                                "_tpl": "618167441cb55961fa0fdc71",
+                                "parentId": "b03c13e7786897f9e4d253be",
+                                "slotId": "mod_stock_002"
+                            },
+                            {
+                                "_id": "b03c13e7786897f9e4d253be",
+                                "_tpl": "61825d06d92c473c770215de",
+                                "parentId": "674411edba69b043b76a8c38",
+                                "slotId": "mod_stock"
+                            },
+                            {
+                                "_id": "84dc05d02e59b96b5fb32650",
+                                "_tpl": "6181688c6c780c1e710c9b04",
+                                "parentId": "674411edba69b043b76a8c38",
+                                "slotId": "mod_charge"
+                            },
+                            {
+                                "_id": "674411edba69b043b76a8c38",
+                                "_tpl": "618428466ef05c2ce828f218",
+                                "upd": {
+                                    "Repairable": {
+                                        "MaxDurability": 100,
+                                        "Durability": 100
+                                    },
+                                    "Foldable": {
+                                        "Folded": false
+                                    },
+                                    "FireMode": {
+                                        "FireMode": "single"
+                                    }
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 46,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "ed9fe0d7fbf4e0322291aaf9",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 48,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "ea6a9b0c0a8e7400ab42a478",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 1,
+                                    "y": 48,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "d9f46fbf2b3e9508c975f060",
+                                "_tpl": "5a32aa8bc4a2826c6e06d737",
+                                "parentId": "2baf8917ddc0e8db4dbcfdfb",
+                                "slotId": "mod_scope",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "2baf8917ddc0e8db4dbcfdfb",
+                                "_tpl": "5a33b2c9c4a282000c5a9511",
+                                "parentId": "9cc941563a5c283bd31ab62e",
+                                "slotId": "mod_scope"
+                            },
+                            {
+                                "_id": "9cc941563a5c283bd31ab62e",
+                                "_tpl": "5a33a8ebc4a282000c5a950d",
+                                "parentId": "50364d512f4453b0a99c9f7e",
+                                "slotId": "mod_muzzle"
+                            },
+                            {
+                                "_id": "50364d512f4453b0a99c9f7e",
+                                "_tpl": "587de4282459771bca0ec90b",
+                                "parentId": "a76368e7a20c2ec724823089",
+                                "slotId": "mod_barrel"
+                            },
+                            {
+                                "_id": "7fcc5a2e319ae722e5b458c3",
+                                "_tpl": "56d5a2bbd2720bb8418b456a",
+                                "parentId": "a76368e7a20c2ec724823089",
+                                "slotId": "mod_pistol_grip"
+                            },
+                            {
+                                "_id": "e123b8a9f97d62585637f6c4",
+                                "_tpl": "56d5a77ed2720b90418b4568",
+                                "parentId": "fbb3c2a929e465de7a76bccb",
+                                "slotId": "mod_sight_rear",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "add644e0c5622ad1cfd7537f",
+                                "_tpl": "56d5a661d2720bd8418b456b",
+                                "parentId": "fbb3c2a929e465de7a76bccb",
+                                "slotId": "mod_sight_front",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "fbb3c2a929e465de7a76bccb",
+                                "_tpl": "56d5a407d2720bb3418b456b",
+                                "parentId": "a76368e7a20c2ec724823089",
+                                "slotId": "mod_reciever"
+                            },
+                            {
+                                "_id": "c094bf469d21bb739fe31caf",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 15
+                                },
+                                "parentId": "effcb96ac60e9a272e8e7ce6",
+                                "slotId": "cartridges",
+                                "location": 0
+                            },
+                            {
+                                "_id": "effcb96ac60e9a272e8e7ce6",
+                                "_tpl": "56d59948d2720bb7418b4582",
+                                "parentId": "a76368e7a20c2ec724823089",
+                                "slotId": "mod_magazine"
+                            },
+                            {
+                                "_id": "a76368e7a20c2ec724823089",
+                                "_tpl": "56d59856d2720bd8418b456a",
+                                "upd": {
+                                    "Repairable": {
+                                        "MaxDurability": 100,
+                                        "Durability": 100
+                                    },
+                                    "FireMode": {
+                                        "FireMode": "single"
+                                    }
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 2,
+                                    "y": 48,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "2f22fb4588ec4d46918252e6",
+                                "_tpl": "5649ae4a4bdc2d1b2b8b4588",
+                                "parentId": "f82b2dd37925948cf9f01fe9",
+                                "slotId": "mod_pistol_grip"
+                            },
+                            {
+                                "_id": "752eb39771b82654d6b9fab0",
+                                "_tpl": "59ecc3dd86f7746dc827481c",
+                                "parentId": "33f6c8ed8b0711c5b79bd7f6",
+                                "slotId": "mod_stock"
+                            },
+                            {
+                                "_id": "33f6c8ed8b0711c5b79bd7f6",
+                                "_tpl": "59ecc28286f7746d7a68aa8c",
+                                "parentId": "f82b2dd37925948cf9f01fe9",
+                                "slotId": "mod_stock"
+                            },
+                            {
+                                "_id": "51504ae9c023331976581029",
+                                "_tpl": "5648ac824bdc2ded0b8b457d",
+                                "parentId": "f82b2dd37925948cf9f01fe9",
+                                "slotId": "mod_charge"
+                            },
+                            {
+                                "_id": "ff4d84232a3e3b350d8f7f57",
+                                "_tpl": "61962b617c6c7b169525f168",
+                                "upd": {
+                                    "StackObjectsCount": 30
+                                },
+                                "parentId": "c358974d131e445cbfad4a04",
+                                "slotId": "cartridges",
+                                "location": 0
+                            },
+                            {
+                                "_id": "c358974d131e445cbfad4a04",
+                                "_tpl": "55d480c04bdc2d1d4e8b456a",
+                                "parentId": "f82b2dd37925948cf9f01fe9",
+                                "slotId": "mod_magazine"
+                            },
+                            {
+                                "_id": "66171ec05fe9354585d1982f",
+                                "_tpl": "5649ab884bdc2ded0b8b457f",
+                                "parentId": "f82b2dd37925948cf9f01fe9",
+                                "slotId": "mod_muzzle"
+                            },
+                            {
+                                "_id": "e5e7519aeda71d8b720c3df7",
+                                "_tpl": "584924ec24597768f12ae244",
+                                "parentId": "1683c1c6f243dce311b86c3e",
+                                "slotId": "mod_scope",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "1683c1c6f243dce311b86c3e",
+                                "_tpl": "57ffb0062459777a045af529",
+                                "parentId": "c277d108f4ee17b1d8e1cf73",
+                                "slotId": "mod_mount_000"
+                            },
+                            {
+                                "_id": "c277d108f4ee17b1d8e1cf73",
+                                "_tpl": "57dc334d245977597164366f",
+                                "parentId": "f82b2dd37925948cf9f01fe9",
+                                "slotId": "mod_reciever"
+                            },
+                            {
+                                "_id": "6e6f35a4ba05f353e1d6311c",
+                                "_tpl": "59fc48e086f77463b1118392",
+                                "parentId": "9e69ad5cd7df111007c9ff5d",
+                                "slotId": "mod_foregrip"
+                            },
+                            {
+                                "_id": "def947c4e5752fb027cfc5e4",
+                                "_tpl": "57fd23e32459772d0805bcf1",
+                                "parentId": "9e69ad5cd7df111007c9ff5d",
+                                "slotId": "mod_tactical_002",
+                                "upd": {
+                                    "Light": {
+                                        "IsActive": true,
+                                        "SelectedMode": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "9e69ad5cd7df111007c9ff5d",
+                                "_tpl": "5a957c3fa2750c00137fa5f7",
+                                "parentId": "ef71e56871e548fce807eb15",
+                                "slotId": "mod_handguard"
+                            },
+                            {
+                                "_id": "ef71e56871e548fce807eb15",
+                                "_tpl": "59d36a0086f7747e673f3946",
+                                "parentId": "f82b2dd37925948cf9f01fe9",
+                                "slotId": "mod_gas_block"
+                            },
+                            {
+                                "_id": "f82b2dd37925948cf9f01fe9",
+                                "_tpl": "57dc2fa62459775949412633",
+                                "upd": {
+                                    "Repairable": {
+                                        "MaxDurability": 100,
+                                        "Durability": 100
+                                    },
+                                    "Foldable": {
+                                        "Folded": false
+                                    },
+                                    "FireMode": {
+                                        "FireMode": "single"
+                                    }
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 5,
+                                    "y": 48,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "d48390122d90e420f8109973",
+                                "_tpl": "5c0558060db834001b735271",
+                                "upd": {
+                                    "StackObjectsCount": 1,
+                                    "BuyRestrictionMax": 1,
+                                    "BuyRestrictionCurrent": 0,
+                                    "Togglable": {
+                                        "On": true
+                                    }
+                                },
+                                "parentId": "45e66f07eb0e7230aecd53e1",
+                                "slotId": "mod_nvg"
+                            },
+                            {
+                                "_id": "45e66f07eb0e7230aecd53e1",
+                                "_tpl": "5c17a7ed2e2216152142459c",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "98657466c15074a44428b2da",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 2,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "00199a60f7058c460363217c",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 3,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "82d3fefe39e671d36e7df471",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 4,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "65204307d801ab2a1cd25ada",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 5,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "67acab472d1aaa564049cf35",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 6,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "e587e2523ff3b1de297069d0",
+                                "_tpl": "5c10c8fd86f7743d7d706df3",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 7,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "f4067fe961338de13e56cbac",
+                                "_tpl": "5c10c8fd86f7743d7d706df3",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 8,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "bb2789d1787d5914d1806602",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 9,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "4be637a3a2124d9e16cf1748",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 2,
+                                    "y": 51,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "28c7e4b2d844ca066babf431",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 3,
+                                    "y": 51,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "a127156b5f8204ccdf79b753",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49444ae6628187a2e78b8",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 4,
+                                    "y": 51,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
                             }
                         ],
                         "questRaidItems": "5fe49444ae6628187a2e78b9",
@@ -4334,7 +5264,7 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "Id": "Endurance",
                                 "LastAccess": 0,
                                 "PointsEarnedDuringSession": 0,
-                                "Progress": 5090
+                                "Progress": 2500
                             },
                             {
                                 "Id": "Strength",
@@ -4646,11 +5576,11 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                         "Mastering": [
                             {
                                 "Id": "AK74",
-                                "Progress": 2000.0
+                                "Progress": 2000
                             },
                             {
                                 "Id": "M4",
-                                "Progress": 1000.0
+                                "Progress": 1000
                             },
                             {
                                 "Id": "MCX",
@@ -4668,35 +5598,43 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                         "Points": 0
                     },
                     "Stats": {
-                        "Aggressor": null,
-                        "CarriedQuestItems": [],
-                        "DamageHistory": {
-                            "BodyParts": [],
-                            "LethalDamage": null,
-                            "LethalDamagePart": "Head"
-                        },
-                        "DroppedItems": [],
-                        "ExperienceBonusMult": 0,
-                        "FoundInRaidItems": [],
-                        "LastPlayerState": null,
-                        "LastSessionDate": 0,
-                        "OverallCounters": {
-                            "Items": []
-                        },
-                        "SessionCounters": null,
-                        "SessionExperienceMult": 0,
-                        "SurvivorClass": "Unknown",
-                        "TotalInGameTime": 0,
-                        "TotalSessionExperience": 0,
-                        "Victims": []
+                        "Eft": {
+                            "Aggressor": null,
+                            "CarriedQuestItems": [],
+                            "DamageHistory": {
+                                "BodyParts": [],
+                                "LethalDamage": null,
+                                "LethalDamagePart": "Head"
+                            },
+                            "DroppedItems": [],
+                            "ExperienceBonusMult": 0,
+                            "FoundInRaidItems": [],
+                            "LastPlayerState": null,
+                            "LastSessionDate": 0,
+                            "OverallCounters": {
+                                "Items": []
+                            },
+                            "SessionCounters": {
+                                "Items": []
+                            },
+                            "SessionExperienceMult": 0,
+                            "SurvivorClass": "Unknown",
+                            "TotalInGameTime": 0,
+                            "TotalSessionExperience": 0,
+                            "Victims": []
+                        }
                     },
                     "TradersInfo": {},
+                    "UnlockedInfo": {
+                        "unlockedProductionRecipe": []
+                    },
                     "WishList": [],
                     "_id": "__REPLACEME__",
                     "aid": "__REPLACEME__",
                     "savage": "__REPLACEME__"
                 },
                 "dialogues": {},
+                "equipmentBuilds": {},
                 "suits": [
                     "5cd946231388ce000d572fe3",
                     "5cd945d71388ce000a659dfb"
@@ -4714,18 +5652,22 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                     "BackendCounters": {},
                     "Bonuses": [
                         {
+                            "id": "64f5b9e5fa34f11b380756c0",
                             "templateId": "566abbc34bdc2d92178b4576",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c2",
                             "templateId": "5811ce572459770cba1a34ea",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c4",
                             "templateId": "5811ce662459770f6f490f32",
                             "type": "StashSize"
                         },
                         {
+                            "id": "64f5b9e5fa34f11b380756c6",
                             "templateId": "5811ce772459770e9e5f9532",
                             "type": "StashSize"
                         }
@@ -4903,50 +5845,52 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                         "5e8708d4ae379e67d22e0102": false,
                         "5e87114fe2db31558c75a120": false,
                         "5e87116b81c4ed43e83cefdd": false,
-                        "5f4f9eb969cdc30ff33f09db": false
+                        "5f4f9eb969cdc30ff33f09db": false,
+                        "61faa91878830f069b6b7967": false,
+                        "627a4e6b255f7527fb05a0f6": false
                     },
                     "Health": {
                         "BodyParts": {
                             "Chest": {
                                 "Health": {
-                                    "Current": 170,
-                                    "Maximum": 170
+                                    "Current": 85,
+                                    "Maximum": 85
                                 }
                             },
                             "Head": {
                                 "Health": {
-                                    "Current": 70,
-                                    "Maximum": 70
+                                    "Current": 35,
+                                    "Maximum": 35
                                 }
                             },
                             "LeftArm": {
                                 "Health": {
-                                    "Current": 120,
-                                    "Maximum": 120
+                                    "Current": 60,
+                                    "Maximum": 60
                                 }
                             },
                             "LeftLeg": {
                                 "Health": {
-                                    "Current": 130,
-                                    "Maximum": 130
+                                    "Current": 65,
+                                    "Maximum": 65
                                 }
                             },
                             "RightArm": {
                                 "Health": {
-                                    "Current": 120,
-                                    "Maximum": 120
+                                    "Current": 60,
+                                    "Maximum": 60
                                 }
                             },
                             "RightLeg": {
                                 "Health": {
-                                    "Current": 130,
-                                    "Maximum": 130
+                                    "Current": 65,
+                                    "Maximum": 65
                                 }
                             },
                             "Stomach": {
                                 "Health": {
-                                    "Current": 140,
-                                    "Maximum": 140
+                                    "Current": 70,
+                                    "Maximum": 70
                                 }
                             }
                         },
@@ -5132,16 +6076,6 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "constructing": false,
                                 "lastRecipe": "",
                                 "level": 0,
-                                "passiveBonusesEnabled": true,
-                                "slots": [],
-                                "type": 16
-                            },
-                            {
-                                "active": true,
-                                "completeTime": 0,
-                                "constructing": false,
-                                "lastRecipe": "",
-                                "level": 0,
                                 "passiveBonusesEnabled": false,
                                 "slots": [],
                                 "type": 17
@@ -5205,10 +6139,31 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "passiveBonusesEnabled": true,
                                 "slots": [],
                                 "type": 23
+                            },
+                            {
+                                "active": true,
+                                "completeTime": 0,
+                                "constructing": false,
+                                "lastRecipe": "",
+                                "level": 0,
+                                "passiveBonusesEnabled": true,
+                                "slots": [],
+                                "type": 24
+                            },
+                            {
+                                "active": true,
+                                "completeTime": 0,
+                                "constructing": false,
+                                "lastRecipe": "",
+                                "level": 0,
+                                "passiveBonusesEnabled": true,
+                                "slots": [],
+                                "type": 25
                             }
                         ],
-                        "Improvements": {},
-                        "Production": {}
+                        "Improvement": {},
+                        "Production": {},
+                        "Seed": 111111111
                     },
                     "Info": {
                         "AccountType": 0,
@@ -5222,6 +6177,7 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                         "Level": 1,
                         "LowerNickname": "__REPLACEME__",
                         "MemberCategory": 2,
+                        "NeedWipeOptions": [],
                         "Nickname": "__REPLACEME__",
                         "NicknameChangeDate": 0,
                         "RegistrationDate": "__REPLACEME__",
@@ -5232,6 +6188,7 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                             "Role": "assault"
                         },
                         "Side": "Usec",
+                        "SquadInviteRestriction": false,
                         "Voice": "__REPLACEME__",
                         "lockedMoveCommands": false
                     },
@@ -5239,6 +6196,7 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                     "Inventory": {
                         "equipment": "5fe49a0e2694b0755a50476c",
                         "fastPanel": {},
+                        "hideoutAreaStashes": {},
                         "items": [
                             {
                                 "_id": "5fe49a0e2694b0755a50476c",
@@ -5328,10 +6286,19 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "slotId": "mod_handguard"
                             },
                             {
-                                "_id": "6396b722d604e334650f972e",
+                                "_id": "82a3d7f2791df6be702a61a8",
                                 "_tpl": "637f57b78d137b27f70c496a",
                                 "parentId": "5fe49a0e2694b0755a50474f",
                                 "slotId": "mod_handguard"
+                            },
+                            {
+                                "_id": "ae0bec2cebfdc95863d29702",
+                                "_tpl": "5c1cd46f2e22164bef5cfedb",
+                                "parentId": "82a3d7f2791df6be702a61a8",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
                             },
                             {
                                 "_id": "5fe49a0e2694b0755a504750",
@@ -8470,10 +9437,19 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "slotId": "mod_handguard"
                             },
                             {
-                                "_id": "6396b722d604e334650f972e",
+                                "_id": "77b860fcfb90b1944eab7f8f",
                                 "_tpl": "637f57b78d137b27f70c496a",
                                 "parentId": "5fe49a0e2694b0755a50483d",
                                 "slotId": "mod_handguard"
+                            },
+                            {
+                                "_id": "94e48b8d2ea515686af08aa4",
+                                "_tpl": "5c1cd46f2e22164bef5cfedb",
+                                "parentId": "77b860fcfb90b1944eab7f8f",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
                             },
                             {
                                 "_id": "5fe49a0e2694b0755a50483e",
@@ -8571,6 +9547,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "slotId": "mod_handguard"
                             },
                             {
+                                "_id": "7e50bd1ea08c2ee5c2420394",
+                                "_tpl": "5b057b4f5acfc4771e1bd3e9",
+                                "parentId": "5fe49a0e2694b0755a504846",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "5fe49a0e2694b0755a504847",
                                 "_tpl": "5926d2be86f774134d668e4e",
                                 "parentId": "5fe49a0e2694b0755a50484a",
@@ -8664,6 +9649,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "_tpl": "5d19cd96d7ad1a4a992c9f52",
                                 "parentId": "5fe49a0e2694b0755a504853",
                                 "slotId": "mod_handguard"
+                            },
+                            {
+                                "_id": "a70604ddf301ba3c63ff3b8a",
+                                "_tpl": "5b057b4f5acfc4771e1bd3e9",
+                                "parentId": "5fe49a0e2694b0755a50484f",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
                             },
                             {
                                 "_id": "5fe49a0e2694b0755a504850",
@@ -8958,6 +9952,15 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "slotId": "mod_mount_000"
                             },
                             {
+                                "_id": "25436f3d8163874927aa6c09",
+                                "_tpl": "5c1cd46f2e22164bef5cfedb",
+                                "parentId": "ab1c9261ba343871ea74cf27",
+                                "slotId": "mod_foregrip",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                }
+                            },
+                            {
                                 "_id": "30ae8fecd17151e959ee2219",
                                 "_tpl": "5b7be47f5acfc400170e2dd2",
                                 "parentId": "5fe49a0e2694b0755a504871",
@@ -8988,6 +9991,877 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "slotId": "ArmBand",
                                 "upd": {
                                     "StackObjectsCount": 1
+                                }
+                            },
+                            {
+                                "_id": "f5de5b058e07bcacee8c97d0",
+                                "_tpl": "5b2389515acfc4771e1be0c0",
+                                "parentId": "60c86df7ed1a4e3ce394a0f6",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 4,
+                                    "y": 40,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "397548000c256475a0813829",
+                                "_tpl": "5b3b99475acfc432ff4dcbee",
+                                "parentId": "f5de5b058e07bcacee8c97d0",
+                                "slotId": "mod_scope_000",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "a7a0a133a19f23badc79e96d",
+                                "_tpl": "619cbf9e0a7c3a1a2731940a",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "5203b286766c09c5bc14eedc",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 1,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "b187f624ca0e0142f48edd9b",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 2,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "119039f0c8b0178741a7cf64",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 3,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "91a217ca1eed82b02ab94f3e",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 4,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "c4facfd42073c12cb2f2c9c8",
+                                "_tpl": "601949593ae8f707c4608daa",
+                                "upd": {
+                                    "StackObjectsCount": 60
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 5,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "e98572e6d36112cb4d6c717b",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 6,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "96fe622f6f13581b8701ec04",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 7,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "62e6f287e97496e038a0aecf",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 8,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "e9fdf731210bbec50e49a30c",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 9,
+                                    "y": 43,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "431b309c59827426b8fc9a09",
+                                "_tpl": "5b6d9ce188a4501afc1b2b25",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 44,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "104a2b2fa433557d2bdaeac4",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 5,
+                                    "y": 44,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "73c360e59e257e26cafc5b7f",
+                                "_tpl": "61840bedd92c473c77021635",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 6,
+                                    "y": 45,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "3d8a1ec8505f43f826ab2d94",
+                                "_tpl": "55802f5d4bdc2dac148b458f",
+                                "parentId": "79e6c31765b5c6b8c96b3f9b",
+                                "slotId": "mod_pistol_grip"
+                            },
+                            {
+                                "_id": "8b34e95ccd0c50fcbadaa471",
+                                "_tpl": "5aaa5dfee5b5b000140293d3",
+                                "parentId": "79e6c31765b5c6b8c96b3f9b",
+                                "slotId": "mod_magazine"
+                            },
+                            {
+                                "_id": "6f860e60e458b6ca4e240074",
+                                "_tpl": "58d268fc86f774111273f8c2",
+                                "parentId": "d04c70b9bbf37cb6bc65b341",
+                                "slotId": "mod_scope",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "d04c70b9bbf37cb6bc65b341",
+                                "_tpl": "544a3a774bdc2d3a388b4567",
+                                "parentId": "9e56b35405858aa09b55e84b",
+                                "slotId": "mod_scope",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "4a0b6b084ed59107cdbc6c89",
+                                "_tpl": "56ea6fafd2720b844b8b4593",
+                                "parentId": "3ecef8f87201dfcdf9b0e6d6",
+                                "slotId": "mod_muzzle"
+                            },
+                            {
+                                "_id": "ee5f176f71e381f558ca00b3",
+                                "_tpl": "61816fcad92c473c770215cc",
+                                "parentId": "3ecef8f87201dfcdf9b0e6d6",
+                                "slotId": "mod_sight_front",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "3ecef8f87201dfcdf9b0e6d6",
+                                "_tpl": "6183fd911cb55961fa0fdce9",
+                                "parentId": "9e56b35405858aa09b55e84b",
+                                "slotId": "mod_barrel"
+                            },
+                            {
+                                "_id": "f0e482c4961260622418db4a",
+                                "_tpl": "61817865d3a39d50044c13a4",
+                                "parentId": "9e56b35405858aa09b55e84b",
+                                "slotId": "mod_sight_rear",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "d7421017edbb8673bff56464",
+                                "_tpl": "5c1bc5612e221602b5429350",
+                                "parentId": "94960ce38f09be109f107090",
+                                "slotId": "mod_foregrip"
+                            },
+                            {
+                                "_id": "d3827b221707f5e93604cfc6",
+                                "_tpl": "61965d9058ef8c428c287e0d",
+                                "parentId": "94960ce38f09be109f107090",
+                                "slotId": "mod_mount"
+                            },
+                            {
+                                "_id": "94960ce38f09be109f107090",
+                                "_tpl": "61816df1d3a39d50044c139e",
+                                "parentId": "9e56b35405858aa09b55e84b",
+                                "slotId": "mod_mount_000"
+                            },
+                            {
+                                "_id": "8aaffb9fb8a6788a5fdda129",
+                                "_tpl": "61816dfa6ef05c2ce828f1ad",
+                                "parentId": "9e56b35405858aa09b55e84b",
+                                "slotId": "mod_mount_001"
+                            },
+                            {
+                                "_id": "9e56b35405858aa09b55e84b",
+                                "_tpl": "618405198004cc50514c3594",
+                                "parentId": "79e6c31765b5c6b8c96b3f9b",
+                                "slotId": "mod_reciever"
+                            },
+                            {
+                                "_id": "e62d80e62aa942b9804fd3ff",
+                                "_tpl": "618167616ef05c2ce828f1a8",
+                                "parentId": "405040948323d7ff2ff01171",
+                                "slotId": "mod_stock"
+                            },
+                            {
+                                "_id": "405040948323d7ff2ff01171",
+                                "_tpl": "61825d136ef05c2ce828f1cc",
+                                "parentId": "d017dfe301e5c7d2d0a7a1ea",
+                                "slotId": "mod_stock_001"
+                            },
+                            {
+                                "_id": "11596bae5e56f078848e7404",
+                                "_tpl": "618167441cb55961fa0fdc71",
+                                "parentId": "d017dfe301e5c7d2d0a7a1ea",
+                                "slotId": "mod_stock_002"
+                            },
+                            {
+                                "_id": "d017dfe301e5c7d2d0a7a1ea",
+                                "_tpl": "61825d06d92c473c770215de",
+                                "parentId": "79e6c31765b5c6b8c96b3f9b",
+                                "slotId": "mod_stock"
+                            },
+                            {
+                                "_id": "26cbda4ab2d6dea9edbcfe7c",
+                                "_tpl": "6181688c6c780c1e710c9b04",
+                                "parentId": "79e6c31765b5c6b8c96b3f9b",
+                                "slotId": "mod_charge"
+                            },
+                            {
+                                "_id": "79e6c31765b5c6b8c96b3f9b",
+                                "_tpl": "618428466ef05c2ce828f218",
+                                "upd": {
+                                    "Repairable": {
+                                        "MaxDurability": 100,
+                                        "Durability": 100
+                                    },
+                                    "Foldable": {
+                                        "Folded": false
+                                    },
+                                    "FireMode": {
+                                        "FireMode": "single"
+                                    }
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 46,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "0d9209d1e4751b7ea275e4f6",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 48,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "be77f1d539ab4de3b2fcf869",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 1,
+                                    "y": 48,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "c661ae791f63d375c572dfeb",
+                                "_tpl": "5a32aa8bc4a2826c6e06d737",
+                                "parentId": "8b69d181b155d4b627c756c1",
+                                "slotId": "mod_scope",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "8b69d181b155d4b627c756c1",
+                                "_tpl": "5a33b2c9c4a282000c5a9511",
+                                "parentId": "03b21eef1e72ba136ce6b6f7",
+                                "slotId": "mod_scope"
+                            },
+                            {
+                                "_id": "03b21eef1e72ba136ce6b6f7",
+                                "_tpl": "5a33a8ebc4a282000c5a950d",
+                                "parentId": "f9b2968912d22d040d7ebc8a",
+                                "slotId": "mod_muzzle"
+                            },
+                            {
+                                "_id": "de98955a9b614588322d4745",
+                                "_tpl": "56d59856d2720bd8418b456a",
+                                "upd": {
+                                    "Repairable": {
+                                        "MaxDurability": 100,
+                                        "Durability": 100
+                                    },
+                                    "FireMode": {
+                                        "FireMode": "single"
+                                    }
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 2,
+                                    "y": 48,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "f9b2968912d22d040d7ebc8a",
+                                "_tpl": "587de4282459771bca0ec90b",
+                                "parentId": "de98955a9b614588322d4745",
+                                "slotId": "mod_barrel"
+                            },
+                            {
+                                "_id": "92c36e90f1eed4b085183996",
+                                "_tpl": "56d5a2bbd2720bb8418b456a",
+                                "parentId": "de98955a9b614588322d4745",
+                                "slotId": "mod_pistol_grip"
+                            },
+                            {
+                                "_id": "f511847deb4c1b3e06627ae7",
+                                "_tpl": "56d5a77ed2720b90418b4568",
+                                "parentId": "30b96ec2745619e4f7870b4b",
+                                "slotId": "mod_sight_rear",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "7575c61f21a5e9844347f12b",
+                                "_tpl": "56d5a661d2720bd8418b456b",
+                                "parentId": "30b96ec2745619e4f7870b4b",
+                                "slotId": "mod_sight_front",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "30b96ec2745619e4f7870b4b",
+                                "_tpl": "56d5a407d2720bb3418b456b",
+                                "parentId": "de98955a9b614588322d4745",
+                                "slotId": "mod_reciever"
+                            },
+                            {
+                                "_id": "5b5f2d67acda977365630f77",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 15
+                                },
+                                "parentId": "f369d77012631e6da434213e",
+                                "slotId": "cartridges",
+                                "location": 0
+                            },
+                            {
+                                "_id": "f369d77012631e6da434213e",
+                                "_tpl": "56d59948d2720bb7418b4582",
+                                "parentId": "de98955a9b614588322d4745",
+                                "slotId": "mod_magazine"
+                            },
+                            {
+                                "_id": "67c85b95cc59267bae0fd5b8",
+                                "_tpl": "57dc2fa62459775949412633",
+                                "upd": {
+                                    "Repairable": {
+                                        "MaxDurability": 100,
+                                        "Durability": 100
+                                    },
+                                    "Foldable": {
+                                        "Folded": false
+                                    },
+                                    "FireMode": {
+                                        "FireMode": "single"
+                                    }
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 5,
+                                    "y": 48,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "0c8c7141f9257dfe66c76fcd",
+                                "_tpl": "5649ae4a4bdc2d1b2b8b4588",
+                                "parentId": "67c85b95cc59267bae0fd5b8",
+                                "slotId": "mod_pistol_grip"
+                            },
+                            {
+                                "_id": "57c3c33d467844922d610775",
+                                "_tpl": "59ecc3dd86f7746dc827481c",
+                                "parentId": "108c3ce189cc36dbb78f6fda",
+                                "slotId": "mod_stock"
+                            },
+                            {
+                                "_id": "108c3ce189cc36dbb78f6fda",
+                                "_tpl": "59ecc28286f7746d7a68aa8c",
+                                "parentId": "67c85b95cc59267bae0fd5b8",
+                                "slotId": "mod_stock"
+                            },
+                            {
+                                "_id": "16e6efdbb0e07691f739c4f0",
+                                "_tpl": "5648ac824bdc2ded0b8b457d",
+                                "parentId": "67c85b95cc59267bae0fd5b8",
+                                "slotId": "mod_charge"
+                            },
+                            {
+                                "_id": "216eeb2762c090395340e8c5",
+                                "_tpl": "61962b617c6c7b169525f168",
+                                "upd": {
+                                    "StackObjectsCount": 30
+                                },
+                                "parentId": "8f2d8b6c76a5ecc6ec041692",
+                                "slotId": "cartridges",
+                                "location": 0
+                            },
+                            {
+                                "_id": "8f2d8b6c76a5ecc6ec041692",
+                                "_tpl": "55d480c04bdc2d1d4e8b456a",
+                                "parentId": "67c85b95cc59267bae0fd5b8",
+                                "slotId": "mod_magazine"
+                            },
+                            {
+                                "_id": "80821d80cb699f9dee2403ef",
+                                "_tpl": "5649ab884bdc2ded0b8b457f",
+                                "parentId": "67c85b95cc59267bae0fd5b8",
+                                "slotId": "mod_muzzle"
+                            },
+                            {
+                                "_id": "4e4d362d1db3bc5609b1f0ce",
+                                "_tpl": "584924ec24597768f12ae244",
+                                "parentId": "ebe56eef29682a5c8d50489d",
+                                "slotId": "mod_scope",
+                                "upd": {
+                                    "Sight": {
+                                        "ScopesCurrentCalibPointIndexes": [
+                                            0
+                                        ],
+                                        "ScopesSelectedModes": [
+                                            0
+                                        ],
+                                        "SelectedScope": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "ebe56eef29682a5c8d50489d",
+                                "_tpl": "57ffb0062459777a045af529",
+                                "parentId": "57a9a988c50ead66c214dd0f",
+                                "slotId": "mod_mount_000"
+                            },
+                            {
+                                "_id": "57a9a988c50ead66c214dd0f",
+                                "_tpl": "57dc334d245977597164366f",
+                                "parentId": "67c85b95cc59267bae0fd5b8",
+                                "slotId": "mod_reciever"
+                            },
+                            {
+                                "_id": "595a8f559c338682442d10fa",
+                                "_tpl": "59fc48e086f77463b1118392",
+                                "parentId": "6323201b0de99829cba45bc1",
+                                "slotId": "mod_foregrip"
+                            },
+                            {
+                                "_id": "ff866ecf604e93eda9364a68",
+                                "_tpl": "57fd23e32459772d0805bcf1",
+                                "parentId": "6323201b0de99829cba45bc1",
+                                "slotId": "mod_tactical_002",
+                                "upd": {
+                                    "Light": {
+                                        "IsActive": true,
+                                        "SelectedMode": 0
+                                    }
+                                }
+                            },
+                            {
+                                "_id": "6323201b0de99829cba45bc1",
+                                "_tpl": "5a957c3fa2750c00137fa5f7",
+                                "parentId": "37e9ad9cd848b8613ade08ba",
+                                "slotId": "mod_handguard"
+                            },
+                            {
+                                "_id": "37e9ad9cd848b8613ade08ba",
+                                "_tpl": "59d36a0086f7747e673f3946",
+                                "parentId": "67c85b95cc59267bae0fd5b8",
+                                "slotId": "mod_gas_block"
+                            },
+                            {
+                                "_id": "b21af8844e487f8fad81eb8b",
+                                "_tpl": "5c0558060db834001b735271",
+                                "upd": {
+                                    "StackObjectsCount": 1,
+                                    "BuyRestrictionMax": 1,
+                                    "BuyRestrictionCurrent": 0,
+                                    "Togglable": {
+                                        "On": true
+                                    }
+                                },
+                                "parentId": "83c1b9abe5eed8eff7e9b092",
+                                "slotId": "mod_nvg"
+                            },
+                            {
+                                "_id": "83c1b9abe5eed8eff7e9b092",
+                                "_tpl": "5c17a7ed2e2216152142459c",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 0,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "3ca56f0b488c61a22223c1fd",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 2,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "b52afa3ea56f709b8fc1e7f3",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 3,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "d2f5eab0f099886f1f47edf3",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 4,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "0ac26a0ed7e2ed92a4a9b193",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 5,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "a19e794447153600e38c586e",
+                                "_tpl": "618a431df1eb8e24b8741deb",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 6,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "01bfd3684e82195ade394045",
+                                "_tpl": "5c10c8fd86f7743d7d706df3",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 7,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "e9617d4cc7806361a5609649",
+                                "_tpl": "5c10c8fd86f7743d7d706df3",
+                                "upd": {
+                                    "StackObjectsCount": 1
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 8,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "5603cff77b7ac683b2dcad72",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 9,
+                                    "y": 50,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "76641c616065a69e66e8a6e3",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 2,
+                                    "y": 51,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "bf22071b945516304c4308db",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 3,
+                                    "y": 51,
+                                    "r": "Horizontal",
+                                    "isSearched": true
+                                }
+                            },
+                            {
+                                "_id": "f273e8fa840f4e240c53fcea",
+                                "_tpl": "5efb0da7a29a85116f6ea05f",
+                                "upd": {
+                                    "StackObjectsCount": 50
+                                },
+                                "parentId": "5fe49a0e2694b0755a504876",
+                                "slotId": "hideout",
+                                "location": {
+                                    "x": 4,
+                                    "y": 51,
+                                    "r": "Horizontal",
+                                    "isSearched": true
                                 }
                             }
                         ],
@@ -9332,13 +11206,14 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                                 "Progress": 0
                             }
                         ],
-                        "Mastering": [{
+                        "Mastering": [
+                            {
                                 "Id": "AK74",
-                                "Progress": 1000.0
+                                "Progress": 1000
                             },
                             {
                                 "Id": "M4",
-                                "Progress": 2000.0
+                                "Progress": 2000
                             },
                             {
                                 "Id": "MCX",
@@ -9356,51 +11231,59 @@ class NewProfiles_SOF_Mod01 implements IPostDBLoadMod
                         "Points": 0
                     },
                     "Stats": {
-                        "Aggressor": null,
-                        "CarriedQuestItems": [],
-                        "DamageHistory": {
-                            "BodyParts": [],
-                            "LethalDamage": null,
-                            "LethalDamagePart": "Head"
-                        },
-                        "DroppedItems": [],
-                        "ExperienceBonusMult": 0,
-                        "FoundInRaidItems": [],
-                        "LastPlayerState": null,
-                        "LastSessionDate": 0,
-                        "OverallCounters": {
-                            "Items": []
-                        },
-                        "SessionCounters": null,
-                        "SessionExperienceMult": 0,
-                        "SurvivorClass": "Unknown",
-                        "TotalInGameTime": 0,
-                        "TotalSessionExperience": 0,
-                        "Victims": []
+                        "Eft": {
+                            "Aggressor": null,
+                            "CarriedQuestItems": [],
+                            "DamageHistory": {
+                                "BodyParts": [],
+                                "LethalDamage": null,
+                                "LethalDamagePart": "Head"
+                            },
+                            "DroppedItems": [],
+                            "ExperienceBonusMult": 0,
+                            "FoundInRaidItems": [],
+                            "LastPlayerState": null,
+                            "LastSessionDate": 0,
+                            "OverallCounters": {
+                                "Items": []
+                            },
+                            "SessionCounters": {
+                                "Items": []
+                            },
+                            "SessionExperienceMult": 0,
+                            "SurvivorClass": "Unknown",
+                            "TotalInGameTime": 0,
+                            "TotalSessionExperience": 0,
+                            "Victims": []
+                        }
                     },
                     "TradersInfo": {},
+                    "UnlockedInfo": {
+                        "unlockedProductionRecipe": []
+                    },
                     "WishList": [],
                     "_id": "__REPLACEME__",
                     "aid": "__REPLACEME__",
                     "savage": "__REPLACEME__"
                 },
                 "dialogues": {},
+                "equipmentBuilds": {},
                 "suits": [
                     "5cde9ec17d6c8b04723cf479",
                     "5cde9e957d6c8b0474535da7"
                 ],
                 "trader": {
                     "initialLoyaltyLevel": 1,
-                    "initialSalesSum": 2600000,
+                    "initialSalesSum": 0,
                     "initialStanding": 0.2,
                     "jaegerUnlocked": false
                 },
                 "weaponbuilds": {}
             }
         }
-        
+
         this.logger.logWithColor(`[${this.modinfo.name}] Added Successfully`, LogTextColor.GREEN, LogBackgroundColor.BLACK);
     }
 }
 
-module.exports = { mod: new NewProfiles_SOF_Mod01 }
+module.exports = { mod: new NewProfiles_SOF }
