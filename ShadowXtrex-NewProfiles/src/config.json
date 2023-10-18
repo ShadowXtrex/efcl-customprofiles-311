@@ -1,0 +1,16 @@
+{
+    "SOF": {
+        "_COMMENT": "Enable Special Operations Forces Profile",
+        "Enabled": true
+    },
+
+    "SOF_Mod01": {
+        "_COMMENT": "Enable Special Operations Forces-Mod01 Profile",
+        "Enabled": false
+    },
+
+    "GigaChad": {
+        "_COMMENT": "Enable GigaChad Profile",
+        "Enabled": true
+    }
+}

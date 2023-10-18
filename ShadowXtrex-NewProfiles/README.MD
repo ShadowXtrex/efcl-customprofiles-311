@@ -85,8 +85,45 @@
 |                   | IFAK individual first aid kit > AFAK tactical individual   first aid kit                                 | IFAK individual first aid kit > AFAK tactical individual   first aid kit                                 |
 |                   | Esmarch tourniquet > CAT hemostatic tourniquet                                                           |                                                                                                          |
 
-### Credits
-Thanks to @Kronzky for the way to do this.
+#### Special Operations Forces - SOF Mod01 | A remake of EOD Inventory including some changes about SOF. Weapons with Foregrip and Char. handler. Also include Predator and Voice Behind Ebooks, and ETS Gifts, with the ammo changes.
+
+|     Category    |                          USEC                         |                    BEAR                   |
+|:---------------:|:-----------------------------------------------------:|:-----------------------------------------:|
+| Weapon Changes: | M4A1                                                  | AK-74M                                    |
+|                 | Foregrip: Zenit RK-1 tactical foregrip on B-25U mount | Foregrip: Zenit RK-2 tactical foregrip    |
+|                 |                                                       | Ch Handle: AK CSS knurled charging handle |
+|                 | MDR                                                   | RPK-16                                    |
+|                 | Foregrip: Zenit RK-1 tactical foregrip on B-25U mount | Foregrip: Zenit RK-2 tactical foregrip    |
+|                 |                                                       | Ch Handle: AK CSS knurled charging handle |
+|                 | MP5                                                   | PP-19-01                                  |
+|                 | Foregrip: Stark SE-5 Express Forward foregrip         | Foregrip: Zenit RK-0 tactical foregrip    |
+|                 |                                                       | Ch Handle: AK CSS knurled charging handle |
+
+|             Code            |                                                   Content                                                  |
+|:---------------------------:|:----------------------------------------------------------------------------------------------------------:|
+| ETS Gift                    | Keycard holder case                                                                                        |
+|                             | (x300) 5.56x45 SSA AP ammo                                                                                 |
+|                             | (x6) FN SCAR-L 30-round mag                                                                                |
+|                             | T H I C C Weapon case                                                                                      |
+|                             | FN SCAR-L 5.56x45 (FDE) Contract Wars + PMAG 30 GEN M3 STANAG 30-round   mag                               |
+|                             |                                                                                                            |
+| Tarkov eBook "Predator"     | (x100) PBP gzh ammo                                                                                        |
+|                             | P226R Tactical + 15-round mag full filled with PBP gzh ammo                                                |
+|                             | AKS-74U 5.45x39 assault rifle (Zenit build) + AK-74 6L23 30-round mag   full filled with 5.45x39 7N40 ammo |
+|                             |                                                                                                            |
+| Tarkov eBook "Voice Behind" | Crye Precision Airframe helmet (Tan) + GPNVG-18                                                            |
+|                             | (x5) RGO hand grenade                                                                                      |
+|                             | (x2) Adrenaline injector                                                                                   |
+|                             | (x200) PBP gzh ammo.                                                                                       | 
+
+
+#### Kronzky - GigaChad Profile | This mod adds a new custom profile which lets you start out at the level of some of the top EFT players.
+
+- [x] Skills levels at either Elite or realistically high levels.
+- [x] All traders and Hideout areas are unlocked and maxed out.
+- [x] All trader & flea market items are unlocked (even those that normally require certain quests to be completed).
+- [x] Startup Stash contains plenty of money, typical streamer loadouts, useful keys and meta weapons.
+
 
 #### Any issue?
 If you have a account in the internal repo, you can report it into issues tab [here](https://dev.sp-tarkov.com/ShadowXtrex/NewProfiles/issues)
