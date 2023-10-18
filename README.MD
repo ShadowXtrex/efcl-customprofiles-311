@@ -5,7 +5,7 @@ Inside every folder you will find the Readme with the content.
 ### Content
 - [x] Special Operations Forces - SOF | A remake of EOD Inventory
 - [x] Special Operations Forces - SOF Mod01 | Some extra modifications to the weapons, and ets, ebook1 and ebook2 gifts added with the ammo upgrade.
-- [x] EasyStart 2 | This profile will be released later this week. Is based in the profile used for tournaments (Live). (This will use VCQL)
+- [x] EasyStart 2 | This profile will be released later this week. Is based in the profile used for tournaments (Live).
 - [x] WorseThan | A profile for start from the trashcan (Example the initial AK-74M from Metro Exodus with the durability issue) (WIP)
 
 #### Any issue?
