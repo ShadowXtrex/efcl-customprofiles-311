@@ -1,4 +1,4 @@
-### Changelog
+### Changelog v370.2.2
 - [x] Require AKI 3.7.0
 
 ### Content
@@ -109,13 +109,27 @@
 |                             |                                                                                                            |
 | Tarkov eBook "Predator"     | (x100) PBP gzh ammo                                                                                        |
 |                             | P226R Tactical + 15-round mag full filled with PBP gzh ammo                                                |
-|                             | AKS-74U 5.45x39 assault rifle (Zenit build) + AK-74 6L23 30-round mag   full filled with 5.45x39 7N40 ammo |
+|                             | AKS-74U 5.45x39 assault rifle (Zenit build) + AK-74 GEN M3 30-round mag fullfilled with 5.45x39 7N40 ammo  |
 |                             |                                                                                                            |
 | Tarkov eBook "Voice Behind" | Crye Precision Airframe helmet (Tan) + GPNVG-18                                                            |
 |                             | (x5) RGO hand grenade                                                                                      |
 |                             | (x2) Adrenaline injector                                                                                   |
 |                             | (x200) PBP gzh ammo.                                                                                       | 
 
+#### Special Operations Forces - SOF Mod02 | A remake of EOD Inventory including some little changes about the skills of SOF-Mod01. Include more stuff, based in HESOYAM code.
+
+|      Category               |                                                   Content                                                  |
+|:---------------------------:|:----------------------------------------------------------------------------------------------------------:|
+| Skills                      | Lv 19: HideoutManagement.                                                                                  |
+|                             | Lv 25: LightVests, HeavyVests, Crafting.                                                                   |
+|                             | Lv 49: Endurance                                                                                           |
+| Custom content:             | 2 500 000 Roubles. (HESOYAM++)                                                                             |                                                                                     |
+|                             | Lucky Scav Junk box.                                                                                       |
+|                             | T H I C C item case.                                                                                       |
+| T H I C C item case         | (x8) Ammunition case.                                                                                      |
+|                             | (x2) Medicine case.                                                                                        |
+|                             | (x2) Mr. Holodilnick thermal bag                                                                           |
+|                             | (x4) Magazine case
 
 #### Kronzky - GigaChad Profile | This mod adds a new custom profile which lets you start out at the level of some of the top EFT players.
 
