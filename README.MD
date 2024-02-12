@@ -1,5 +1,5 @@
-### Changelog v370.2.2
-- [x] Require AKI 3.7.0
+### Changelog v371.1.2
+- [x] Require AKI 3.7.1++
 
 ### Content
 #### Special Operations Forces - SOF | A remake of EOD Inventory
@@ -18,7 +18,7 @@
 |                   | Memory, Surgery, Aim drills, Hideout management,                                                         | Memory, Surgery, Aim drills, Hideout management,                                                         |
 |                   | Crafting, Attention                                                                                      | Crafting, Attention                                                                                      |
 |                   |                                                                                                          |                                                                                                          |
-| Hideout           | Workbench Lv 3                                                                                           | Workbench Lv 3                                                                                           |
+| Hideout           | Illumination Lv1, Lavatory Lv1, Workbench Lv 3                                                           | Illumination Lv1, Lavatory Lv1, Workbench Lv 3                                                           |
 |                   |                                                                                                          |                                                                                                          |
 | Ammo Changes      | 9x19mm Pst gzh > 9x19mm AP   6.3                                                                         | 9x19mm Pst gzh > 9x19mm AP   6.3                                                                         |
 |                   | 12/70 7mm buckshot -> 12/70   makeshift .50 BMG slug                                                     | 12/70 7mm buckshot -> 12/70   makeshift .50 BMG slug                                                     |
@@ -130,6 +130,10 @@
 |                             | (x2) Medicine case.                                                                                        |
 |                             | (x2) Mr. Holodilnick thermal bag                                                                           |
 |                             | (x4) Magazine case
+
+#### Special Operations Forces - Merged
+- [x] Based in Special Operations Forces Mod01+
+- [x] Content from both sides
 
 #### Kronzky - GigaChad Profile | This mod adds a new custom profile which lets you start out at the level of some of the top EFT players.
 
