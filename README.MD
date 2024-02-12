@@ -1,4 +1,4 @@
-### Changelog v371.1.2
+### Changelog v373.0.1
 - [x] Require AKI 3.7.1++
 
 ### Content
