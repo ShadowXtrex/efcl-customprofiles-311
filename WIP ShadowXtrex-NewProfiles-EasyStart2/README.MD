@@ -1,1 +1,0 @@
-WIP This is in creation progress, based in the profile used for Tournaments in EFT Live
