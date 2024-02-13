@@ -3,7 +3,7 @@
 /*
  * author: ShadowXtrex,
  * Based on code of: Kronzky
- * Version: 376.0.1
+ * Version: 376.0.2
  * Compatible with AKI 3.7.x,
  * Date: 12/02/2024
 */
@@ -41274,11 +41274,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "isSearched": true
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41293,11 +41289,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "isSearched": true
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41306,11 +41298,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                         "parentId": "5fe49444ae6628187a2e77b8",
                                         "slotId": "FirstPrimaryWeapon",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41364,11 +41352,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                         "parentId": "9575e38efe82807a4b7b8ac2",
                                         "slotId": "mod_magazine",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41377,11 +41361,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                         "parentId": "4618dc78f837f52d59a942f1",
                                         "slotId": "mod_magazine",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41390,11 +41370,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                         "parentId": "66af5bdc231c1d5d00344a6f",
                                         "slotId": "mod_magazine",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41447,15 +41423,11 @@ class NewProfiles2 implements IPostDBLoadMod
                                     },
                                     {
                                         "_id": "91c45505d93075bba491996c",
-                                        "_tpl": "647dd2b8a12ebf96c3031655",
+                                        "_tpl": "5cf4e3f3d7f00c06595bc7f0",
                                         "parentId": "cd2fa3d8b068aef33312f16a",
                                         "slotId": "mod_handguard",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41470,11 +41442,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "isSearched": true
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41543,11 +41511,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "isSearched": true
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41561,11 +41525,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "r": 0
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41579,11 +41539,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "r": 0
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -41597,11 +41553,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "r": 0
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50275,11 +50227,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "isSearched": true
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50294,11 +50242,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "isSearched": true
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50307,11 +50251,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                         "parentId": "5fe49444ae6628187a2e77b8",
                                         "slotId": "FirstPrimaryWeapon",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50365,11 +50305,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                         "parentId": "df47d5ba7bf300d6ccd707d4",
                                         "slotId": "mod_magazine",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50378,11 +50314,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                         "parentId": "8f4709e3b625622720b9d0bc",
                                         "slotId": "mod_magazine",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50391,11 +50323,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                         "parentId": "c50399b7ba82ff9dcf84386d",
                                         "slotId": "mod_magazine",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50448,15 +50376,11 @@ class NewProfiles2 implements IPostDBLoadMod
                                     },
                                     {
                                         "_id": "1e66e1ba747396eb0ebd3974",
-                                        "_tpl": "647dd2b8a12ebf96c3031655",
+                                        "_tpl": "5cf4e3f3d7f00c06595bc7f0",
                                         "parentId": "5929c18ede98b409191433c2",
                                         "slotId": "mod_handguard",
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50471,11 +50395,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "isSearched": true
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50544,11 +50464,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "isSearched": true
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50562,11 +50478,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "r": 0
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50580,11 +50492,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "r": 0
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
@@ -50598,11 +50506,7 @@ class NewProfiles2 implements IPostDBLoadMod
                                             "r": 0
                                         },
                                         "upd": {
-                                            "StackObjectsCount": 1,
-                                            "Repairable": {
-                                                "Durability": 100,
-                                                "MaxDurability": 100
-                                            }
+                                            "StackObjectsCount": 1
                                         }
                                     },
                                     {
