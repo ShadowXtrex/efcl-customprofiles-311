@@ -21,12 +21,12 @@
 
     "sof7p": {
         "_COMMENT": "Enable Special Operations Forces '7' Plus profile.",
-        "Enabled": false
+        "Enabled": true
     },
 
     "worse": {
-        "_COMMENT": "Enable WorseThan profile. [DO NOT ENABLE IT. IS NOT RELEASED YET]",
-        "Enabled": false
+        "_COMMENT": "Enable WorseThan profile.",
+        "Enabled": true
     },
 
     "gigachad": {

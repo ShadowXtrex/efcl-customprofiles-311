@@ -1,5 +1,5 @@
-### Changelog v376.0.1
-- [x] Require AKI 3.7.1++
+### Changelog v380.0.0
+- [x] Require AKI 3.8.0++
 
 ### Content
 #### Special Operations Forces '5' - SOF5 | A remake of EOD Inventory
@@ -209,6 +209,8 @@
 - [x] All trader & flea market items are unlocked (even those that normally require certain quests to be completed).
 - [x] Startup Stash contains plenty of money, typical streamer loadouts, useful keys and meta weapons.
 
+#### By Request 1 - Stormbringer
+Basically is same as Edge of darkness but with stash level 1 and an alpha container.
 
 #### Any issue?
 If you have a account in the internal repo, you can report it into issues tab [here](https://dev.sp-tarkov.com/ShadowXtrex/NewProfiles/issues)
