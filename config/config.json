@@ -1,35 +1,35 @@
 {
-    "sof5": {
+    "sof5_e": {
         "_COMMENT": "Enable Special Operations Forces profile '5'.",
         "Enabled": true
     },
 
-    "sof5p": {
+    "sof5p_e": {
         "_COMMENT": "Enable Special Operations Forces '5' Plus profile.",
         "Enabled": true
     },
 
-    "sof5pm": {
+    "sof5pm_e": {
         "_COMMENT": "Enable Special Operations Forces '5' Plus Merged (USEC/BEAR)",
         "Enabled": true
     },
 
-    "sof7": {
+    "sof7_e": {
         "_COMMENT": "Enable Special Operations Forces profile '7'.",
         "Enabled": true
     },
 
-    "sof7p": {
+    "sof7p_e": {
         "_COMMENT": "Enable Special Operations Forces '7' Plus profile.",
         "Enabled": true
     },
 
-    "worse": {
+    "worse_e": {
         "_COMMENT": "Enable WorseThan profile.",
         "Enabled": true
     },
 
-    "gigachad": {
+    "gigachad_e": {
         "_COMMENT": "Enable GigaChad Profile.",
         "Enabled": true
     }

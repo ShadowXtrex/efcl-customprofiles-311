@@ -17,7 +17,6 @@ import { DependencyContainer } from "tsyringe";
 //Loaders
 import { IPreAkiLoadMod } from "@spt-aki/models/external/IPreAkiLoadMod";
 import { IPostDBLoadMod } from "@spt-aki/models/external/IPostDBLoadMod";
-import { PreAkiModLoader } from "@spt-aki/loaders/PreAkiModLoader";
 
 //Utils
 import { ILogger } from "@spt-aki/models/spt/utils/ILogger";
@@ -30,7 +29,7 @@ import { DatabaseServer } from "@spt-aki/servers/DatabaseServer";
 class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
 {
     private mod_p = require('path');
-    private mod_i = require("../packaje.json");
+    private mod_i = require("../package.json");
     private logger: ILogger;
 
     // ProfileNames
@@ -44,22 +43,14 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
 
     public preAkiLoad (container: DependencyContainer): void
     {
-        this.logger = container.resolve<ILogger>("WistonLogger");
+        this.logger = container.resolve<ILogger>("WinstonLogger");
         this.logger.logWithColor(`Loading ${this.mod_i.name} v${this.mod_i.version}`,LogTextColor.CYAN,LogBackgroundColor.BLACK);
     }
 
     public postDBLoad(container: DependencyContainer): void
     {
-        this.logger = container.resolve<ILogger>("WistonLogger");
-        this.logger.logWithColor(`[${this.mod_i.name}] Actual Task: Checking enabled profiles to add to aki-launcher`,LogTextColor.CYAN,LogBackgroundColor.BLACK);
-
-        if (typeof this.sof5_e.Enabled === "boolean"){if (this.sof5_e.Enabled) { this.logger.success(`[Enabled] ${this.sof5_i}`);}}
-        if (typeof this.sof5p_e.Enabled === "boolean"){if (this.sof5p_e.Enabled) { this.logger.success(`[Enabled] ${this.sof5p_i}`);}}
-        if (typeof this.sof5pm_e.Enabled === "boolean"){if (this.sof5pm_e.Enabled) { this.logger.success(`[Enabled] ${this.sof5pm_i}`);}}
-        if (typeof this.sof7_e.Enabled === "boolean"){if (this.sof7_e.Enabled) { this.logger.success(`[Enabled] ${this.sof7_i}`);}}
-        if (typeof this.sof7p_e.Enabled === "boolean"){if (this.sof7p_e.Enabled) { this.logger.success(`[Enabled] ${this.sof7p_i}`);}}
-        if (typeof this.worse_e.Enabled === "boolean"){if (this.worse_e.Enabled) { this.logger.success(`[Enabled] ${this.worse_i}`);}}
-        if (typeof this.gigachad_e.Enabled === "boolean"){if (this.gigachad_e.Enabled) { this.logger.success(`[Enabled] ${this.gigachad_i}`);}}
+        this.logger = container.resolve<ILogger>("WinstonLogger");
+        this.logger.logWithColor(`[${this.mod_i.name}] Actual Task: Adding profiles to Aki-Launcher`,LogTextColor.CYAN,LogBackgroundColor.BLACK);
         
         this.add5Profiles(container);
         this.add7Profiles(container);
@@ -68,10 +59,11 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
 
     public add5Profiles(container: DependencyContainer): void
     {
+        this.logger = container.resolve<ILogger>("WinstonLogger");
         const profiles = container.resolve<DatabaseServer>("DatabaseServer").getTables().templates.profiles;
-        const { sof5, sof5p, sof5pm } = require("../config/config.json");
+        const { sof5_e, sof5p_e, sof5pm_e } = require("../config/config.json");
         
-        if (typeof sof5.Enabled === "boolean"){if (sof5.Enabled){
+        if (typeof sof5_e.Enabled === "boolean"){if (sof5_e.Enabled){
             profiles["Special Operations Forces '5'"] =
             {
                 "descriptionLocaleKey": "Same as EoD in 'soul'. Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.",
@@ -8900,7 +8892,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             this.logger.success(`[Loaded]${this.sof5_i}`);
         }}
 
-        if (typeof sof5p.Enabled === "boolean"){if (sof5p.Enabled){
+        if (typeof sof5p_e.Enabled === "boolean"){if (sof5p_e.Enabled){
             profiles["Special Operations Forces '5' Plus"] =
             {
                 "descriptionLocaleKey": "Same as SOF, but weapons have more mods, and some Gifts are added with the ammo upgrade included.",
@@ -19494,7 +19486,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             this.logger.success(`[Loaded]${this.sof5p_i}`);
         }}
 
-        if (typeof sof5pm.Enabled === "boolean"){if (sof5pm.Enabled){
+        if (typeof sof5pm_e.Enabled === "boolean"){if (sof5pm_e.Enabled){
             profiles["Special Operations Forces '5' Plus Merged"] =
             {
                 "descriptionLocaleKey": "Same as SOF-Mod01 but you can play as BEAR or USEC and you will receive the equipment from both sides.",
@@ -38052,10 +38044,11 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
 
     public add7Profiles(container: DependencyContainer): void
     {
+        this.logger = container.resolve<ILogger>("WinstonLogger");
         const profiles = container.resolve<DatabaseServer>("DatabaseServer").getTables().templates.profiles;
-        const { sof7, sof7p } = require("../config/config.json");
+        const { sof7_e, sof7p_e } = require("../config/config.json");
         
-        if (typeof sof7.Enabled === "boolean"){if (sof7.Enabled){
+        if (typeof sof7_e.Enabled === "boolean"){if (sof7_e.Enabled){
             profiles["Special Operations Forces '7'"] =
             {
                 "descriptionLocaleKey": "Same content as Mod01 but with caliber 7.xx ammo instead 5.xx ammo",
@@ -47093,7 +47086,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             this.logger.success(`[Loaded]${this.sof7_i}`);
         }}
 
-        if (typeof sof7p.Enabled === "boolean"){if (sof7p.Enabled){
+        if (typeof sof7p_e.Enabled === "boolean"){if (sof7p_e.Enabled){
             profiles["Special Operations Forces '7' Plus"] =
             {
                 "descriptionLocaleKey": "Same content as Mod01 but with caliber 7.xx ammo instead 5.xx ammo",
@@ -57908,10 +57901,11 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
 
     public addOtherProfiles(container: DependencyContainer): void
     {
+        this.logger = container.resolve<ILogger>("WinstonLogger");
         const profiles = container.resolve<DatabaseServer>("DatabaseServer").getTables().templates.profiles;
-        const { worse, gigachad } = require("../config/config.json");
+        const { worse_e, gigachad_e } = require("../config/config.json");
 
-        if (typeof worse.Enabled === "boolean"){if (worse.Enabled){
+        if (typeof worse_e.Enabled === "boolean"){if (worse_e.Enabled){
             profiles["WorseThan "] =
             {
                 "descriptionLocaleKey": "Based in Standard Edition but worse. But with 'some money'. Shitty ammo, weapons in bad state, and traders with negative standing.",
@@ -62427,7 +62421,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             this.logger.success(`[Loaded]${this.worse_i}`);
         }}
 
-        if (typeof gigachad.Enabled === "boolean"){if (gigachad.Enabled){
+        if (typeof gigachad_e.Enabled === "boolean"){if (gigachad_e.Enabled){
             profiles["Kronzky-GigaChad"] =
             {
                 "descriptionLocaleKey": "Custom profile which lets you start out at the level of some of the top EFT players.",
@@ -95817,7 +95811,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                     }
                 }
             }
-            this.logger.success(`[Loaded]${this.worse_i}`);
+            this.logger.success(`[Loaded]${this.gigachad_i}`);
         }}
     }
 }

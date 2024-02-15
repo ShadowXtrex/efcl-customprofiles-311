@@ -1,26 +1,26 @@
 {
-    "name": "NewProfiles2",
-    "version": "376.0.3",
-    "main": "src/NewProfiles2.js",
+    "name": "New_Profiles",
+    "version": "380.0.0",
+    "main": "src/NewProfiles2_dev.js",
     "license": "MIT",
     "author": "ShadowXtrex",
-    "akiVersion": "~3.7",
+    "akiVersion": "~3.8",
     "scripts": {
         "setup": "npm i",
         "build": "node ./build.mjs",
         "buildinfo": "node ./build.mjs --verbose"
     },
     "devDependencies": {
-        "@types/node": "18.18.4",
-        "@typescript-eslint/eslint-plugin": "6.7.5",
-        "@typescript-eslint/parser": "6.7.5",
+        "@types/node": "20.10.5",
+        "@typescript-eslint/eslint-plugin": "6.15.0",
+        "@typescript-eslint/parser": "6.15.0",
         "archiver": "^6.0",
-        "eslint": "8.51.0",
+        "eslint": "8.56.0",
         "fs-extra": "^11.1",
         "ignore": "^5.2",
         "os": "^0.1",
         "tsyringe": "4.8.0",
-        "typescript": "5.2.2",
+        "typescript": "5.3.3",
         "winston": "3.11.0"
     }
 
