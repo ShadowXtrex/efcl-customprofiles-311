@@ -1,3 +1,4 @@
+/* eslint-disable prefer-const */
 /* eslint-disable @typescript-eslint/brace-style */
 /* eslint-disable @typescript-eslint/no-var-requires */
 /* eslint-disable @typescript-eslint/naming-convention */
@@ -8,7 +9,7 @@
  * Based on code of: Kronzky
  * Version: 380.0.0
  * Compatible with AKI 3.8.0,
- * Date: 15/02/2024
+ * Date: 23/02/2024
 */
 
 //Dependencies
@@ -33,13 +34,10 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
     private logger: ILogger;
 
     // ProfileNames
-    private sof5_i = "Special Operations Forces '5' Profile";private sof5p_i = "Special Operations Forces '5' Plus Profile";private sof5pm_i = "Special Operations Forces '5' Plus Merged Profile";
-    private sof7_i = "Special Operations Forces '7' Profile";private sof7p_i = "Special Operations Forces '7' Plus Profile";
-    private worse_i = "Worse Than Profile";private gigachad_i = "Kronzky-GigaChad Profile";
-
-    private sof5_e = require("../config/config.json");private sof5p_e = require("../config/config.json");private sof5pm_e = require("../config/config.json");
-    private sof7_e = require("../config/config.json");private sof7p_e = require("../config/config.json");
-    private worse_e = require("../config/config.json");private gigachad_e = require("../config/config.json");
+    private sof5_i = "Special Operations Forces '5'"; private sof5p_i = "Special Operations Forces '5' Plus'"; private sof5pm_i = "Special Operations Forces '5' Plus Merged'";
+    private sof7_i = "Special Operations Forces '7'"; private sof7p_i = "Special Operations Forces '7' Plus";
+    private worse_i = "Worse Than"; private gigachad_i = "Kronzky-GigaChad";
+    private tassorts_i = "Quests reward items";
 
     public preAkiLoad (container: DependencyContainer): void
     {
@@ -47,23 +45,18 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
         this.logger.logWithColor(`Loading ${this.mod_i.name} v${this.mod_i.version}`,LogTextColor.CYAN,LogBackgroundColor.BLACK);
     }
 
-    public postDBLoad(container: DependencyContainer): void
+    public postDBLoad(container: DependencyContainer): void 
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
         this.logger.logWithColor(`[${this.mod_i.name}] Actual Task: Adding profiles to Aki-Launcher`,LogTextColor.CYAN,LogBackgroundColor.BLACK);
-        
-        this.add5Profiles(container);
-        this.add7Profiles(container);
-        this.addOtherProfiles(container);
-    }
 
-    public add5Profiles(container: DependencyContainer): void
-    {
-        this.logger = container.resolve<ILogger>("WinstonLogger");
         const profiles = container.resolve<DatabaseServer>("DatabaseServer").getTables().templates.profiles;
-        const { sof5_e, sof5p_e, sof5pm_e } = require("../config/config.json");
+        const traderID = container.resolve<DatabaseServer>("DatabaseServer").getTables().traders;
+
+        const { sof5, sof5p, sof5pm, sof7, sof7p, worse, gigachad, tassorts } = require("../config/config.json");
         
-        if (typeof sof5_e.Enabled === "boolean"){if (sof5_e.Enabled){
+        // SOF 5 Profiles
+        if (typeof sof5.Enabled === "boolean"){if (sof5.Enabled){
             profiles["Special Operations Forces '5'"] =
             {
                 "descriptionLocaleKey": "Same as EoD in 'soul'. Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.",
@@ -8892,7 +8885,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             this.logger.success(`[Loaded]${this.sof5_i}`);
         }}
 
-        if (typeof sof5p_e.Enabled === "boolean"){if (sof5p_e.Enabled){
+        if (typeof sof5p.Enabled === "boolean"){if (sof5p.Enabled){
             profiles["Special Operations Forces '5' Plus"] =
             {
                 "descriptionLocaleKey": "Same as SOF, but weapons have more mods, and some Gifts are added with the ammo upgrade included.",
@@ -19486,7 +19479,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             this.logger.success(`[Loaded]${this.sof5p_i}`);
         }}
 
-        if (typeof sof5pm_e.Enabled === "boolean"){if (sof5pm_e.Enabled){
+        if (typeof sof5pm.Enabled === "boolean"){if (sof5pm.Enabled){
             profiles["Special Operations Forces '5' Plus Merged"] =
             {
                 "descriptionLocaleKey": "Same as SOF-Mod01 but you can play as BEAR or USEC and you will receive the equipment from both sides.",
@@ -38040,15 +38033,9 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             }
             this.logger.success(`[Loaded]${this.sof5pm_i}`);
         }}
-    }
 
-    public add7Profiles(container: DependencyContainer): void
-    {
-        this.logger = container.resolve<ILogger>("WinstonLogger");
-        const profiles = container.resolve<DatabaseServer>("DatabaseServer").getTables().templates.profiles;
-        const { sof7_e, sof7p_e } = require("../config/config.json");
-        
-        if (typeof sof7_e.Enabled === "boolean"){if (sof7_e.Enabled){
+        // SOF 7 Profiles
+        if (typeof sof7.Enabled === "boolean"){if (sof7.Enabled){
             profiles["Special Operations Forces '7'"] =
             {
                 "descriptionLocaleKey": "Same content as Mod01 but with caliber 7.xx ammo instead 5.xx ammo",
@@ -38681,7 +38668,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "06dc8a700b64140845a2d7d2",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "f4f2a8deda8ad35e0271b3b4",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -38702,7 +38689,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "178a992b21fbfda31a1ef303",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "4840c34984c9a1df944b7712",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -38723,7 +38710,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "a7702435e177f172e192885a",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "3531685bb6aee220778628f7",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -38756,7 +38743,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "b9dcef96158d6a318baca8c4",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "location": {
                                         "isSearched": true,
                                         "r": 0,
@@ -39471,7 +39458,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "272967aac56763fe8f8d3208",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "location": {
                                         "isSearched": true,
                                         "r": 0,
@@ -39522,7 +39509,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "ed0ce654cb4be60b0de43d38",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "5ac060aa585df71a87700c83",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -39543,7 +39530,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "e8d35ff8d94338f4f40022ce",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "f7443151432de30ddf179c9f",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -39564,7 +39551,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "4eb3c5d9303e41c38e5bc581",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "c05030a99363f71b34c67f16",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -39600,7 +39587,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "19eeadbcf7c18c21291dca49",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "9f610bb54d4d7fef784fdd60",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -40455,7 +40442,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "d33c0c8e7bdeda7bc0ea8bd3",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "77cf99433c1c3450048f6951",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -40464,7 +40451,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "f681a70ff8f17d868f8a94b6",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "location": {
                                         "isSearched": true,
                                         "r": 0,
@@ -40479,7 +40466,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "635dddebd0a5be79b2987b78",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "location": {
                                         "isSearched": true,
                                         "r": 0,
@@ -40506,7 +40493,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "1f38b32f90f4aa9dfe585de6",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "1419c964e56ac98b36386a33",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -40574,7 +40561,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "16947e61cde08f188e46c94a",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "a4fa5874362b375720d0f7c6",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -40595,7 +40582,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "73f41c1910f0953054b8ba97",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "e87bd59abbb140d7dc12245f",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -41668,7 +41655,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "3ba1c4439bfc2a99dea26cea",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "0dc0a022146ee8722d7b56ed",
                                     "slotId": "cartridges",
                                     "location": 0,
@@ -47086,7 +47073,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             this.logger.success(`[Loaded]${this.sof7_i}`);
         }}
 
-        if (typeof sof7p_e.Enabled === "boolean"){if (sof7p_e.Enabled){
+        if (typeof sof7p.Enabled === "boolean"){if (sof7p.Enabled){
             profiles["Special Operations Forces '7' Plus"] =
             {
                 "descriptionLocaleKey": "Same content as Mod01 but with caliber 7.xx ammo instead 5.xx ammo",
@@ -47719,7 +47706,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "00cb25f5a1279ff3aaf042a5",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "adbb098ba91741b2839cbde7",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -47740,7 +47727,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "9b7efec116c6fe9ece03882f",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "b7e540149f887bbf31a687d8",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -47761,7 +47748,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "cc43042a36709969ac7079b6",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "5da2d0bc0770030aaa5fcad9",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -47794,7 +47781,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "5b9b3d0e4da1559294c36f86",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "location": {
                                         "isSearched": true,
                                         "r": 0,
@@ -48509,7 +48496,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "fae043fad2c54a6f3c52bf38",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "location": {
                                         "isSearched": true,
                                         "r": 0,
@@ -48560,7 +48547,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "a626fbacce7268906b37ab09",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "57f2f5a95cae79c7fbf4f463",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -48581,7 +48568,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "1d97558883e880fead67e86f",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "b3a7df0071474d17d6661b48",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -48602,7 +48589,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "5650ec35c023a4b8e85ea0dd",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "f88d064af7a6758c55073495",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -48638,7 +48625,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "4b30d3a533ced40a550c2a99",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "1cdcca10557072290c15ef5a",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -49493,7 +49480,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "b470dd8ae93c07f584930c05",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "1bec480032e82701dca47f31",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -49502,7 +49489,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "468f99b1c15b24e8ef4c8ef0",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "location": {
                                         "isSearched": true,
                                         "r": 0,
@@ -49517,7 +49504,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "5f826428d74c03af5d1325b1",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "location": {
                                         "isSearched": true,
                                         "r": 0,
@@ -49544,7 +49531,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "229cbcf4fb1ad1d236ea66f7",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "bfa07c88ab7dd4e3ceb887e5",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -49612,7 +49599,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "8e3c4a95ba7fac77facbe54c",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "89a98cb7554003456e671b7d",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -49633,7 +49620,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "89572d4c48bf3aaab523f7ca",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "45ae0f62b09b34a75df20814",
                                     "slotId": "cartridges",
                                     "upd": {
@@ -50706,7 +50693,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 },
                                 {
                                     "_id": "d9ce8fadc2d2ae176ccfb0aa",
-                                    "_tpl": "59e4cf5286f7741778269d8a",
+                                    "_tpl": "64b7af434b75259c590fa893",
                                     "parentId": "4efabf3ba0b7c4052ff13736",
                                     "slotId": "cartridges",
                                     "location": 0,
@@ -57897,15 +57884,9 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             }
             this.logger.success(`[Loaded]${this.sof7p_i}`);
         }}
-    }
 
-    public addOtherProfiles(container: DependencyContainer): void
-    {
-        this.logger = container.resolve<ILogger>("WinstonLogger");
-        const profiles = container.resolve<DatabaseServer>("DatabaseServer").getTables().templates.profiles;
-        const { worse_e, gigachad_e } = require("../config/config.json");
-
-        if (typeof worse_e.Enabled === "boolean"){if (worse_e.Enabled){
+        // Other Profiles
+        if (typeof worse.Enabled === "boolean"){if (worse.Enabled){
             profiles["WorseThan "] =
             {
                 "descriptionLocaleKey": "Based in Standard Edition but worse. But with 'some money'. Shitty ammo, weapons in bad state, and traders with negative standing.",
@@ -62421,7 +62402,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
             this.logger.success(`[Loaded]${this.worse_i}`);
         }}
 
-        if (typeof gigachad_e.Enabled === "boolean"){if (gigachad_e.Enabled){
+        if (typeof gigachad.Enabled === "boolean"){if (gigachad.Enabled){
             profiles["Kronzky-GigaChad"] =
             {
                 "descriptionLocaleKey": "Custom profile which lets you start out at the level of some of the top EFT players.",
@@ -95812,6 +95793,14 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                 }
             }
             this.logger.success(`[Loaded]${this.gigachad_i}`);
+        }}
+
+        // Assorts
+        if (typeof tassorts.Enabled === "boolean"){if (tassorts.Enabled){
+            for (let t_assort in traderID){let trader = traderID[t_assort];
+                if (trader.questassort!=null){trader.questassort.success = {};}
+            }
+            this.logger.success(`[Unlocked]${this.tassorts_i}`);
         }}
     }
 }
