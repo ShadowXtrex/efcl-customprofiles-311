@@ -53687,99 +53687,77 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "_tpl": "65731b46cea9255e2102360a",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Soft_armor_front",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "28e6e06a3f464788f62504d8",
                                     "_tpl": "65731b4fcea9255e2102360e",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Soft_armor_back",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "b952e2c465ed6c34c4d8ec85",
                                     "_tpl": "65731b576e709cddd001ec3f",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Soft_armor_left",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "8f1d62cc16ba6bc533e5437d",
                                     "_tpl": "65731b60ff6dc44a7d068c4a",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "soft_armor_right",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "a4ce8a85aa27b28712483933",
                                     "_tpl": "65731b666e709cddd001ec43",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Collar",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "56754e60096e94a84dc48a38",
                                     "_tpl": "65731b716e709cddd001ec47",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Groin",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "05d7d80943b26e8f24a47165",
                                     "_tpl": "65731b6b6042b0f210020ef6",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Groin_back",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "f7bfa3fb11eb6ec35cc7d9e0",
                                     "_tpl": "656f664200d62bcd2e024077",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Front_plate",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "69b100b7566e9cc956e6da9b",
                                     "_tpl": "654a4f8bc721968a4404ef18",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Left_side_plate",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "e650ad1a7774cce6f00adfff",
                                     "_tpl": "654a4f8bc721968a4404ef18",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Right_side_plate",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "d81d0d21cb84675ba4a5c6c0",
                                     "_tpl": "657b2797c3dbcb01d60c35ea",
                                     "parentId": "6bad0be7363ab487b6716938",
                                     "slotId": "Back_plate",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "d1f7e0a304b13f4d37aa3f47",
@@ -54084,54 +54062,42 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "_tpl": "6570f6e774d84423df065f21",
                                     "parentId": "4ceef9a3612777a11bebe777",
                                     "slotId": "Soft_armor_front",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "591362833f196a9ba472b2fa",
                                     "_tpl": "6570f71dd67d0309980a7af8",
                                     "parentId": "4ceef9a3612777a11bebe777",
                                     "slotId": "Soft_armor_back",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "29ee6264d51b7247a43e980c",
                                     "_tpl": "6570f74774d84423df065f25",
                                     "parentId": "4ceef9a3612777a11bebe777",
                                     "slotId": "Soft_armor_left",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "54045cabcbe9c18623e075b5",
                                     "_tpl": "6570f79c4c65ab77a6015121",
                                     "parentId": "4ceef9a3612777a11bebe777",
                                     "slotId": "soft_armor_right",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "208141b7079079d1d4f3f076",
                                     "_tpl": "656fa25e94b480b8a500c0e0",
                                     "parentId": "4ceef9a3612777a11bebe777",
                                     "slotId": "Front_plate",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "eeaf0f37cb5ac641d710daf4",
                                     "_tpl": "656fa25e94b480b8a500c0e0",
                                     "parentId": "4ceef9a3612777a11bebe777",
                                     "slotId": "Back_plate",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "0b2fc3ad331469bcdac96877",
@@ -54150,18 +54116,14 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "_tpl": "657f8ec5f4c82973640b234c",
                                     "parentId": "0b2fc3ad331469bcdac96877",
                                     "slotId": "Helmet_top",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "bf4b298520feec8d8975f0fe",
                                     "_tpl": "657f8f10f4c82973640b2350",
                                     "parentId": "0b2fc3ad331469bcdac96877",
                                     "slotId": "Helmet_back",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "1910761a1dce8e11fe9634a9",
@@ -56463,8 +56425,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "5fe49444ae6628187a2e78b8",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -56581,8 +56542,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "5fe49444ae6628187a2e78b8",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -56597,8 +56557,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "5fe49444ae6628187a2e78b8",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -57819,36 +57778,28 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "_tpl": "6570e025615f54368b04fcb0",
                                     "parentId": "d87190b7cf82e67c654e7104",
                                     "slotId": "Soft_armor_front",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "394bd36643b31bbd0f862332",
                                     "_tpl": "6570e0610b57c03ec90b96ef",
                                     "parentId": "d87190b7cf82e67c654e7104",
                                     "slotId": "Soft_armor_back",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "0be48d0c0b836ad4f0ee3887",
                                     "_tpl": "656fad8c498d1b7e3e071da0",
                                     "parentId": "d87190b7cf82e67c654e7104",
                                     "slotId": "Front_plate",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "405526e6b22055990ae5d4be",
                                     "_tpl": "656fad8c498d1b7e3e071da0",
                                     "parentId": "d87190b7cf82e67c654e7104",
                                     "slotId": "Back_plate",
-                                    "upd": {
-                                        "SpawnedInSession": true
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "69e6027655a6ac4035dfe475",
@@ -60222,9 +60173,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                         "isSearched": true
                                     },
                                     "parentId": "5fe49a0e2694b0755a504876",
-                                    "upd": {
-                                        "SpawnedInSession": false
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "5322743d930b783ebe0f67e7",
@@ -60299,9 +60248,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                         "isSearched": true
                                     },
                                     "parentId": "5fe49a0e2694b0755a504876",
-                                    "upd": {
-                                        "SpawnedInSession": false
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "b72fdcd69f2963d19d3c57d4",
@@ -60376,9 +60323,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                         "isSearched": true
                                     },
                                     "parentId": "5fe49a0e2694b0755a504876",
-                                    "upd": {
-                                        "SpawnedInSession": false
-                                    }
+                                    "upd": {}
                                 },
                                 {
                                     "_id": "fb51839bc2bcb1285226576a",
@@ -62045,8 +61990,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "5fe49a0e2694b0755a504876",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -62157,8 +62101,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "slotId": "FirstPrimaryWeapon",
                                     "parentId": "2015e18287bca94c20f4eec4",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -62251,8 +62194,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "5fe49a0e2694b0755a504876",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -62375,8 +62317,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "5fe49a0e2694b0755a504876",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -62391,8 +62332,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "5fe49a0e2694b0755a504876",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -71219,7 +71159,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "07c2715bf8785ff3ccdf4148",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": true
                                         }
@@ -71291,8 +71230,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "07c2715bf8785ff3ccdf4148",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -71361,8 +71299,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "07c2715bf8785ff3ccdf4148",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -71431,8 +71368,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -71501,8 +71437,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -71625,7 +71560,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "07c2715bf8785ff3ccdf4148",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": false
                                         }
@@ -71680,7 +71614,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": true
                                         }
@@ -71936,7 +71869,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": true
                                         }
@@ -72039,7 +71971,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": true
                                         }
@@ -72141,8 +72072,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "caaef964ec9343b3e24aafff",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -72157,8 +72087,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "caaef964ec9343b3e24aafff",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -72173,8 +72102,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "caaef964ec9343b3e24aafff",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -72189,8 +72117,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "caaef964ec9343b3e24aafff",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 }
                             ],
@@ -81072,7 +80999,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "07c2715bf8785ff3ccdf4148",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": true
                                         }
@@ -81144,8 +81070,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "07c2715bf8785ff3ccdf4148",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -81214,8 +81139,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "07c2715bf8785ff3ccdf4148",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -81284,8 +81208,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -81354,8 +81277,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -81478,7 +81400,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "07c2715bf8785ff3ccdf4148",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": false
                                         }
@@ -81533,7 +81454,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": true
                                         }
@@ -81789,7 +81709,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": true
                                         }
@@ -81892,7 +81811,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     "parentId": "b6d630e5fab2dbecde7bc3d5",
                                     "upd": {
                                         "StackObjectsCount": 1,
-                                        "SpawnedInSession": false,
                                         "Foldable": {
                                             "Folded": true
                                         }
@@ -81994,8 +81912,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "caaef964ec9343b3e24aafff",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -82010,8 +81927,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "caaef964ec9343b3e24aafff",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -82026,8 +81942,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "caaef964ec9343b3e24aafff",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 },
                                 {
@@ -82042,8 +81957,7 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                     },
                                     "parentId": "caaef964ec9343b3e24aafff",
                                     "upd": {
-                                        "StackObjectsCount": 1,
-                                        "SpawnedInSession": false
+                                        "StackObjectsCount": 1
                                     }
                                 }
                             ],
