@@ -1,8 +1,8 @@
-### Changelog v380.0.0
-- [x] Require AKI 3.8.0++
+### Changelog v376.1.2
+- [x] Require AKI 3.7.1++
 
 ### Content
-#### Special Operations Forces '5' - SOF5 | A remake of EOD Inventory
+#### Special Operations Forces '5' - SOF5 | Same as EoD in 'soul'. Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
 
 |      Category     |                                                   USEC                                                   |                                                   BEAR                                                   |
 |:-----------------:|:--------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------:|
@@ -85,7 +85,8 @@
 |                   | IFAK individual first aid kit > AFAK tactical individual first aid kit                                   | IFAK individual first aid kit > AFAK tactical individual first aid kit                                   |
 |                   | Esmarch tourniquet > CAT hemostatic tourniquet                                                           |                                                                                                          |
 
-#### Special Operations Forces '5' Plus - SOF5P | A remake of EOD Inventory including some changes about SOF. Weapons with Foregrip and Char. handler. Also include Predator and Voice Behind Ebooks, and ETS Gifts, with the ammo changes.
+
+#### Special Operations Forces '5' Plus - SOF5Plus | Same as SOF5, but weapons have more mods, and some Gifts are added with the ammo upgrade included.
 
 |     Category    |                          USEC                         |                    BEAR                   |
 |:---------------:|:-----------------------------------------------------:|:-----------------------------------------:|
@@ -137,8 +138,8 @@
 |                   |                                                                                                          |                                                                                                          |
 | Ammo Changes      | 9x19mm Pst gzh > 9x19mm AP 6.3                                                                           | 9x19mm Pst gzh > 9x19mm AP 6.3                                                                           |
 |                   | 12/70 7mm buckshot -> 12/70 makeshift .50 BMG slug                                                       | 12/70 7mm buckshot -> 12/70 makeshift .50 BMG slug                                                       |
-|                   | 5.56x45mm M855 > 7.62x51mm M62 Tracer                                                                    | 5.45x39mm PS gs > 7.62x39mm T-45M1 gzh                                                                   |
-|                   | 7.62x51mm M80 > 7.62x51mm M61                                                                            | 5.45x39mm BP gs > 5.45x39mm BP gzh                                                                       |
+|                   | 5.56x45mm M855 > 7.62x51mm M62 Tracer                                                                    | 5.45x39mm PS gs > 7.62x39mm PP gzh                                                                   |
+|                   | 7.62x51mm M80 > 7.62x51mm M61                                                                            | 5.45x39mm BP gs > 7.62x39mm BP gzh                                                                       |
 |                   |                                                                                                          | 7.62x54mm R LPS gzh > 7.62x51mm M62 Tracer                                                               |
 |                   |                                                                                                          |                                                                                                          |
 | Mags Changes      | 5.56x45 Colt AR-15 STANAG 30-round magazine > FN SCAR-H 7.62x51 20-round magazine                        | AK-74 5.45x39 6L23 30-round magazine > AK-74 7.62x39 Magpul PMAG 30 GEN M3 30-round magazine             |
@@ -166,11 +167,11 @@
 |                   |                                                                                                          |                                                                                                          |
 |                   | SCAR-H                                                                                                   | AKMN                                                                                                     |
 |                   | Pistolgrip: AR-15 Magpul MOE pistol grip (FDE)                                                           | Pistolgrip: AK Zenit RK-3                                                                                |
-|                   | Stock: FN SCAR folding polymer stock (FDE)                                                               | StockTube: AKM/AK-74 CAA AKTS buffer tube                                                                |
+|                   | Stock: FN SCAR folding polymer stock                                                                     | StockTube: AKM/AK-74 CAA AKTS buffer tube                                                                |
 |                   | RearSight: Magpul MBUUS Gen2 flip-up rear sight                                                          | Stock: KRISS Defiance DS150 stock (FDE)                                                                  |
 |                   | FrontSight: Magpul MBUUS Gen2 flip-up front sight                                                        | Handguard: AK 5.45 Design Aggressor                                                                      |
 |                   | Muzzle: AR-10 Lantac Dragon 7.62x51 muzzle brake-compensator                                             | Muzzle: AKM thread type JMac Customs RRD-4C 7.62x39 muzzle brake                                         |
-|                   |                                                                                                          | Dust cover: AK FAB Defence PDC dust cover                                                                |
+|                   | Receiver: FN SCAR-H 7.62x51 upper receiver (FDE)                                                         | Dust cover: AK FAB Defence PDC dust cover                                                                |
 |                   |                                                                                                          |                                                                                                          |
 |                   | MDR                                                                                                      | AK-103                                                                                                   |
 |                   | PistolGrip: MDR pistol grip (FDE)                                                                        | Pistolgrip: AK Custom Arms AGS-74 PRO + Sniper Kit                                                       |
@@ -202,6 +203,45 @@
 |                   | IFAK individual first aid kit > AFAK tactical individual first aid kit                                   | IFAK individual first aid kit > AFAK tactical individual first aid kit                                   |
 |                   | Esmarch tourniquet > CAT hemostatic tourniquet                                                           |                                                                                                          |
 
+
+#### Special Operations Forces '7' Plus - SOF7Plus | Same as SOF7, but weapons have more mods, and some Gifts are added with the ammo upgrade included.
+
+|     Category    |                          USEC                         |                    BEAR                   |
+|:---------------:|:-----------------------------------------------------:|:-----------------------------------------:|
+| Weapon Changes: | SCAR-H                                                | AKMN                                      |
+|                 | Foregrip: Hera Arms CQR tactical foregrip             | Foregrip: Zenit RK-2 tactical foregrip    |
+|                 |                                                       | Ch Handle: AK CSS knurled charging handle |
+|                 | MDR                                                   | RPK-16                                    |
+|                 | Foregrip: Zenit RK-1 tactical foregrip on B-25U mount | Foregrip: Zenit RK-2 tactical foregrip    |
+|                 |                                                       | Ch Handle: AK CSS knurled charging handle |
+|                 | MP5                                                   | PP-19-01                                  |
+|                 | Foregrip: Stark SE-5 Express Forward foregrip         | Foregrip: Zenit RK-0 tactical foregrip    |
+|                 |                                                       | Ch Handle: AK CSS knurled charging handle |
+
+|             Code            |                                                   Content                                                  |
+|:---------------------------:|:----------------------------------------------------------------------------------------------------------:|
+| ETS Gift                    | Keycard holder case                                                                                        |
+|                             | (x300) 7.62x51mm M993 ammo                                                                                 |
+|                             | (x8) FN SCAR-H 20-round mag                                                                                |
+|                             | T H I C C Weapon case                                                                                      |
+|                             | FN SCAR-H 7.62x51 (FDE) like Contract Wars + FN SCAR-H 20-round mag                                        |
+|                             | Muzzle: AR-10 CMMG SV Brake 7.62x51 muzzle brake                                                           |
+|                             |                                                                                                            |
+| Tarkov eBook "Predator"     | (x100) PBP gzh ammo                                                                                        |
+|                             | P226R Tactical + 15-round mag full filled with PBP gzh ammo                                                |
+|                             | AKS-74U 5.45x39 assault rifle (Zenit build) + AK-74 GEN M3 30-round mag fullfilled with 5.45x39 7N40 ammo  |
+|                             |                                                                                                            |
+| Tarkov eBook "Voice Behind" | Crye Precision Airframe helmet (Tan) + GPNVG-18                                                            |
+|                             | (x5) RGO hand grenade                                                                                      |
+|                             | (x2) Adrenaline injector                                                                                   |
+|                             | (x200) PBP gzh ammo.                                                                                       | 
+
+#### Worse Than - Based in Standard Edition but worse. But with 'some money'. Shitty ammo, weapons in bad state, and traders with negative standing.
+- [x] Stash Standard Edition
+- [x] Your ... items... are in a really bad state.
+- [x] Money? Maybe you can buy some cookies but no more than that.
+- [x] Good luck
+
 #### Kronzky - GigaChad Profile | This mod adds a new custom profile which lets you start out at the level of some of the top EFT players.
 
 - [x] Skills levels at either Elite or realistically high levels.
@@ -209,8 +249,6 @@
 - [x] All trader & flea market items are unlocked (even those that normally require certain quests to be completed).
 - [x] Startup Stash contains plenty of money, typical streamer loadouts, useful keys and meta weapons.
 
-#### By Request 1 - Stormbringer
-Basically is same as Edge of darkness but with stash level 1 and an alpha container.
 
 #### Any issue?
 If you have a account in the internal repo, you can report it into issues tab [here](https://dev.sp-tarkov.com/ShadowXtrex/NewProfiles/issues)
