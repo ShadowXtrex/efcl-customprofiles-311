@@ -49212,12 +49212,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 "parentId": "0225012356600235916dda2b"
                               },
                               {
-                                "_id": "0225012356382624883008fe",
-                                "_tpl": "5a7dbfc1159bd40016548fde",
-                                "slotId": "mod_foregrip",
-                                "parentId": "0225012356888456119885fd"
-                              },
-                              {
                                 "_id": "022501235693975282986c84",
                                 "_tpl": "61816dfa6ef05c2ce828f1ad",
                                 "slotId": "mod_mount_001",
@@ -49304,12 +49298,6 @@ class NewProfiles2_dev implements IPreAkiLoadMod, IPostDBLoadMod
                                 "_tpl": "61816df1d3a39d50044c139e",
                                 "slotId": "mod_mount_000",
                                 "parentId": "0225012357250267613b47ca"
-                              },
-                              {
-                                "_id": "02250123577732182624d5b3",
-                                "_tpl": "5a7dbfc1159bd40016548fde",
-                                "slotId": "mod_foregrip",
-                                "parentId": "02250123577078006249c39c"
                               },
                               {
                                 "_id": "0225012357519455008358cb",
