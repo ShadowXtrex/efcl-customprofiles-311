@@ -29,17 +29,16 @@
         "requestedProfiles":{
             // This category is only for custom profile (Requested, no added by you)
             // Default value: false
-            "customTabi": true,  // Special Operation Forces '7' Variation requested by Tabi. Standard stash/Alpha pouch.
-            "customITR": true,   // Standard Edition variation requested by InTheRock. The data isn't included by default.
-            "customTASBot": true, // SPT Zero to Hero but with Sektant outfit requested by TASBot.
-            "customKushJones": true // Gigachad profile but based in SPT Developer.
+            "customTabi": false,  // Special Operation Forces '7' Variation requested by Tabi. Standard stash/Alpha pouch.
+            "customITR": false,   // Standard Edition variation requested by InTheRock. The data isn't included by default.
+            "customTASBot": false // SPT Zero to Hero but with Sektant outfit requested by TASBot.
         },
 
         "missingProfiles":{
             // I don't know why, but in my FIKA install are 2 profiles missing in the launcher. This is for enforce the activation.
             // Default value: false
-            "tourney": true,  // Tournament edition profile
-            "zero2hero": true // SPT Zero to Hero profile
+            "tourney": false,  // Tournament edition profile
+            "zero2hero": false // SPT Zero to Hero profile
         }
 
     },
@@ -58,7 +57,7 @@
             "Enabled": false,
             // Here you can have only one of this two options active. If both are active, the mod will enforce the activation of EoD Gamma only.
             "eod": false,
-            "tue": false
+            "tue": true
         }
     }
 }
