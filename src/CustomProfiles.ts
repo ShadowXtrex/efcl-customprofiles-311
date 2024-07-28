@@ -8,34 +8,20 @@
 import { DependencyContainer } from "tsyringe";
 //Loaders
 import { IPostDBLoadMod } from "@spt/models/external/IPostDBLoadMod";
+
+// DBTools
+import { DatabaseServer } from "@spt/servers/DatabaseServer";
+import { IDatabaseTables } from "@spt/models/spt/server/IDatabaseTables";
+
 //Utils
 import { ILogger } from "@spt/models/spt/utils/ILogger";
 import { VFS } from "@spt/utils/VFS";
-import { jsonc } from "jsonc";
-
-//Profiles
-import { SOF5Base } from "./Profiles/01_SOF5B";
-import { SOF5Plus } from "./Profiles/02_SOF5P";
-import { SOF5Unheard } from "./Profiles/03_SOF5U";
-import { SOF5Merged } from "./Profiles/07_SOF5M";
-
-import { SOF7Base } from "./Profiles/10_SOF7B";
-import { SOF7Plus } from "./Profiles/11_SOF7P";
-import { SOF7Unheard } from "./Profiles/12_SOF7U"
-import { SOF7Merged } from "./Profiles/17_SOF7M";
-
-import { GigaChad } from "./Profiles/20_Gigachad";
-import { Worse } from "./Profiles/21_WorseThan";
-
-import { Tabi } from "./Profiles/25_Custom_Tabi"
-import { InTheRock } from "./Profiles/26_Custom_InTheRock";
-import { TASBot } from "./Profiles/28_Custom_TASBot";
-
-import { MissingFika } from "./Profiles/27_MissingFika";
+import JSON5 from "json5";
 
 // Other Changes
-import { ProfileChanges } from "./Extras/ProfileChanges";
-import { GammaContainer } from "./Extras/GammaContainer";
+import { ProfileInternalChanges } from "./Core/ProfileInternalChanges";
+import { GammaContainer } from "./Core/GammaContainer";
+import { CustomProfileLoader } from "./Core/ProfileLoader";
 
 import path from "path";
 
@@ -44,145 +30,141 @@ class CustomProfiles implements IPostDBLoadMod
     private modInfo = require("../package.json");
     private logger: ILogger;
     private vfs: VFS;
+    
     public postDBLoad(container: DependencyContainer): void
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
         this.vfs = container.resolve<VFS>("VFS");
 
-        const contentSOF5  = new SOF5Base; 
-        const contentSOF5P = new SOF5Plus;
-        const contentSOF5U = new SOF5Unheard;
-        const contentSOF5M = new SOF5Merged;
+        const profileLoader  = new CustomProfileLoader; 
         
-        const contentSOF7  = new SOF7Base;
-        const contentSOF7P = new SOF7Plus;
-        const contentSOF7U = new SOF7Unheard;
-        const contentSOF7M = new SOF7Merged;
-        
-        const contentGCD = new GigaChad;
-        const contentWTN = new Worse;
-
-        const contentTabi   = new Tabi;
-        const contentITR    = new InTheRock;
-        const contentTASBot = new TASBot;
-
-        const missingProfiles = new MissingFika;
-        
-        const accountExtras  = new ProfileChanges;
+        const accountExtras  = new ProfileInternalChanges;
         const gammaContainer = new GammaContainer;
 
+        // eslint-disable-next-line @typescript-eslint/func-call-spacing, @typescript-eslint/no-var-requires
         // eslint-disable-next-line @typescript-eslint/naming-convention
-        const { Profiles, Extras } = jsonc.parse(this.vfs.readFile(path.resolve(__dirname, "../config/config.jsonc")));
+        const { sof5Profiles, sof7Profiles, spinProfiles, requestedProfiles, missingProfiles, Extras } = JSON5.parse(this.vfs.readFile(path.resolve(__dirname, "../config/config.json5")));
         // SOF5
-        if (typeof Profiles.sof5Profiles.sof5b === "boolean")
+        if (typeof sof5Profiles.sof5b === "boolean")
         {
-            if (Profiles.sof5Profiles.sof5b === true)
+            if (sof5Profiles.sof5b === true)
             {
-                contentSOF5.sof5bProfile(container);
+                profileLoader.sof5bProfile(container);
             }
         }
-        if (typeof Profiles.sof5Profiles.sof5p === "boolean")
+        if (typeof sof5Profiles.sof5p === "boolean")
         {
-            if (Profiles.sof5Profiles.sof5p === true)
+            if (sof5Profiles.sof5p === true)
             {
-                contentSOF5P.sof5pProfile(container);
+                profileLoader.sof5pProfile(container);
             }
         }
-        if (typeof Profiles.sof5Profiles.sof5u === "boolean")
+        if (typeof sof5Profiles.sof5u === "boolean")
         {
-            if (Profiles.sof5Profiles.sof5u === true)
+            if (sof5Profiles.sof5u === true)
             {
-                contentSOF5U.sof5uProfile(container);
+                profileLoader.sof5uProfile(container);
             }
         }  
-        if (typeof Profiles.sof5Profiles.sof5m === "boolean")
+        if (typeof sof5Profiles.sof5m === "boolean")
         {
-            if (Profiles.sof5Profiles.sof5m === true)
+            if (sof5Profiles.sof5m === true)
             {
-                contentSOF5M.sof5mProfile(container);
+                profileLoader.sof5mProfile(container);
             }
         }
         
         // SOF7
-        if (typeof Profiles.sof7Profiles.sof7b === "boolean")
+        if (typeof sof7Profiles.sof7b === "boolean")
         {
-            if (Profiles.sof7Profiles.sof7b === true)
+            if (sof7Profiles.sof7b === true)
             {
-                contentSOF7.sof7bProfile(container);
+                profileLoader.sof7bProfile(container);
             }
         }
-        if (typeof Profiles.sof7Profiles.sof7p === "boolean")
+        if (typeof sof7Profiles.sof7p === "boolean")
         {
-            if (Profiles.sof7Profiles.sof7p === true)
+            if (sof7Profiles.sof7p === true)
             {
-                contentSOF7P.sof7pProfile(container);
+                profileLoader.sof7pProfile(container);
             }
         }
-        if (typeof Profiles.sof7Profiles.sof7u === "boolean")
+        if (typeof sof7Profiles.sof7u === "boolean")
         {
-            if (Profiles.sof7Profiles.sof7u === true)
+            if (sof7Profiles.sof7u === true)
             {
-                contentSOF7U.sof7uProfile(container);
+                profileLoader.sof7uProfile(container);
             }
         }
-        if (typeof Profiles.sof7Profiles.sof7m === "boolean")
+        if (typeof sof7Profiles.sof7m === "boolean")
         {
-            if (Profiles.sof7Profiles.sof7m === true)
+            if (sof7Profiles.sof7m === true)
             {
-                contentSOF7M.sof7mProfile(container);
+                profileLoader.sof7mProfile(container);
             }
         }
     
         // SPINS
-        if (typeof Profiles.spinProfiles.gigachad === "boolean")
+        if (typeof spinProfiles.gigachad === "boolean")
         {
-            if (Profiles.spinProfiles.gigachad === true)
+            if (spinProfiles.gigachad === true)
             {
-                contentGCD.gigachadProfile(container);
+                profileLoader.gigachadProfile(container);
             }
         }
-        if (typeof Profiles.spinProfiles.worsethan === "boolean")
+        if (typeof spinProfiles.worsethan === "boolean")
         {
-            if (Profiles.spinProfiles.worsethan === true)
+            if (spinProfiles.worsethan === true)
             {
-                contentWTN.worseProfile(container);
+                profileLoader.worseProfile(container);
             }
         }
 
         // Requested
-        if (typeof Profiles.requestedProfiles.customTabi === "boolean")
+        if (typeof requestedProfiles.customTabi === "boolean")
         {
-            if (Profiles.requestedProfiles.customTabi === true)
+            if (requestedProfiles.customTabi === true)
             {
-                contentTabi.customSof7t(container);
+                profileLoader.customSof7t(container);
             }
         }
-        if (typeof Profiles.requestedProfiles.customITR === "boolean")
+        if (typeof requestedProfiles.customITR === "boolean")
         {
-            if (Profiles.requestedProfiles.customITR === true)
+            if (requestedProfiles.customITR === true)
             {
-                contentITR.customRockySTD(container);
+                profileLoader.customRockySTD(container);
             }
         }
-        if (typeof Profiles.requestedProfiles.customTASBot === "boolean")
+        if (typeof requestedProfiles.customTASBot === "boolean")
         {
-            if (Profiles.requestedProfiles.customTASBot === true)
+            if (requestedProfiles.customTASBot === true)
             {
-                contentTASBot.customZHTASB(container);
+                profileLoader.customZHTASB(container);
             }
         }
-        if (typeof Profiles.missingProfiles.tourney === "boolean")
+
+        if (typeof requestedProfiles.customKushJones === "boolean")
         {
-            if (Profiles.missingProfiles.tourney === true)
+            if (requestedProfiles.customKushJones === true)
             {
-                missingProfiles.tourneyProfile(container);
+                profileLoader.customKushJones(container);
             }
         }
-        if (typeof Profiles.missingProfiles.tourney === "boolean")
+
+
+        if (typeof missingProfiles.tourney === "boolean")
         {
-            if (Profiles.missingProfiles.tourney === true)
+            if (missingProfiles.tourney === true)
             {
-                missingProfiles.zhProfile(container);
+                profileLoader.tourneyProfile(container);
+            }
+        }
+
+        if (typeof missingProfiles.zero2hero === "boolean")
+        {
+            if (missingProfiles.zero2hero === true)
+            {
+                profileLoader.zhProfile(container);
             }
         }
 
@@ -225,4 +207,4 @@ class CustomProfiles implements IPostDBLoadMod
         }
     }
 }
-module.exports = { mod: new CustomProfiles }
+export const mod = new CustomProfiles();

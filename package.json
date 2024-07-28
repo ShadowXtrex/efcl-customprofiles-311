@@ -28,7 +28,7 @@
         "winston": "3.12"
     },
     "dependencies": {
-        "jsonc": "^2.0.0"
+        "json5": "^2.2.3"
     },
     "author": "ShadowXtrex",
     "contributors": [],
