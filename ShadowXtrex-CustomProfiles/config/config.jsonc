@@ -1,0 +1,14 @@
+{
+    "Extras":{
+        // This category handles the activation of various profile modifications.
+        // This options are not profiles, but modify every profile in the server.
+        // Default value: false
+        "tassorts": false, // Unlock all trader assorts (Quest item reward).
+        "unheard": false,   // Enable unheard pockets. Only works when is enabled. Doesnt have mod conflicts (Tested)
+
+        // Here you can have only one of this two options active. If both are active, the mod will enforce the activation of EoD Gamma only.
+        // Default value: false
+        "eod": false,
+        "tue": false        
+    }
+}

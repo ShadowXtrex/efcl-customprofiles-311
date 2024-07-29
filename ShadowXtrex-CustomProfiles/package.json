@@ -1,9 +1,9 @@
 {
     "name": "CustomProfiles",
-    "version": "393.1.1",
+    "version": "394.0.1",
     "sptVersion": "~3.9",
     "loadBefore": [],
-    "loadAfter": [],
+    "loadAfter": ["Custom Profiles Loader"],
     "incompatibilities": [
         "ShadowXtrex-Encore",
         "ShadowXtrex-EFCL"
