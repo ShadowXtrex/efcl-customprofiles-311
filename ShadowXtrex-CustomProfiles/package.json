@@ -1,6 +1,6 @@
 {
     "name": "CustomProfiles",
-    "version": "394.0.1",
+    "version": "398.0.1",
     "sptVersion": "~3.9",
     "loadBefore": [],
     "loadAfter": ["Custom Profiles Loader"],
@@ -28,7 +28,7 @@
         "winston": "3.12"
     },
     "dependencies": {
-        "json5": "^2.2.3"
+        "jsonc": "^2.2.0"
     },
     "author": "ShadowXtrex",
     "contributors": [],
