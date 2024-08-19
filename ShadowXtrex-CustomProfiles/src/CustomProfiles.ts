@@ -1,7 +1,7 @@
 /*
  * author: ShadowXtrex,
- * Version: 394.0.1
- * Date: 29/07/2024
+ * Version: 398.0.1
+ * Date: 19/08/2024
 */
 
 //Dependencies
@@ -35,44 +35,10 @@ class CustomProfiles implements IPostDBLoadMod
         // eslint-disable-next-line @typescript-eslint/naming-convention
         const config = jsonc.parse(this.vfs.readFile(path.resolve(__dirname, "../config/config.jsonc")));
 
-        // Extras
-
-        if (config.tassorts)
-        {
-            accountExtras.trader_assorts(container);
-        }
-        else
-        {
-            this.logger.warning("Assort changes disabled.")
-        }
-
-        if (config.unheard)
-        {
-            accountExtras.char_pockets(container);
-        }
-        else
-        {
-            this.logger.warning("Unheard pockets disabled.")
-        }
-
-        if (config.eod)
-        {
-            gammaContainer.eodContainer(container)
-        }
-        else
-        {
-            this.logger.warning("Container Changes: EOD disabled")
-        }
-
-        if (config.tue)
-        {
-            gammaContainer.tueContainer(container)
-        }
-        else
-        {
-            this.logger.warning("Container Changes: TUE disabled")
-        }
-                
+        if (config.tassorts) accountExtras.trader_assorts(container);
+        if (config.unheard) accountExtras.char_pockets(container);
+        if (config.eod) gammaContainer.eodContainer(container)
+        if (config.tue) gammaContainer.tueContainer(container)   
     }
 }
 export const mod = new CustomProfiles();
