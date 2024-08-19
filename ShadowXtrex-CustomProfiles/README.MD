@@ -1,6 +1,6 @@
-### Content v394.0.1
+### Content v398.0.1
 - [x] Require SPT 3.9++ or any other external mod using SPT 3.9++ as base.
-- [x] Compatible with FIKA + SPT 3.9.3
+- [x] Compatible with FIKA + SPT 3.9.8
 - [x] Should be compatible with SIT but is not tested
 
 ### Content
