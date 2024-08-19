@@ -1,7 +1,7 @@
 /*
  * author: ShadowXtrex,
- * Version: 394.0.1
- * Date: 29/07/2024
+ * Version: 398.0.1
+ * Date: 19/08/2024
 */
 
 // Dependencies
@@ -40,12 +40,12 @@ export class GammaContainer
         this.dbSrv = container.resolve<DatabaseServer>("DatabaseServer");
         this.db = this.dbSrv.getTables();
 
-        const trader = this.db.traders["5a7c2eca46aef81a7ca2145d"];
+        const trader = this.db.traders["58330581ace78e27b8b10cee"];
         const tueGamma = {"_id": "669b182ab58de9189b94b622","_tpl": "665ee77ccf2d642e98220bca","parentId": "hideout","slotId": "hideout","upd":{"StackObjectsCount": 20,"BuyRestrictionMax": 1,"BuyRestrictionCurrent": 0}}
         trader.assort.items.push(tueGamma);
-        trader.assort.barter_scheme["669b182ab58de9189b94b622"]=[[{"count": 2800000,"_tpl": "5449016a4bdc2d6f028b456f"}]]
+        trader.assort.barter_scheme["669b182ab58de9189b94b622"]=[[{"count": 1,"_tpl": "5857a8bc2459772bad15db29"},{"count": 4,"_tpl":"5d0377ce86f774186372f689"},{"count": 4,"_tpl":"5c05308086f7746b2101e90b"},{"count": 2,"_tpl":"5d0375ff86f774186372f685"},{"count": 6,"_tpl":"5fc64ea372b0dd78d51159dc"}]]
         trader.assort.loyal_level_items["669b182ab58de9189b94b622"] = 4;
 
-        this.logger.success("TUE Gamma Container added in Mechanic LL4 enabled.");
+        this.logger.success("TUE Gamma Container added in Skier LL4 enabled.");
     }
 }
