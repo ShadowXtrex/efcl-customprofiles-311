@@ -4,12 +4,9 @@
     "sptVersion": "~3.9",
     "loadBefore": [],
     "loadAfter": ["Custom Profiles Loader"],
-    "incompatibilities": [
-        "ShadowXtrex-Encore",
-        "ShadowXtrex-EFCL"
-    ],
+    "incompatibilities": [],
     "isBundleMod": false,
-    "main": "src/CustomProfiles.js",
+    "main": "src/mod.js",
     "scripts": {
         "setup": "npm i",
         "build": "node ./build.mjs",
