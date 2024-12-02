@@ -2,3 +2,5 @@
 /ShadowXtrex-CustomProfiles/types
 /legacy
 /RebuildProfiles
+/ShadowXtrex-CustomProfiles/node_modules
+ShadowXtrex-CustomProfiles/package-lock.json
