@@ -3,7 +3,9 @@
         "descriptionLocaleKey": "launcher-profile_custom-sof7b",
         "bear": {
             "character": {
-                "TaskConditionCounters": {},
+                "_id": "__REPLACEME__",
+                "Archievements":[],
+                "aid": "__REPLACEME__",
                 "Bonuses": [
                     {
                         "id": "64f5b9e5fa34f11b380756c0",
@@ -204,9 +206,41 @@
                     "5e8708d4ae379e67d22e0102": false,
                     "5e87114fe2db31558c75a120": false,
                     "5e87116b81c4ed43e83cefdd": false,
+                    "60098ad7c2240c0fe85c570a": false,
                     "5f4f9eb969cdc30ff33f09db": false,
                     "61faa91878830f069b6b7967": false,
-                    "627a4e6b255f7527fb05a0f6": false
+                    "627a4e6b255f7527fb05a0f6": false,
+                    "6499849fc93611967b034949": false,
+                    "649ec107961514b22506b10c": false,
+                    "649ec127c93611967b034957": false,
+                    "649ec2af961514b22506b10f": false,
+                    "649ec2cec93611967b03495e": false,
+                    "649ec2da59cbb3c813042dca": false,
+                    "649ec2f3961514b22506b111": false,
+                    "649ec30cb013f04a700e60fb": false,
+                    "649ec87d8007560a9001ab36": false,
+                    "654a8976f414fcea4004d78b": false,
+                    "654a8ae00337d53f9102c2aa": false,
+                    "654a8b0b0337d53f9102c2ae": false,
+                    "654a8b3df414fcea4004d78f": false,
+                    "654a8b80f414fcea4004d797": false,
+                    "654a8bc5f414fcea4004d79b": false,
+                    "656efd66034e8e01c407f35c": false,
+                    "656f603f94b480b8a500c0d6": false,
+                    "656fa0fb498d1b7e3e071d9c": false,
+                    "65703d866584602f7d057a8a": false,
+                    "65703fa06584602f7d057a8e": false,
+                    "65703fe46a912c8b5c03468b": false,
+                    "657040374e67e8ec7a0d261c": false,
+                    "65730c0e292ecadbfa09ad49": false,
+                    "65730c2213a2f660f60bea96": false,
+                    "65730c2b292ecadbfa09ad50": false,
+                    "65730c35292ecadbfa09ad54": false,
+                    "657baaf0b7e9ca9a02045c02": false,
+                    "657bab6ec6f689d3a205b85f": false,
+                    "657babc6f58ba5a6250107a2": false,
+                    "657bb92fa1c61ee0c303631f": false,
+                    "657bb99db30eca976305117f": false
                 },
                 "Health": {
                     "BodyParts": {
@@ -528,8 +562,31 @@
                             "passiveBonusesEnabled": true,
                             "slots": [],
                             "type": 25
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 26
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 27
                         }
                     ],
+                    "HideoutCounters": null,
                     "Improvement": {},
                     "Production": {},
                     "Seed": 222222222
@@ -541,6 +598,8 @@
                     "Bans": [],
                     "Experience": 0,
                     "GameVersion": "edge_of_darkness",
+                    "HasCoopExtension": false,
+                    "HasPveGame": true,
                     "IsStreamerModeAvailable": true,
                     "LastTimePlayedAsSavage": 0,
                     "Level": 1,
@@ -562,7 +621,6 @@
                     },
                     "Side": "Bear",
                     "SquadInviteRestriction": false,
-                    "HasCoopExtension": false,
                     "Voice": "__REPLACEME__",
                     "lockedMoveCommands": false
                 },
@@ -4634,6 +4692,7 @@
                         "Victims": []
                     }
                 },
+                "TaskConditionCounters": {},
                 "TradersInfo": {},
                 "UnlockedInfo": {
                     "unlockedProductionRecipe": []
@@ -4645,8 +4704,6 @@
                     "resetInterval": 86400
                 },
                 "WishList": [],
-                "_id": "__REPLACEME__",
-                "aid": "__REPLACEME__",
                 "savage": "__REPLACEME__"
             },
             "dialogues": {},
@@ -4686,7 +4743,9 @@
         },
         "usec": {
             "character": {
-                "TaskConditionCounters": {},
+                "_id": "__REPLACEME__",
+                "Archievements":[],
+                "aid": "__REPLACEME__",
                 "Bonuses": [
                     {
                         "id": "64f5b9e5fa34f11b380756c0",
@@ -4887,9 +4946,41 @@
                     "5e8708d4ae379e67d22e0102": false,
                     "5e87114fe2db31558c75a120": false,
                     "5e87116b81c4ed43e83cefdd": false,
+                    "60098ad7c2240c0fe85c570a": false,
                     "5f4f9eb969cdc30ff33f09db": false,
                     "61faa91878830f069b6b7967": false,
-                    "627a4e6b255f7527fb05a0f6": false
+                    "627a4e6b255f7527fb05a0f6": false,
+                    "6499849fc93611967b034949": false,
+                    "649ec107961514b22506b10c": false,
+                    "649ec127c93611967b034957": false,
+                    "649ec2af961514b22506b10f": false,
+                    "649ec2cec93611967b03495e": false,
+                    "649ec2da59cbb3c813042dca": false,
+                    "649ec2f3961514b22506b111": false,
+                    "649ec30cb013f04a700e60fb": false,
+                    "649ec87d8007560a9001ab36": false,
+                    "654a8976f414fcea4004d78b": false,
+                    "654a8ae00337d53f9102c2aa": false,
+                    "654a8b0b0337d53f9102c2ae": false,
+                    "654a8b3df414fcea4004d78f": false,
+                    "654a8b80f414fcea4004d797": false,
+                    "654a8bc5f414fcea4004d79b": false,
+                    "656efd66034e8e01c407f35c": false,
+                    "656f603f94b480b8a500c0d6": false,
+                    "656fa0fb498d1b7e3e071d9c": false,
+                    "65703d866584602f7d057a8a": false,
+                    "65703fa06584602f7d057a8e": false,
+                    "65703fe46a912c8b5c03468b": false,
+                    "657040374e67e8ec7a0d261c": false,
+                    "65730c0e292ecadbfa09ad49": false,
+                    "65730c2213a2f660f60bea96": false,
+                    "65730c2b292ecadbfa09ad50": false,
+                    "65730c35292ecadbfa09ad54": false,
+                    "657baaf0b7e9ca9a02045c02": false,
+                    "657bab6ec6f689d3a205b85f": false,
+                    "657babc6f58ba5a6250107a2": false,
+                    "657bb92fa1c61ee0c303631f": false,
+                    "657bb99db30eca976305117f": false
                 },
                 "Health": {
                     "BodyParts": {
@@ -5211,8 +5302,31 @@
                             "passiveBonusesEnabled": true,
                             "slots": [],
                             "type": 25
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 26
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 27
                         }
                     ],
+                    "HideoutCounters": null,
                     "Improvement": {},
                     "Production": {},
                     "Seed": 222222222
@@ -5224,6 +5338,8 @@
                     "Bans": [],
                     "Experience": 0,
                     "GameVersion": "edge_of_darkness",
+                    "HasCoopExtension": false,
+                    "HasPveGame": true,
                     "IsStreamerModeAvailable": true,
                     "LastTimePlayedAsSavage": 0,
                     "Level": 1,
@@ -5245,7 +5361,6 @@
                     },
                     "Side": "Usec",
                     "SquadInviteRestriction": false,
-                    "HasCoopExtension": false,
                     "Voice": "__REPLACEME__",
                     "lockedMoveCommands": false
                 },
@@ -9511,6 +9626,7 @@
                         "Victims": []
                     }
                 },
+                "TaskConditionCounters": {},
                 "TradersInfo": {},
                 "UnlockedInfo": {
                     "unlockedProductionRecipe": []
@@ -9522,8 +9638,6 @@
                     "resetInterval": 86400
                 },
                 "WishList": [],
-                "_id": "__REPLACEME__",
-                "aid": "__REPLACEME__",
                 "savage": "__REPLACEME__"
             },
             "dialogues": {},
@@ -9566,7 +9680,9 @@
         "descriptionLocaleKey": "launcher-profile_custom-sof7p",
         "bear": {
             "character": {
-                "TaskConditionCounters": {},
+                "_id": "__REPLACEME__",
+                "Archievements":[],
+                "aid": "__REPLACEME__",
                 "Bonuses": [
                     {
                         "id": "64f5b9e5fa34f11b380756c0",
@@ -9767,9 +9883,41 @@
                     "5e8708d4ae379e67d22e0102": false,
                     "5e87114fe2db31558c75a120": false,
                     "5e87116b81c4ed43e83cefdd": false,
+                    "60098ad7c2240c0fe85c570a": false,
                     "5f4f9eb969cdc30ff33f09db": false,
                     "61faa91878830f069b6b7967": false,
-                    "627a4e6b255f7527fb05a0f6": false
+                    "627a4e6b255f7527fb05a0f6": false,
+                    "6499849fc93611967b034949": false,
+                    "649ec107961514b22506b10c": false,
+                    "649ec127c93611967b034957": false,
+                    "649ec2af961514b22506b10f": false,
+                    "649ec2cec93611967b03495e": false,
+                    "649ec2da59cbb3c813042dca": false,
+                    "649ec2f3961514b22506b111": false,
+                    "649ec30cb013f04a700e60fb": false,
+                    "649ec87d8007560a9001ab36": false,
+                    "654a8976f414fcea4004d78b": false,
+                    "654a8ae00337d53f9102c2aa": false,
+                    "654a8b0b0337d53f9102c2ae": false,
+                    "654a8b3df414fcea4004d78f": false,
+                    "654a8b80f414fcea4004d797": false,
+                    "654a8bc5f414fcea4004d79b": false,
+                    "656efd66034e8e01c407f35c": false,
+                    "656f603f94b480b8a500c0d6": false,
+                    "656fa0fb498d1b7e3e071d9c": false,
+                    "65703d866584602f7d057a8a": false,
+                    "65703fa06584602f7d057a8e": false,
+                    "65703fe46a912c8b5c03468b": false,
+                    "657040374e67e8ec7a0d261c": false,
+                    "65730c0e292ecadbfa09ad49": false,
+                    "65730c2213a2f660f60bea96": false,
+                    "65730c2b292ecadbfa09ad50": false,
+                    "65730c35292ecadbfa09ad54": false,
+                    "657baaf0b7e9ca9a02045c02": false,
+                    "657bab6ec6f689d3a205b85f": false,
+                    "657babc6f58ba5a6250107a2": false,
+                    "657bb92fa1c61ee0c303631f": false,
+                    "657bb99db30eca976305117f": false
                 },
                 "Health": {
                     "BodyParts": {
@@ -10091,8 +10239,31 @@
                             "passiveBonusesEnabled": true,
                             "slots": [],
                             "type": 25
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 26
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 27
                         }
                     ],
+                    "HideoutCounters": null,
                     "Improvement": {},
                     "Production": {},
                     "Seed": 222222222
@@ -10104,6 +10275,8 @@
                     "Bans": [],
                     "Experience": 0,
                     "GameVersion": "edge_of_darkness",
+                    "HasCoopExtension": false,
+                    "HasPveGame": true,
                     "IsStreamerModeAvailable": true,
                     "LastTimePlayedAsSavage": 0,
                     "Level": 1,
@@ -10125,7 +10298,6 @@
                     },
                     "Side": "Bear",
                     "SquadInviteRestriction": false,
-                    "HasCoopExtension": false,
                     "Voice": "__REPLACEME__",
                     "lockedMoveCommands": false
                 },
@@ -15065,6 +15237,7 @@
                         "Victims": []
                     }
                 },
+                "TaskConditionCounters": {},
                 "TradersInfo": {},
                 "UnlockedInfo": {
                     "unlockedProductionRecipe": []
@@ -15076,8 +15249,6 @@
                     "resetInterval": 86400
                 },
                 "WishList": [],
-                "_id": "__REPLACEME__",
-                "aid": "__REPLACEME__",
                 "savage": "__REPLACEME__"
             },
             "dialogues": {},
@@ -15117,7 +15288,9 @@
         },
         "usec": {
             "character": {
-                "TaskConditionCounters": {},
+                "_id": "__REPLACEME__",
+                "Archievements":[],
+                "aid": "__REPLACEME__",
                 "Bonuses": [
                     {
                         "id": "64f5b9e5fa34f11b380756c0",
@@ -15318,9 +15491,41 @@
                     "5e8708d4ae379e67d22e0102": false,
                     "5e87114fe2db31558c75a120": false,
                     "5e87116b81c4ed43e83cefdd": false,
+                    "60098ad7c2240c0fe85c570a": false,
                     "5f4f9eb969cdc30ff33f09db": false,
                     "61faa91878830f069b6b7967": false,
-                    "627a4e6b255f7527fb05a0f6": false
+                    "627a4e6b255f7527fb05a0f6": false,
+                    "6499849fc93611967b034949": false,
+                    "649ec107961514b22506b10c": false,
+                    "649ec127c93611967b034957": false,
+                    "649ec2af961514b22506b10f": false,
+                    "649ec2cec93611967b03495e": false,
+                    "649ec2da59cbb3c813042dca": false,
+                    "649ec2f3961514b22506b111": false,
+                    "649ec30cb013f04a700e60fb": false,
+                    "649ec87d8007560a9001ab36": false,
+                    "654a8976f414fcea4004d78b": false,
+                    "654a8ae00337d53f9102c2aa": false,
+                    "654a8b0b0337d53f9102c2ae": false,
+                    "654a8b3df414fcea4004d78f": false,
+                    "654a8b80f414fcea4004d797": false,
+                    "654a8bc5f414fcea4004d79b": false,
+                    "656efd66034e8e01c407f35c": false,
+                    "656f603f94b480b8a500c0d6": false,
+                    "656fa0fb498d1b7e3e071d9c": false,
+                    "65703d866584602f7d057a8a": false,
+                    "65703fa06584602f7d057a8e": false,
+                    "65703fe46a912c8b5c03468b": false,
+                    "657040374e67e8ec7a0d261c": false,
+                    "65730c0e292ecadbfa09ad49": false,
+                    "65730c2213a2f660f60bea96": false,
+                    "65730c2b292ecadbfa09ad50": false,
+                    "65730c35292ecadbfa09ad54": false,
+                    "657baaf0b7e9ca9a02045c02": false,
+                    "657bab6ec6f689d3a205b85f": false,
+                    "657babc6f58ba5a6250107a2": false,
+                    "657bb92fa1c61ee0c303631f": false,
+                    "657bb99db30eca976305117f": false
                 },
                 "Health": {
                     "BodyParts": {
@@ -15642,8 +15847,31 @@
                             "passiveBonusesEnabled": true,
                             "slots": [],
                             "type": 25
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 26
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 27
                         }
                     ],
+                    "HideoutCounters": null,
                     "Improvement": {},
                     "Production": {},
                     "Seed": 222222222
@@ -15655,6 +15883,8 @@
                     "Bans": [],
                     "Experience": 0,
                     "GameVersion": "edge_of_darkness",
+                    "HasCoopExtension": false,
+                    "HasPveGame": true,
                     "IsStreamerModeAvailable": true,
                     "LastTimePlayedAsSavage": 0,
                     "Level": 1,
@@ -15676,7 +15906,6 @@
                     },
                     "Side": "Usec",
                     "SquadInviteRestriction": false,
-                    "HasCoopExtension": false,
                     "Voice": "__REPLACEME__",
                     "lockedMoveCommands": false
                 },
@@ -20852,6 +21081,7 @@
                         "Victims": []
                     }
                 },
+                "TaskConditionCounters": {},
                 "TradersInfo": {},
                 "UnlockedInfo": {
                     "unlockedProductionRecipe": []
@@ -20863,8 +21093,6 @@
                     "resetInterval": 86400
                 },
                 "WishList": [],
-                "_id": "__REPLACEME__",
-                "aid": "__REPLACEME__",
                 "savage": "__REPLACEME__"
             },
             "dialogues": {},
@@ -20907,7 +21135,9 @@
         "descriptionLocaleKey": "launcher-profile_custom-sof7u",
         "bear": {
             "character": {
-                "TaskConditionCounters": {},
+                "_id": "__REPLACEME__",
+                "Archievements":[],
+                "aid": "__REPLACEME__",
                 "Bonuses": [
                     {
                         "id": "64f5b9e5fa34f11b380756c0",
@@ -21432,8 +21662,31 @@
                             "passiveBonusesEnabled": true,
                             "slots": [],
                             "type": 25
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 26
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 27
                         }
                     ],
+                    "HideoutCounters": null,
                     "Improvement": {},
                     "Production": {},
                     "Seed": 222222222
@@ -21445,6 +21698,8 @@
                     "Bans": [],
                     "Experience": 0,
                     "GameVersion": "unheard_edition",
+                    "HasCoopExtension": false,
+                    "HasPveGame": true,
                     "IsStreamerModeAvailable": true,
                     "LastTimePlayedAsSavage": 0,
                     "Level": 1,
@@ -21466,7 +21721,6 @@
                     },
                     "Side": "Bear",
                     "SquadInviteRestriction": false,
-                    "HasCoopExtension": false,
                     "Voice": "__REPLACEME__",
                     "lockedMoveCommands": false
                 },
@@ -27238,6 +27492,7 @@
                         "Victims": []
                     }
                 },
+                "TaskConditionCounters": {},
                 "TradersInfo": {},
                 "UnlockedInfo": {
                     "unlockedProductionRecipe": []
@@ -27249,8 +27504,6 @@
                     "resetInterval": 86400
                 },
                 "WishList": [],
-                "_id": "__REPLACEME__",
-                "aid": "__REPLACEME__",
                 "savage": "__REPLACEME__"
             },
             "dialogues": {},
@@ -27292,7 +27545,9 @@
         },
         "usec": {
             "character": {
-                "TaskConditionCounters": {},
+                "_id": "__REPLACEME__",
+                "Archievements":[],
+                "aid": "__REPLACEME__",
                 "Bonuses": [
                     {
                         "id": "64f5b9e5fa34f11b380756c0",
@@ -27817,8 +28072,31 @@
                             "passiveBonusesEnabled": true,
                             "slots": [],
                             "type": 25
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 26
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 27
                         }
                     ],
+                    "HideoutCounters": null,
                     "Improvement": {},
                     "Production": {},
                     "Seed": 222222222
@@ -27830,6 +28108,8 @@
                     "Bans": [],
                     "Experience": 0,
                     "GameVersion": "unheard_edition",
+                    "HasCoopExtension": false,
+                    "HasPveGame": true,
                     "IsStreamerModeAvailable": true,
                     "LastTimePlayedAsSavage": 0,
                     "Level": 1,
@@ -27851,7 +28131,6 @@
                     },
                     "Side": "Usec",
                     "SquadInviteRestriction": false,
-                    "HasCoopExtension": false,
                     "Voice": "__REPLACEME__",
                     "lockedMoveCommands": false
                 },
@@ -33893,6 +34172,7 @@
                         "Victims": []
                     }
                 },
+                "TaskConditionCounters": {},
                 "TradersInfo": {},
                 "UnlockedInfo": {
                     "unlockedProductionRecipe": []
@@ -33904,8 +34184,6 @@
                     "resetInterval": 86400
                 },
                 "WishList": [],
-                "_id": "__REPLACEME__",
-                "aid": "__REPLACEME__",
                 "savage": "__REPLACEME__"
             },
             "dialogues": {},
@@ -33950,7 +34228,9 @@
         "descriptionLocaleKey": "launcher-profile_custom-sof7m",
         "bear": {
             "character": {
-                "TaskConditionCounters": {},
+                "_id": "__REPLACEME__",
+                "Archievements":[],
+                "aid": "__REPLACEME__",
                 "Bonuses": [
                     {
                         "id": "64f5b9e5fa34f11b380756c0",
@@ -34475,8 +34755,31 @@
                             "passiveBonusesEnabled": true,
                             "slots": [],
                             "type": 25
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 26
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 27
                         }
                     ],
+                    "HideoutCounters": null,
                     "Improvement": {},
                     "Production": {},
                     "Seed": 222222222
@@ -34488,6 +34791,8 @@
                     "Bans": [],
                     "Experience": 0,
                     "GameVersion": "unheard_edition",
+                    "HasCoopExtension": false,
+                    "HasPveGame": true,
                     "IsStreamerModeAvailable": true,
                     "LastTimePlayedAsSavage": 0,
                     "Level": 1,
@@ -34509,7 +34814,6 @@
                     },
                     "Side": "Bear",
                     "SquadInviteRestriction": false,
-                    "HasCoopExtension": false,
                     "Voice": "__REPLACEME__",
                     "lockedMoveCommands": false
                 },
@@ -45341,6 +45645,7 @@
                         "Victims": []
                     }
                 },
+                "TaskConditionCounters": {},
                 "TradersInfo": {},
                 "UnlockedInfo": {
                     "unlockedProductionRecipe": []
@@ -45352,8 +45657,6 @@
                     "resetInterval": 86400
                 },
                 "WishList": [],
-                "_id": "__REPLACEME__",
-                "aid": "__REPLACEME__",
                 "savage": "__REPLACEME__"
             },
             "dialogues": {},
@@ -45395,7 +45698,9 @@
         },
         "usec": {
             "character": {
-                "TaskConditionCounters": {},
+                "_id": "__REPLACEME__",
+                "Archievements":[],
+                "aid": "__REPLACEME__",
                 "Bonuses": [
                     {
                         "id": "64f5b9e5fa34f11b380756c0",
@@ -45920,8 +46225,31 @@
                             "passiveBonusesEnabled": true,
                             "slots": [],
                             "type": 25
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 26
+                        },
+                        {
+                            "active": true,
+                            "completeTime": 0,
+                            "constructing": false,
+                            "lastRecipe": "",
+                            "level": 0,
+                            "passiveBonusesEnabled": true,
+                            "slots": [
+                            ],
+                            "type": 27
                         }
                     ],
+                    "HideoutCounters": null,
                     "Improvement": {},
                     "Production": {},
                     "Seed": 222222222
@@ -45933,6 +46261,8 @@
                     "Bans": [],
                     "Experience": 0,
                     "GameVersion": "unheard_edition",
+                    "HasCoopExtension": false,
+                    "HasPveGame": true,
                     "IsStreamerModeAvailable": true,
                     "LastTimePlayedAsSavage": 0,
                     "Level": 1,
@@ -45954,7 +46284,6 @@
                     },
                     "Side": "Usec",
                     "SquadInviteRestriction": false,
-                    "HasCoopExtension": false,
                     "Voice": "__REPLACEME__",
                     "lockedMoveCommands": false
                 },
@@ -56786,6 +57115,7 @@
                         "Victims": []
                     }
                 },
+                "TaskConditionCounters": {},
                 "TradersInfo": {},
                 "UnlockedInfo": {
                     "unlockedProductionRecipe": []
@@ -56797,8 +57127,6 @@
                     "resetInterval": 86400
                 },
                 "WishList": [],
-                "_id": "__REPLACEME__",
-                "aid": "__REPLACEME__",
                 "savage": "__REPLACEME__"
             },
             "dialogues": {},
