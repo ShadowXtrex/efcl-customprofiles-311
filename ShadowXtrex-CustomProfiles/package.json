@@ -1,15 +1,12 @@
 {
     "name": "CustomProfiles",
-    "version": "398.0.1",
-    "sptVersion": "~3.9",
+    "version": "4.2.0",
+    "sptVersion": "~3.10",
     "loadBefore": [],
     "loadAfter": ["Custom Profiles Loader"],
-    "incompatibilities": [
-        "ShadowXtrex-Encore",
-        "ShadowXtrex-EFCL"
-    ],
+    "incompatibilities": [],
     "isBundleMod": false,
-    "main": "src/CustomProfiles.js",
+    "main": "src/mod.js",
     "scripts": {
         "setup": "npm i",
         "build": "node ./build.mjs",
@@ -26,9 +23,6 @@
         "tsyringe": "4.8.0",
         "typescript": "5.4",
         "winston": "3.12"
-    },
-    "dependencies": {
-        "jsonc": "^2.2.0"
     },
     "author": "ShadowXtrex",
     "contributors": [],

@@ -1,7 +1,6 @@
-### Content v394.0.1
-- [x] Require SPT 3.9++ or any other external mod using SPT 3.9++ as base.
-- [x] Compatible with FIKA + SPT 3.9.3
-- [x] Should be compatible with SIT but is not tested
+### Content 4.2.0
+- [x] Require SPT 3.10++ or any other external mod using SPT 3.9++ as base.
+- [x] Compatible with FIKA
 
 ### Content
 #### Special Operations Forces '5' - SOF5 | Same as EoD in 'soul'. Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
