@@ -1,3 +1,10 @@
-/ShadowXtrex-CustomProfiles/types
-/ShadowXtrex-CustomProfiles/node_modules
-/ShadowXtrex-CustomProfiles/package-lock.json
+/types
+/node_modules
+/olddata
+mod.code-workspace
+package-lock.json
+tsconfig.json
+build.mjs
+.buildignore
+.eslintignore
+.eslintrc.json
