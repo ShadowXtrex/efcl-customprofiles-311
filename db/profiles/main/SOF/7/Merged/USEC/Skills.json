@@ -296,6 +296,315 @@
             "LastAccess": 0
         }
     ],
-    "Mastering": [],
+    "Mastering": [
+        {
+            "Id": "M4",
+            "Progress": 2393.4712
+        },
+        {
+            "Id": "AKM",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SKS",
+            "Progress": 0.0
+        },
+        {
+            "Id": "AKSU",
+            "Progress": 0.0
+        },
+        {
+            "Id": "AK74",
+            "Progress": 0.0
+        },
+        {
+            "Id": "VSS",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MP443",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MP133",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MP153",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MR43",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PM",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PB",
+            "Progress": 0.0
+        },
+        {
+            "Id": "P226",
+            "Progress": 100.353645
+        },
+        {
+            "Id": "MP5",
+            "Progress": 202.23068
+        },
+        {
+            "Id": "TT",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SAIGA",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PP19",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MPX",
+            "Progress": 199.1839
+        },
+        {
+            "Id": "PP-91",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SV98",
+            "Progress": 0.0
+        },
+        {
+            "Id": "DVL",
+            "Progress": 0.0
+        },
+        {
+            "Id": "TOZ106",
+            "Progress": 0.0
+        },
+        {
+            "Id": "R11SRASS",
+            "Progress": 203.1284
+        },
+        {
+            "Id": "GLOCK17",
+            "Progress": 140.28836
+        },
+        {
+            "Id": "APS",
+            "Progress": 0.0
+        },
+        {
+            "Id": "M1A",
+            "Progress": 200.51686
+        },
+        {
+            "Id": "M870",
+            "Progress": 196.84439
+        },
+        {
+            "Id": "mosin",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SA-58",
+            "Progress": 202.09467
+        },
+        {
+            "Id": "sr1mp",
+            "Progress": 0.0
+        },
+        {
+            "Id": "mp7",
+            "Progress": 800.59845
+        },
+        {
+            "Id": "r700",
+            "Progress": 199.1839
+        },
+        {
+            "Id": "VPO101",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SVD",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MDR",
+            "Progress": 597.5517
+        },
+        {
+            "Id": "ASH12",
+            "Progress": 36.915127
+        },
+        {
+            "Id": "P90",
+            "Progress": 199.29271
+        },
+        {
+            "Id": "m9",
+            "Progress": 112.5408
+        },
+        {
+            "Id": "KS23",
+            "Progress": 0.0
+        },
+        {
+            "Id": "57",
+            "Progress": 199.1839
+        },
+        {
+            "Id": "MP9",
+            "Progress": 200.51686
+        },
+        {
+            "Id": "VPO_215",
+            "Progress": 0.0
+        },
+        {
+            "Id": "T5000",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SR25",
+            "Progress": 402.3395
+        },
+        {
+            "Id": "m1911",
+            "Progress": 98.06855
+        },
+        {
+            "Id": "PPSH",
+            "Progress": 0.0
+        },
+        {
+            "Id": "RFB",
+            "Progress": 197.33406
+        },
+        {
+            "Id": "UMP45",
+            "Progress": 391.32208
+        },
+        {
+            "Id": "M590",
+            "Progress": 0.0
+        },
+        {
+            "Id": "Mk18",
+            "Progress": 0.0
+        },
+        {
+            "Id": "VECTOR",
+            "Progress": 400.70728
+        },
+        {
+            "Id": "MCX",
+            "Progress": 199.94559
+        },
+        {
+            "Id": "STM-9",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PL15",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MK47",
+            "Progress": 804.2437
+        },
+        {
+            "Id": "G28",
+            "Progress": 134.4396
+        },
+        {
+            "Id": "Mk17",
+            "Progress": 402.3395
+        },
+        {
+            "Id": "USP",
+            "Progress": 73.313385
+        },
+        {
+            "Id": "MTS",
+            "Progress": 0.0
+        },
+        {
+            "Id": "RHINO",
+            "Progress": 0.0
+        },
+        {
+            "Id": "G36",
+            "Progress": 197.33406
+        },
+        {
+            "Id": "M3S90",
+            "Progress": 401.30576
+        },
+        {
+            "Id": "MP-18",
+            "Progress": 0.0
+        },
+        {
+            "Id": "AXMC",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SR2",
+            "Progress": 0.0
+        },
+        {
+            "Id": "AUG",
+            "Progress": 191.4581
+        },
+        {
+            "Id": "RSH12",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PKM",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SVT-40",
+            "Progress": 0.0
+        },
+        {
+            "Id": "RPD",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SPEAR",
+            "Progress": 402.3395
+        },
+        {
+            "Id": "VSK94",
+            "Progress": 0.0
+        },
+        {
+            "Id": "UZI-PRO",
+            "Progress": 144.64091
+        },
+        {
+            "Id": "DEAGLE",
+            "Progress": 104.542984
+        },
+        {
+            "Id": "M60",
+            "Progress": 58.26986
+        },
+        {
+            "Id": "UZI",
+            "Progress": 199.10228
+        },
+        {
+            "Id": "AA12",
+            "Progress": 0.0
+        }
+    ],
     "Points": 0
 }

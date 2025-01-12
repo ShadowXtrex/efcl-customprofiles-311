@@ -1,11 +1,13 @@
 import { DependencyContainer } from "tsyringe";
-import { IDatabaseTables } from "./references/IDatabaseTables";
+import { DatabaseServer } from "@spt/servers/DatabaseServer";
+import { IDatabaseTables } from "@spt/models/spt/server/IDatabaseTables";
 import { ILogger } from "@spt/models/spt/utils/ILogger";
 import { ProfileHandler } from "./profileHandler";
 
 export class CustomRequested
 {
     private logger: ILogger;
+    private dbSrv: DatabaseServer;
     private db: IDatabaseTables;
     private profileHandler: ProfileHandler;
 
@@ -17,7 +19,8 @@ export class CustomRequested
     private initialize(container: DependencyContainer): void
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
-        this.db = container.resolve<IDatabaseTables>("IDatabaseTables")
+        this.dbSrv = container.resolve<DatabaseServer>("DatabaseServer");
+        this.db = this.dbSrv.getTables();
     }
 
     public stdRocky (container: DependencyContainer): void
@@ -114,7 +117,7 @@ export class CustomRequested
         const profileDescKey = "customprofile-TASBot-ZeroToHero";
 
         const gameVersion = this.db.templates.profiles["Standard"];
-        const profileData = "../db/profiles/custom/TASBot/ZeroTohero";
+        const profileData = "../db/profiles/custom/TASBot/ZeroToHero";
 
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData, profileDescKey);
         this.db.templates.profiles[profileName] = clonedProfile;
@@ -131,7 +134,7 @@ export class CustomRequested
         const profileDescKey = "customprofile-Gray404-ZeroToHero";
 
         const gameVersion = this.db.templates.profiles["Standard"];
-        const profileData = "../db/profiles/custom/Gray404/ZeroTohero";
+        const profileData = "../db/profiles/custom/Gray404/ZeroToHero";
 
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData, profileDescKey);
         this.db.templates.profiles[profileName] = clonedProfile;
@@ -148,7 +151,7 @@ export class CustomRequested
         const profileDescKey = "customprofile-Jed16338-ZeroToHero";
 
         const gameVersion = this.db.templates.profiles["Standard"];
-        const profileData = "../db/profiles/custom/Jed16338/ZeroTohero";
+        const profileData = "../db/profiles/custom/Jed16338/ZeroToHero";
 
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData, profileDescKey);
         this.db.templates.profiles[profileName] = clonedProfile;

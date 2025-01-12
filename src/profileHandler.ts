@@ -1,10 +1,8 @@
-import { IDatabaseTables } from "./references/IDatabaseTables";
 import { readFileSync } from "fs";
 import { join } from "path";
 
 export class ProfileHandler
 {
-    private db: IDatabaseTables;
 
     private loadData(path:string): any
     {
@@ -31,8 +29,6 @@ export class ProfileHandler
             cloneProfile[pmc].trader = tradersConfigCommon;
             cloneProfile[pmc].weaponbuilds = weaponPresetsCommon;
         }
-
-        //this.db.locales.server[profileDescKey] = this.loadData(`${profileData}/locale.json`);
 
         loadDataContent("bear");
         loadDataContent("usec");

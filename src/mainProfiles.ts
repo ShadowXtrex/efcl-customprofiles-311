@@ -1,17 +1,26 @@
 import { DependencyContainer } from "tsyringe";
-import { IDatabaseTables } from "./references/IDatabaseTables";
+import { DatabaseServer } from "@spt/servers/DatabaseServer";
+import { IDatabaseTables } from "@spt/models/spt/server/IDatabaseTables";
 import { ILogger } from "@spt/models/spt/utils/ILogger";
 import { ProfileHandler } from "./profileHandler";
 
-export class SOF
+export class MainProfiles
 {
     private logger: ILogger;
+    private dbSrv: DatabaseServer;
     private db: IDatabaseTables;
     private profileHandler: ProfileHandler;
 
     public constructor()
     {
         this.profileHandler = new ProfileHandler();
+    }
+
+    private initialize(container: DependencyContainer): void
+    {
+        this.logger = container.resolve<ILogger>("WinstonLogger");
+        this.dbSrv = container.resolve<DatabaseServer>("DatabaseServer");
+        this.db = this.dbSrv.getTables();
     }
 
     public sof5Base (container: DependencyContainer): void
@@ -116,26 +125,9 @@ export class SOF
         this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
 
-    private initialize(container: DependencyContainer): void
-    {
-        this.logger = container.resolve<ILogger>("WinstonLogger");
-        this.db = container.resolve<IDatabaseTables>("IDatabaseTables")
-    }
-}
-
-export class SPINS
-{
-    private logger: ILogger;
-    private db: IDatabaseTables;
-    private profileHandler: ProfileHandler;
-
-    public constructor()
-    {
-        this.profileHandler = new ProfileHandler();
-    }
-    
     public worseThan (container: DependencyContainer): void
     {
+
         this.initialize(container);
 
         const profileID = "67825491788331e80a86844c"; // Dev use only
@@ -149,11 +141,5 @@ export class SPINS
         this.db.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
-    }
-
-    private initialize(container: DependencyContainer): void
-    {
-        this.logger = container.resolve<ILogger>("WinstonLogger");
-        this.db = container.resolve<IDatabaseTables>("IDatabaseTables")
     }
 }
