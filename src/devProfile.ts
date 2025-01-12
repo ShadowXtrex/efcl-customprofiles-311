@@ -4,7 +4,7 @@ import { IDatabaseTables } from "@spt/models/spt/server/IDatabaseTables";
 import { ILogger } from "@spt/models/spt/utils/ILogger";
 import { ProfileHandler } from "./profileHandler";
 
-export class TestProfile
+export class DevProfile
 {
     private logger: ILogger;
     private dbSrv: DatabaseServer;
@@ -16,20 +16,21 @@ export class TestProfile
         this.profileHandler = new ProfileHandler();
     }
 
-    public sof5Base (container: DependencyContainer): void
+    public exampleDev (container: DependencyContainer): void
     {
         this.initialize(container);
 
         const profileID = "678224eb6b37730561c47a5d"; // Dev use only.
         const profileName = "ExampleProfile";
+        const profileDescKey = "customprofile-devProfile";
 
         const gameVersion = this.db.templates.profiles["Edge Of Darkness"];
-        const profileData = "../db/profiles/TEST/Example";
+        const profileData = "../db/profiles/Dev/Example";
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData, profileDescKey);
         this.db.templates.profiles[profileName] = clonedProfile;
         
-        this.logger.success(`Added profile ${profileID} as ${profileName} to the database`);
+        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
 
 

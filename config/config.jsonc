@@ -1,14 +1,24 @@
 {
-    "Extras":{
-        // This category handles the activation of various profile modifications.
-        // This options are not profiles, but modify every profile in the server.
-        // Default value: false
-        "tassorts": false, // Unlock all trader assorts (Quest item reward).
-        "unheard": false,   // Enable unheard pockets. Only works when is enabled. Doesnt have mod conflicts (Tested)
-
-        // Here you can have only one of this two options active. If both are active, the mod will enforce the activation of EoD Gamma only.
-        // Default value: false
-        "eod": false,
-        "tue": false        
-    }
+    "mainProfiles":{
+        "SOF5":{
+            "SOF5_Base": true,
+            "SOF5_Plus": true,
+            "SOF5_Merged": true
+        },
+        "SOF7":{
+            "SOF7_Base": true,
+            "SOF7_Plus": true,
+            "SOF7_Merged": true
+        },
+        "WorseThan": true
+    },
+    "customProfiles":{
+        "Rocky_Standard":true,
+        "GC_Kronzky": true,
+        "GC_KushJones": true,
+        "SOF7_Tabi": true,
+        "Tabi_Standard": true,
+        "ZTH_TASBot": true
+    },
+    "devProfile": true
 }

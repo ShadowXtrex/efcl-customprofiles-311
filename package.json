@@ -3,7 +3,7 @@
     "version": "4.0.0",
     "sptVersion": "~3.10",
     "loadBefore": [],
-    "loadAfter": ["Custom Profiles Loader"],
+    "loadAfter": [],
     "incompatibilities": [],
     "isBundleMod": false,
     "main": "src/mod.js",

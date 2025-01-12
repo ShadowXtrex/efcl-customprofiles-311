@@ -24,12 +24,12 @@ export class CustomRequested
         const profileName = "Rocky's Standard 2025";
 
         const gameVersion = this.db.templates.profiles["Standard"];
-        const profileData = "../db/profiles/custom/ItsRock/RockyStandard";
+        const profileData = "../db/profiles/custom/ItsRock/RockysStandard";
 
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         
-        this.logger.success(`Added profile ${profileID} as ${profileName} to the database`);
+        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
 
     public gigachadKronzky (container: DependencyContainer): void
@@ -45,7 +45,7 @@ export class CustomRequested
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         
-        this.logger.success(`Added profile ${profileID} as ${profileName} to the database`);
+        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
 
     public gigachadKushJones (container: DependencyContainer): void
@@ -61,7 +61,7 @@ export class CustomRequested
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
 
-        this.logger.success(`Added profile ${profileID} as ${profileName} to the database`);
+        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
 
     public sof7Tabi (container: DependencyContainer): void
@@ -77,7 +77,7 @@ export class CustomRequested
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         
-        this.logger.success(`Added profile ${profileID} as ${profileName} to the database`);
+        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
 
     public stdTabi (container: DependencyContainer): void
@@ -93,7 +93,7 @@ export class CustomRequested
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
 
-        this.logger.success(`Added profile ${profileID} as ${profileName} to the database`);
+        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
 
     public zthTASBot (container: DependencyContainer): void
@@ -109,7 +109,7 @@ export class CustomRequested
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         
-        this.logger.success(`Added profile ${profileID} as ${profileName} to the database`);
+        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }    
 
     private initialize(container: DependencyContainer): void
