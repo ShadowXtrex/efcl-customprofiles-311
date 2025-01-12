@@ -1,4 +1,6 @@
 {
+    // To enable/disable any profile, use true/false value only.
+    
     "mainProfiles":{
         "SOF5":{
             "SOF5_Base":        true,   // Same as EoD in 'soul'. Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
@@ -23,5 +25,5 @@
         "ZTH_Jed16338":         true,   // Based in SPT Zero to Hero using Unheard edition pockets. By Jed16338. | Ported to SPT 3.10.x
         "BareBones_VixeusVii":  true    // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.10.x
     },
-    "devProfile":               true    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
+    "devProfile":               false    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
 }
