@@ -1,13 +1,11 @@
 import { DependencyContainer } from "tsyringe";
-import { DatabaseServer } from "@spt/servers/DatabaseServer";
-import { IDatabaseTables } from "@spt/models/spt/server/IDatabaseTables";
+import { IDatabaseTables } from "./references/IDatabaseTables";
 import { ILogger } from "@spt/models/spt/utils/ILogger";
 import { ProfileHandler } from "./profileHandler";
 
 export class SOF
 {
     private logger: ILogger;
-    private dbSrv: DatabaseServer;
     private db: IDatabaseTables;
     private profileHandler: ProfileHandler;
 
@@ -121,15 +119,13 @@ export class SOF
     private initialize(container: DependencyContainer): void
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
-        this.dbSrv = container.resolve<DatabaseServer>("DatabaseServer");
-        this.db = this.dbSrv.getTables();
+        this.db = container.resolve<IDatabaseTables>("IDatabaseTables")
     }
 }
 
 export class SPINS
 {
     private logger: ILogger;
-    private dbSrv: DatabaseServer;
     private db: IDatabaseTables;
     private profileHandler: ProfileHandler;
 
@@ -158,7 +154,6 @@ export class SPINS
     private initialize(container: DependencyContainer): void
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
-        this.dbSrv = container.resolve<DatabaseServer>("DatabaseServer");
-        this.db = this.dbSrv.getTables();
+        this.db = container.resolve<IDatabaseTables>("IDatabaseTables")
     }
 }

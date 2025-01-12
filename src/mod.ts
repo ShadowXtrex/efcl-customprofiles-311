@@ -53,6 +53,12 @@ class ProfileLoader implements IPostDBLoadMod
 
         if (config.customProfiles.ZTH_TASBot) this.customRequested.zthTASBot(this.container);
 
+        if (config.customProfile.ZTH_Gray404) this.customRequested.zthGray404(this.container)
+        
+        if (config.customProfile.ZTH_Jed16338) this.customRequested.zthJed16338(this.container)
+        
+        if (config.customProfile.BareBones_VixeusVii) this.customRequested.zthVixeusVii(this.container)
+
         if (config.devProfiles) this.devProfile.exampleDev(this.container);
         
     }

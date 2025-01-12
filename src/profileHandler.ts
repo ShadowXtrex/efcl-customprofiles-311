@@ -1,10 +1,10 @@
-import { ILocaleBase } from "@spt/models/spt/server/ILocaleBase";
+import { IDatabaseTables } from "./references/IDatabaseTables";
 import { readFileSync } from "fs";
 import { join } from "path";
 
 export class ProfileHandler
 {
-    private locales: ILocaleBase;
+    private db: IDatabaseTables;
 
     private loadData(path:string): any
     {
@@ -15,6 +15,7 @@ export class ProfileHandler
     {
         const cloneProfile = JSON.parse(JSON.stringify(gameVersion));
         const inventorySizeCommon = this.loadData(`${profileData}/Bonuses.json`);
+        const hideoutConfigCommon = this.loadData(`${profileData}/Hideout.json`);
         const tradersConfigCommon = this.loadData(`${profileData}/Traders.json`);
         const weaponPresetsCommon = this.loadData(`${profileData}/WeaponPresets.json`);
 
@@ -22,7 +23,7 @@ export class ProfileHandler
         {
             cloneProfile[pmc].descriptionLocaleKey = profileDescKey;
             cloneProfile[pmc].character.Bonuses = inventorySizeCommon;
-            cloneProfile[pmc].character.Hideout = this.loadData(`${profileData}/${pmc}/Hideout.json`);
+            cloneProfile[pmc].character.Hideout = hideoutConfigCommon;
             cloneProfile[pmc].character.Info.IsStreamerModeAvailable = true;
             cloneProfile[pmc].character.Inventory = this.loadData(`${profileData}/${pmc}/Inventory.json`);
             cloneProfile[pmc].character.Skills = this.loadData(`${profileData}/${pmc}/Skills.json`);
@@ -31,7 +32,7 @@ export class ProfileHandler
             cloneProfile[pmc].weaponbuilds = weaponPresetsCommon;
         }
 
-        this.locales.server[profileDescKey] = this.loadData(`${profileData}/locale.json`);
+        //this.db.locales.server[profileDescKey] = this.loadData(`${profileData}/locale.json`);
 
         loadDataContent("bear");
         loadDataContent("usec");

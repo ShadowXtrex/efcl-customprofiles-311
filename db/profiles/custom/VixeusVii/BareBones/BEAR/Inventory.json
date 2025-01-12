@@ -1,0 +1,375 @@
+{
+    "equipment": "0a84a31e8bb305d9e9b9edb0",
+    "fastPanel": {},
+    "hideoutAreaStashes": {},
+    "items": [
+        {
+            "_id": "0a84a31e8bb305d9e9b9edb0",
+            "_tpl": "55d7217a4bdc2d86028b456d"
+        },
+        {
+            "_id": "07605f0aa74cf89965c0db1d",
+            "_tpl": "6401c7b213d9b818bf0e7dd7"
+        },
+        {
+            "_id": "de9d82c0988349b15a3599bd",
+            "_tpl": "5732ee6a24597719ae0c0281",
+            "parentId": "0a84a31e8bb305d9e9b9edb0",
+            "slotId": "SecuredContainer"
+        },
+        {
+            "_id": "fb850b4c91a163967b8de993",
+            "_tpl": "627a4e6b255f7527fb05a0f6",
+            "parentId": "0a84a31e8bb305d9e9b9edb0",
+            "slotId": "Pockets"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78b8",
+            "_tpl": "566abbc34bdc2d92178b4576"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78ba",
+            "_tpl": "5963866b86f7747bfa1c4462"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78b9",
+            "_tpl": "5963866286f7747bf429b572"
+        },
+        {
+            "_id": "60dca3da42ad9b706b369aca",
+            "_tpl": "602543c13fee350cd564d032"
+        },
+        {
+            "_id": "07e24efef42fda9ecda63499",
+            "_tpl": "5bffdc370db834001d23eca8",
+            "parentId": "0a84a31e8bb305d9e9b9edb0",
+            "slotId": "Scabbard",
+            "upd": {
+                "Repairable": {
+                    "Durability": 80,
+                    "MaxDurability": 80
+                }
+            }
+        },
+        {
+            "_id": "09250658441100112717b612",
+            "_tpl": "576a5ed62459771e9c2096cb",
+            "slotId": "1",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "092507001228082831064b8e",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "0925065844326805986edf2b",
+            "_tpl": "576a5ed62459771e9c2096cb",
+            "slotId": "1",
+            "location": {
+                "x": 0,
+                "y": 1,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "092507001228082831064b8e",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "0925065844611200867ac167",
+            "_tpl": "576a5ed62459771e9c2096cb",
+            "slotId": "2",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "092507001228082831064b8e",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "0925065855301310075c2231",
+            "_tpl": "64b7bbb74b75259c590fa897",
+            "slotId": "main",
+            "location": {
+                "x": 2,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "09250700186055261394865d",
+            "upd": {
+                "StackObjectsCount": 50,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "0925065855545820709e3500",
+            "_tpl": "64b7bbb74b75259c590fa897",
+            "slotId": "cartridges",
+            "location": 0,
+            "parentId": "09250658441100112717b612",
+            "upd": {
+                "StackObjectsCount": 18,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "092506594455215505862c26",
+            "_tpl": "5e831507ea0a7c419c2f9bd9",
+            "slotId": "pocket3",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "fb850b4c91a163967b8de993",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "092506595948685837932c01",
+            "_tpl": "5751a25924597722c463c472",
+            "slotId": "pocket2",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "fb850b4c91a163967b8de993",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "092507001228082831064b8e",
+            "_tpl": "5ca20abf86f77418567a43f2",
+            "slotId": "TacticalVest",
+            "parentId": "0a84a31e8bb305d9e9b9edb0",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "09250700186055261394865d",
+            "_tpl": "5ca20d5986f774331e7c9602",
+            "slotId": "Backpack",
+            "parentId": "0a84a31e8bb305d9e9b9edb0",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "092507003210602294224e8d",
+            "_tpl": "5448fee04bdc2dbc018b4567",
+            "slotId": "main",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "09250700186055261394865d",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "092507004182582731555c9d",
+            "_tpl": "590c5d4b86f774784e1b9c45",
+            "slotId": "main",
+            "location": {
+                "x": 1,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "09250700186055261394865d",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "092507004894163936808e4c",
+            "_tpl": "5449016a4bdc2d6f028b456f",
+            "slotId": "main",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "de9d82c0988349b15a3599bd",
+            "upd": {
+                "StackObjectsCount": 10000,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "45625719db16670d6ceeceff",
+            "_tpl": "5b40e5e25acfc4001a599bea",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false,
+                "Repairable": {
+                    "Durability": 10,
+                    "MaxDurability": 10
+                }
+            },
+            "parentId": "0a84a31e8bb305d9e9b9edb0",
+            "slotId": "Headwear"
+        },
+        {
+            "_id": "0925072945618212330ce4e7",
+            "_tpl": "5af0454c86f7746bf20992e8",
+            "slotId": "pocket4",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "fb850b4c91a163967b8de993",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false,
+                "MedKit": {
+                    "HpResource": 2
+                }
+            }
+        },
+        {
+            "_id": "092507295262468418414b87",
+            "_tpl": "5648a7494bdc2d9d488b4583",
+            "slotId": "ArmorVest",
+            "parentId": "0a84a31e8bb305d9e9b9edb0",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "0925072952895380109a9bb5",
+            "_tpl": "65703d866584602f7d057a8a",
+            "slotId": "Soft_armor_front",
+            "parentId": "092507295262468418414b87"
+        },
+        {
+            "_id": "092507295279968473160193",
+            "_tpl": "65703fa06584602f7d057a8e",
+            "slotId": "Soft_armor_back",
+            "parentId": "092507295262468418414b87"
+        },
+        {
+            "_id": "09250729525611824211c6c9",
+            "_tpl": "65703fe46a912c8b5c03468b",
+            "slotId": "Soft_armor_left",
+            "parentId": "092507295262468418414b87"
+        },
+        {
+            "_id": "0925072952632097542327af",
+            "_tpl": "657040374e67e8ec7a0d261c",
+            "slotId": "soft_armor_right",
+            "parentId": "092507295262468418414b87"
+        },
+        {
+            "_id": "092507371653668559957dee",
+            "_tpl": "576a581d2459771e7b1bc4f1",
+            "slotId": "Holster",
+            "parentId": "0a84a31e8bb305d9e9b9edb0",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "09250737167712142489329b",
+            "_tpl": "576a5ed62459771e9c2096cb",
+            "slotId": "mod_magazine",
+            "parentId": "092507371653668559957dee"
+        },
+        {
+            "_id": "092507371624175498035a86",
+            "_tpl": "576a63cd2459771e796e0e11",
+            "slotId": "mod_pistol_grip",
+            "parentId": "092507371653668559957dee"
+        },
+        {
+            "_id": "86b61bab86224155c8c71e41",
+            "_tpl": "5755356824597772cb798962",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false,
+                "MedKit": {
+                    "HpResource": 100
+                }
+            },
+            "parentId": "fb850b4c91a163967b8de993",
+            "slotId": "pocket1"
+        },
+        {
+            "_id": "e754ea3453dc4c648353ef25",
+            "_tpl": "64b7bbb74b75259c590fa897",
+            "location": 0,
+            "upd": {
+                "StackObjectsCount": 18,
+                "SpawnedInSession": false
+            },
+            "parentId": "0925065844611200867ac167",
+            "slotId": "cartridges"
+        },
+        {
+            "_id": "1f0450566ce7c1aee802a403",
+            "_tpl": "64b7bbb74b75259c590fa897",
+            "location": 0,
+            "upd": {
+                "StackObjectsCount": 18,
+                "SpawnedInSession": false
+            },
+            "parentId": "09250737167712142489329b",
+            "slotId": "cartridges"
+        },
+        {
+            "_id": "66f5fe32010013b8284f7866",
+            "_tpl": "64b7bbb74b75259c590fa897",
+            "parentId": "0925065844326805986edf2b",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+                "StackObjectsCount": 18,
+                "SpawnedInSession": false
+            }
+        }
+    ],
+    "questRaidItems": "5fe49444ae6628187a2e78b9",
+    "questStashItems": "5fe49444ae6628187a2e78ba",
+    "sortingTable": "60dca3da42ad9b706b369aca",
+    "stash": "5fe49444ae6628187a2e78b8"
+}
