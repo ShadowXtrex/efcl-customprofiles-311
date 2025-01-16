@@ -1,5 +1,5 @@
 {
-    // To enable/disable any profile, use true/false value only.
+    // To enable/disable any profile, use false/true value only.
     
     "mainProfiles":{
         "SOF5":{
@@ -23,7 +23,15 @@
         "ZTH_TASBot":           true,   // Based in SPT Zero to Hero but with Sektant outfit. By TASBot. | Ported to SPT 3.10.x
         "ZTH_Gray404":          true,   // Based in SPT Zero to Hero with some personal modifications by Gray404. | Ported to SPT 3.10.x
         "ZTH_Jed16338":         true,   // Based in SPT Zero to Hero using Unheard edition pockets. By Jed16338. | Ported to SPT 3.10.x
-        "BareBones_VixeusVii":  true    // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.10.x
+        "BareBones_VixeusVii":  true,   // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.10.x
+        "ShadowXtrex_PVE":      false   // This is my profile start like from PvE ( Unheard LegacyPlus + Some WeaponsPresets)
     },
-    "devProfile":               false    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
+    "LegacyPlus":{                      // Legacy editions but with Expansions added: 5 Apparel Unlocked, 28 additional stash lines.
+        "Standard_exp":         false,  // 
+        "LB_exp":               false,  // 
+        "PFE_exp":              false,  // 
+        "EOD_exp":              false,  // 
+        "Unheard_exp":          false   // 
+    },
+    "devProfile":               true    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
 }
