@@ -1,0 +1,610 @@
+{
+    "Common": [{
+            "Id": "BotReload",
+            "LastAccess": -2147483648,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "BotSound",
+            "LastAccess": -2147483648,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Endurance",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Strength",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Vitality",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Health",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "StressResistance",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Metabolism",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Immunity",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Perception",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Intellect",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Attention",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Charisma",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Memory",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Pistol",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Revolver",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "SMG",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Assault",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Shotgun",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Sniper",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "LMG",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "HMG",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Launcher",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "AttachedLauncher",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Throwing",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Melee",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "DMR",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "RecoilControl",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "AimDrills",
+            "LastAccess": -2147483648,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "TroubleShooting",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Surgery",
+            "LastAccess": -2147483648,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "CovertMovement",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Search",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "MagDrills",
+            "LastAccess": -2147483648,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "Sniping",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "ProneMovement",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "FieldMedicine",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "FirstAid",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "LightVests",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "HeavyVests",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "WeaponModding",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "AdvancedModding",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "NightOps",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "SilentOps",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Lockpicking",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "WeaponTreatment",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Freetrading",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Auctions",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Cleanoperations",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Barter",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Shadowconnections",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Taskperformance",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 0
+        }, {
+            "Id": "Crafting",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "HideoutManagement",
+            "LastAccess": 0,
+            "PointsEarnedDuringSession": 0,
+            "Progress": 2500
+        }, {
+            "Id": "BearAssaultoperations",
+            "Progress": 0,
+            "PointsEarnedDuringSession": 0,
+            "LastAccess": 0
+        }, {
+            "Id": "BearAuthority",
+            "Progress": 0,
+            "PointsEarnedDuringSession": 0,
+            "LastAccess": 0
+        }, {
+            "Id": "BearAksystems",
+            "Progress": 0,
+            "PointsEarnedDuringSession": 0,
+            "LastAccess": 0
+        }, {
+            "Id": "BearHeavycaliber",
+            "Progress": 0,
+            "PointsEarnedDuringSession": 0,
+            "LastAccess": 0
+        }, {
+            "Id": "BearRawpower",
+            "Progress": 0,
+            "PointsEarnedDuringSession": 0,
+            "LastAccess": 0
+        }
+    ],
+    "Mastering": [
+        {
+            "Id": "M4",
+            "Progress": 2393.4712
+        },
+        {
+            "Id": "AKM",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SKS",
+            "Progress": 0.0
+        },
+        {
+            "Id": "AKSU",
+            "Progress": 0.0
+        },
+        {
+            "Id": "AK74",
+            "Progress": 0.0
+        },
+        {
+            "Id": "VSS",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MP443",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MP133",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MP153",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MR43",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PM",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PB",
+            "Progress": 0.0
+        },
+        {
+            "Id": "P226",
+            "Progress": 100.353645
+        },
+        {
+            "Id": "MP5",
+            "Progress": 202.23068
+        },
+        {
+            "Id": "TT",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SAIGA",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PP19",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MPX",
+            "Progress": 199.1839
+        },
+        {
+            "Id": "PP-91",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SV98",
+            "Progress": 0.0
+        },
+        {
+            "Id": "DVL",
+            "Progress": 0.0
+        },
+        {
+            "Id": "TOZ106",
+            "Progress": 0.0
+        },
+        {
+            "Id": "R11SRASS",
+            "Progress": 203.1284
+        },
+        {
+            "Id": "GLOCK17",
+            "Progress": 140.28836
+        },
+        {
+            "Id": "APS",
+            "Progress": 0.0
+        },
+        {
+            "Id": "M1A",
+            "Progress": 200.51686
+        },
+        {
+            "Id": "M870",
+            "Progress": 196.84439
+        },
+        {
+            "Id": "mosin",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SA-58",
+            "Progress": 202.09467
+        },
+        {
+            "Id": "sr1mp",
+            "Progress": 0.0
+        },
+        {
+            "Id": "mp7",
+            "Progress": 800.59845
+        },
+        {
+            "Id": "r700",
+            "Progress": 199.1839
+        },
+        {
+            "Id": "VPO101",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SVD",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MDR",
+            "Progress": 597.5517
+        },
+        {
+            "Id": "ASH12",
+            "Progress": 36.915127
+        },
+        {
+            "Id": "P90",
+            "Progress": 199.29271
+        },
+        {
+            "Id": "m9",
+            "Progress": 112.5408
+        },
+        {
+            "Id": "KS23",
+            "Progress": 0.0
+        },
+        {
+            "Id": "57",
+            "Progress": 199.1839
+        },
+        {
+            "Id": "MP9",
+            "Progress": 200.51686
+        },
+        {
+            "Id": "VPO_215",
+            "Progress": 0.0
+        },
+        {
+            "Id": "T5000",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SR25",
+            "Progress": 402.3395
+        },
+        {
+            "Id": "m1911",
+            "Progress": 98.06855
+        },
+        {
+            "Id": "PPSH",
+            "Progress": 0.0
+        },
+        {
+            "Id": "RFB",
+            "Progress": 197.33406
+        },
+        {
+            "Id": "UMP45",
+            "Progress": 391.32208
+        },
+        {
+            "Id": "M590",
+            "Progress": 0.0
+        },
+        {
+            "Id": "Mk18",
+            "Progress": 0.0
+        },
+        {
+            "Id": "VECTOR",
+            "Progress": 400.70728
+        },
+        {
+            "Id": "MCX",
+            "Progress": 199.94559
+        },
+        {
+            "Id": "STM-9",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PL15",
+            "Progress": 0.0
+        },
+        {
+            "Id": "MK47",
+            "Progress": 804.2437
+        },
+        {
+            "Id": "G28",
+            "Progress": 134.4396
+        },
+        {
+            "Id": "Mk17",
+            "Progress": 402.3395
+        },
+        {
+            "Id": "USP",
+            "Progress": 73.313385
+        },
+        {
+            "Id": "MTS",
+            "Progress": 0.0
+        },
+        {
+            "Id": "RHINO",
+            "Progress": 0.0
+        },
+        {
+            "Id": "G36",
+            "Progress": 197.33406
+        },
+        {
+            "Id": "M3S90",
+            "Progress": 401.30576
+        },
+        {
+            "Id": "MP-18",
+            "Progress": 0.0
+        },
+        {
+            "Id": "AXMC",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SR2",
+            "Progress": 0.0
+        },
+        {
+            "Id": "AUG",
+            "Progress": 191.4581
+        },
+        {
+            "Id": "RSH12",
+            "Progress": 0.0
+        },
+        {
+            "Id": "PKM",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SVT-40",
+            "Progress": 0.0
+        },
+        {
+            "Id": "RPD",
+            "Progress": 0.0
+        },
+        {
+            "Id": "SPEAR",
+            "Progress": 402.3395
+        },
+        {
+            "Id": "VSK94",
+            "Progress": 0.0
+        },
+        {
+            "Id": "UZI-PRO",
+            "Progress": 144.64091
+        },
+        {
+            "Id": "DEAGLE",
+            "Progress": 104.542984
+        },
+        {
+            "Id": "M60",
+            "Progress": 58.26986
+        },
+        {
+            "Id": "UZI",
+            "Progress": 199.10228
+        },
+        {
+            "Id": "AA12",
+            "Progress": 0.0
+        }
+    ],
+    "Points": 0
+}
