@@ -175,5 +175,22 @@ export class CustomRequested
         
         this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
+
+    public unhShadowXtrex (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileID = "6789096174e0a74c00fa7e9d"; // Dev use only
+        const profileName = "ShadowXtrex Unheard from PVE";
+        const profileDescKey = "customprofile-shadowxtrex-pve";
+
+        const gameVersion = this.db.templates.profiles["Standard"];
+        const profileData = "../db/profiles/custom/ShadowXtrex/PVE";
+
+        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData, profileDescKey);
+        this.db.templates.profiles[profileName] = clonedProfile;
+        
+        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
+    }
     
 }

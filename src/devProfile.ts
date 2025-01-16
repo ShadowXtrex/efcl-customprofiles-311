@@ -27,15 +27,15 @@ export class DevProfile
     {
         this.initialize(container);
 
-        const profileID = "678224eb6b37730561c47a5d"; // Dev use only.
-        const profileName = "ExampleProfile";
-        const profileDescKey = "customprofile-devProfile";
+        const profileID = "678224eb6b37730561c47a5d";   // Dev use only.
+        const profileName = "ExampleProfile";           // The profile name displayed in the launcher
+        const profileDescKey = "customprofile-devProfile";  // description-locale-key; will have a use in future updates. Its linked to the content in locale.json
 
-        const gameVersion = this.db.templates.profiles["Edge Of Darkness"];
-        const profileData = "../db/profiles/dev/Example";
+        const gameVersion = this.db.templates.profiles["Edge Of Darkness"]; // Profile to use as base. If you delete ["Edge Of Darkness"] and write [ will appear the options.
+        const profileData = "../db/profiles/dev/Example";                   // Your profile files location
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData, profileDescKey);
-        this.db.templates.profiles[profileName] = clonedProfile;
+        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData, profileDescKey); // DO NOT EDIT THIS
+        this.db.templates.profiles[profileName] = clonedProfile; // DO NOT EDIT THIS TOO
         
         this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
