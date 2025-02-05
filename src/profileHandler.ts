@@ -19,8 +19,7 @@ export class ProfileHandler
         const tradersConfigCommon   = this.loadData(`${profileData}/Traders.json`);
         const weaponPresetsCommon   = this.loadData(`${profileData}/WeaponPresets.json`);
         const pmcPresetCommon       = this.loadData(`${profileData}/pmcPresets.json`);
-        
-
+    
         const loadDataContent = (pmc: string) => 
         {
             //cloneProfile[pmc].descriptionLocaleKey = profileDescKey;
@@ -33,7 +32,6 @@ export class ProfileHandler
             cloneProfile[pmc].trader = tradersConfigCommon;
             cloneProfile[pmc].equipmentBuilds = pmcPresetCommon;
             cloneProfile[pmc].weaponbuilds = weaponPresetsCommon;
-            
         }
 
         loadDataContent("bear");
