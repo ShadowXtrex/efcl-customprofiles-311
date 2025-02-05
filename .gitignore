@@ -1,6 +1,5 @@
 /types
 /node_modules
-/olddata
 mod.code-workspace
 package-lock.json
 tsconfig.json
@@ -8,4 +7,3 @@ build.mjs
 .buildignore
 .eslintignore
 .eslintrc.json
-/oldata
