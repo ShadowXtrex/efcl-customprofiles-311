@@ -57,8 +57,8 @@
         }, {
             "Id": "Attention",
             "LastAccess": 0,
-            "PointsEarnedDuringSession": 0,
-            "Progress": 0
+            "PointsEarnedDuringSession": 300,
+            "Progress": 300
         }, {
             "Id": "Charisma",
             "LastAccess": 0,
@@ -72,8 +72,8 @@
         }, {
             "Id": "Pistol",
             "LastAccess": 0,
-            "PointsEarnedDuringSession": 0,
-            "Progress": 0
+            "PointsEarnedDuringSession": 300,
+            "Progress": 300
         }, {
             "Id": "Revolver",
             "LastAccess": 0,
@@ -97,8 +97,8 @@
         }, {
             "Id": "Sniper",
             "LastAccess": 0,
-            "PointsEarnedDuringSession": 0,
-            "Progress": 0
+            "PointsEarnedDuringSession": 300,
+            "Progress": 300
         }, {
             "Id": "LMG",
             "LastAccess": 0,
@@ -227,8 +227,8 @@
         }, {
             "Id": "WeaponTreatment",
             "LastAccess": 0,
-            "PointsEarnedDuringSession": 0,
-            "Progress": 0
+            "PointsEarnedDuringSession": 300,
+            "Progress": 300
         }, {
             "Id": "Freetrading",
             "LastAccess": 0,
@@ -267,8 +267,8 @@
         }, {
             "Id": "HideoutManagement",
             "LastAccess": 0,
-            "PointsEarnedDuringSession": 0,
-            "Progress": 0
+            "PointsEarnedDuringSession": 300,
+            "Progress": 300
         }, {
             "Id": "BearAssaultoperations",
             "Progress": 0,

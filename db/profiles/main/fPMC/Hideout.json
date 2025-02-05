@@ -247,9 +247,13 @@
             "completeTime": 0,
             "constructing": false,
             "lastRecipe": "",
-            "level": 0,
+            "level": 1,
             "passiveBonusesEnabled": true,
-            "slots": [],
+            "slots": [
+                {
+                    "item": null
+                }
+            ],
             "type": 27
         }
     ],
