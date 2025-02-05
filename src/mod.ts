@@ -5,7 +5,6 @@ import { VFS } from "@spt/utils/VFS";
 
 import { MainProfiles } from "./mainProfiles";
 import { CustomRequested } from "./requestedProfiles";
-import { LegacyExpanded } from "./legacyExpanded"
 import { DevProfile } from "./devProfile";
 
 import { jsonc } from "jsonc";
@@ -15,7 +14,6 @@ class ProfileLoader implements IPostDBLoadMod
     private container: DependencyContainer;
     private mainProfiles: MainProfiles;
     private customRequested: CustomRequested; 
-    private legacyExpanded: LegacyExpanded;
     private devProfile: DevProfile;
     private vfs: VFS;
     
@@ -25,7 +23,6 @@ class ProfileLoader implements IPostDBLoadMod
         this.container = container;
         this.mainProfiles = new MainProfiles();
         this.customRequested = new CustomRequested();
-        this.legacyExpanded = new LegacyExpanded();
         this.devProfile = new DevProfile();
 
         const config = jsonc.parse(this.vfs.readFile(path.resolve(__dirname, "../config/config.jsonc")));
@@ -57,16 +54,15 @@ class ProfileLoader implements IPostDBLoadMod
         
         if (config.customProfiles.BareBones_VixeusVii)  this.customRequested.zthVixeusVii(this.container);
 
-        if (config.customProfiles.ShadowXtrex_PVE)      this.customRequested.unhShadowXtrex(this.container);
+        if (config.customProfiles.ShadowXtrex_PVE_fPMC) this.mainProfiles.unhShadowXtrexfPMC(this.container);
 
-        if (config.LegacyPlus.Standard_exp)             this.legacyExpanded.expStandard(this.container);
-        if (config.LegacyPlus.LB_exp)                   this.legacyExpanded.expLeftBehind(this.container);
-        if (config.LegacyPlus.PFE_exp)                  this.legacyExpanded.expPrepareForEscape(this.container);
-        if (config.LegacyPlus.EOD_exp)                  this.legacyExpanded.expEdgeOfDarkness(this.container);
-        if (config.LegacyPlus.Unheard_exp)              this.legacyExpanded.expTheUnheard(this.container);
+        if (config.LegacyPlus.Standard_exp)             this.mainProfiles.expStandard(this.container);
+        if (config.LegacyPlus.LB_exp)                   this.mainProfiles.expLeftBehind(this.container);
+        if (config.LegacyPlus.PFE_exp)                  this.mainProfiles.expPrepareForEscape(this.container);
+        if (config.LegacyPlus.EOD_exp)                  this.mainProfiles.expEdgeOfDarkness(this.container);
+        if (config.LegacyPlus.Unheard_exp)              this.mainProfiles.expTheUnheard(this.container);
 
         if (config.devProfiles)                         this.devProfile.exampleDev(this.container);
-        
     }
 }
 

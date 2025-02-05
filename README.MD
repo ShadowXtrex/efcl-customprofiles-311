@@ -1,4 +1,4 @@
-# EFCL-CustomProfiles v4.0.1
+# EFCL-CustomProfiles v4.1.0
 The mod had a refactor, now is more easy to fix issues (to me) and more easy to create new profiles (you).
 
 Inspired by the method used by @TheDevilsrevenge but with some important changes to make it work as expected.
@@ -25,6 +25,7 @@ modfolder/
             ├───Bonuses.json        <- Common config: Stash size
             ├───Hideout.json        <- Common config: Hideout modules build.
             ├───locale.json         <- Will be used in a future update for the description of the profile.
+            ├───pmcPreset.json      <- Common config: PMC presets. You can use to save your current presets, or use with the mod friendly PMC
             ├───Traders.json        <- Common config: Traders loyalty and unlocks info.
             └───WeaponPresets.json  <- Common config: If you want to add any weapon presets, you can add it here.
 ```
@@ -43,3 +44,5 @@ SPT(Root)
             └───templates
                 └───profiles.json
 ```
+
+userBuilds = pmcPresets 
