@@ -36,6 +36,13 @@ class ProfileLoader implements IPostDBLoadMod
         if (config.mainProfiles.SOF7.SOF7_Merged)       this.mainProfiles.sof7Merged(this.container);
 
         if (config.mainProfiles.WorseThan)              this.mainProfiles.worseThan(this.container);
+        if (config.mainProfiles.ShadowXtrex_fPMC)       this.mainProfiles.unhShadowXtrexfPMC(this.container);
+
+        if (config.LegacyPlus.Standard_exp)             this.mainProfiles.expStandard(this.container);
+        if (config.LegacyPlus.LB_exp)                   this.mainProfiles.expLeftBehind(this.container);
+        if (config.LegacyPlus.PFE_exp)                  this.mainProfiles.expPrepareForEscape(this.container);
+        if (config.LegacyPlus.EOD_exp)                  this.mainProfiles.expEdgeOfDarkness(this.container);
+        if (config.LegacyPlus.Unheard_exp)              this.mainProfiles.expTheUnheard(this.container);
 
         if (config.customProfiles.Rocky_Standard)       this.customRequested.stdRocky(this.container);
 
@@ -53,14 +60,6 @@ class ProfileLoader implements IPostDBLoadMod
         if (config.customProfiles.ZTH_Jed16338)         this.customRequested.zthJed16338(this.container);
         
         if (config.customProfiles.BareBones_VixeusVii)  this.customRequested.zthVixeusVii(this.container);
-
-        if (config.customProfiles.ShadowXtrex_PVE_fPMC) this.mainProfiles.unhShadowXtrexfPMC(this.container);
-
-        if (config.LegacyPlus.Standard_exp)             this.mainProfiles.expStandard(this.container);
-        if (config.LegacyPlus.LB_exp)                   this.mainProfiles.expLeftBehind(this.container);
-        if (config.LegacyPlus.PFE_exp)                  this.mainProfiles.expPrepareForEscape(this.container);
-        if (config.LegacyPlus.EOD_exp)                  this.mainProfiles.expEdgeOfDarkness(this.container);
-        if (config.LegacyPlus.Unheard_exp)              this.mainProfiles.expTheUnheard(this.container);
 
         if (config.devProfiles)                         this.devProfile.exampleDev(this.container);
     }

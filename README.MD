@@ -45,4 +45,4 @@ SPT(Root)
                 └───profiles.json
 ```
 
-userBuilds = pmcPresets 
+equipmentBuilds = pmcPresets 

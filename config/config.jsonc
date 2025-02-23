@@ -12,7 +12,8 @@
             "SOF7_Plus":        true,   // Same as SOF7, but weapons have more mods, and some Gifts are added with the ammo upgrade included. Old SOF7 Unheard
             "SOF7_Merged":      true    // Same as SOF7Plus but with USEC and BEAR inventory merged in cases.
         },
-        "WorseThan":            true    // Based in Standard Edition but worse. But with 'some money'. Shitty ammo, weapons in bad state, and traders with negative standing. | Ported to SPT 3.10.x
+        "WorseThan":            true,    // Based in Standard Edition but worse. But with 'some money'. Shitty ammo, weapons in bad state, and traders with negative standing. | Ported to SPT 3.10.x
+        "ShadowXtrex_fPMC":     false   // This is my profile start like from PvE ( Unheard LegacyPlus + Some WeaponsPresets + Needs WTT-PackNStrap!!!!)
     },
     "customProfiles":{
         "Rocky_Standard":       true,   // Rocky's Standard 2025
@@ -23,8 +24,7 @@
         "ZTH_TASBot":           true,   // Based in SPT Zero to Hero but with Sektant outfit. By TASBot. | Ported to SPT 3.10.x
         "ZTH_Gray404":          true,   // Based in SPT Zero to Hero with some personal modifications by Gray404. | Ported to SPT 3.10.x
         "ZTH_Jed16338":         true,   // Based in SPT Zero to Hero using Unheard edition pockets. By Jed16338. | Ported to SPT 3.10.x
-        "BareBones_VixeusVii":  true,   // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.10.x
-        "ShadowXtrex_fPMC":     false   // This is my profile start like from PvE ( Unheard LegacyPlus + Some WeaponsPresets + Needs WTT-PackNStrap!!!!)
+        "BareBones_VixeusVii":  true   // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.10.x
     },
     "LegacyPlus":{                      // Legacy editions but with Expansions added: 5 Apparel Unlocked, 28 additional stash lines.
         "Standard_exp":         false,  // 
