@@ -38,6 +38,12 @@
         "BareBones_VixeusVii":  true   // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.10.x
     },
 
-    
+    "other":{
+        "hideStandardProfiles":     true,   // Hide standard EFT profiles from launcher.
+        "hidehideTourneyProfile":   true,   // Hide EFT Tournament profile from launcher.
+        "hideSPTProfile":           true,   // Hide SPT Easy Stard and SPT Zero to Hero profiles launcher.
+        "hideSPTDevProfile":        true    // Hide SPT Developer from launcher.
+    },
+
     "devProfile":               true    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
 }

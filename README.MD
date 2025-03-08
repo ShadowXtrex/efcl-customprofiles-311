@@ -11,23 +11,22 @@ The database management is as follows:
 
 ```
 modfolder/
-└───db
-    └───dev
-        └───Example
-            ├───BEAR/
-                ├───Inventory.json  <- Inventory items.
-                ├───Skills.json     <- Skills and masteries.
-                └───Suits.json      <- Suits unlocked
-            ├───USEC/
-                ├───Inventory.json  <- Inventory items.
-                ├───Skills.json     <- Skills and masteries.
-                └───Suits.json      <- Suits unlocked
-            ├───Bonuses.json        <- Common config: Stash size
-            ├───Hideout.json        <- Common config: Hideout modules build.
-            ├───locale.json         <- Will be used in a future update for the description of the profile.
-            ├───pmcPreset.json      <- Common config: PMC presets. You can use to save your current presets, or use with the mod friendly PMC
-            ├───Traders.json        <- Common config: Traders loyalty and unlocks info.
-            └───WeaponPresets.json  <- Common config: If you want to add any weapon presets, you can add it here.
+└─── db
+    └─── dev
+        └─── Example
+            ├─── BEAR/
+                ├─── Inventory.json  <- Inventory items.
+                ├─── Skills.json     <- Skills and masteries.
+                └─── Suits.json      <- Suits unlocked
+            ├─── USEC/
+                ├─── Inventory.json  <- Inventory items.
+                ├─── Skills.json     <- Skills and masteries.
+                └─── Suits.json      <- Suits unlocked
+            ├─── Bonuses.json        <- Common config: Stash size
+            ├─── Hideout.json        <- Common config: Hideout modules build.
+            ├─── locale.json         <- Will be used in a future update for the description of the profile.
+            ├─── userPresets.json    <- Common config: PMC Presets, Weapon presets and Magazine presets. You can found it in profiles.json in the fields with same names.,
+            └─── Traders.json        <- Common config: Traders loyalty and unlocks info.
 ```
 
 If you want to make a profile you can use the dev folder.

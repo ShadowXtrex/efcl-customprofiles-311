@@ -2,7 +2,9 @@ import path from "node:path"
 import { DependencyContainer } from "tsyringe";
 import { IPostDBLoadMod } from "@spt/models/external/IPostDBLoadMod";
 import { VFS } from "@spt/utils/VFS";
-
+import { ConfigServer } from "@spt/servers/ConfigServer";
+import { ICoreConfig } from "@spt/models/spt/config/ICoreConfig";
+import { ConfigTypes } from "@spt/models/enums/ConfigTypes";
 import { CustomProfiles } from "./profiles";
 import { DevProfile } from "./devProfile";
 
@@ -26,7 +28,14 @@ class ProfileLoader implements IPostDBLoadMod
         this.rProfs = new CustomProfiles();
         this.dProf  = new DevProfile();
 
-        const config = jsonc.parse(this.vfs.readFile(path.resolve(__dirname, "../config/config.jsonc")));
+        const coreConfig = container.resolve<ConfigServer>("ConfigServer").getConfig<ICoreConfig>(ConfigTypes.CORE);
+        const config = jsonc.parse(this.vfs.readFile(path.resolve(__dirname, "../config.jsonc")));
+        const standardProfiles  = ["Standard","Left Behind","Prepare To Escape","Edge Of Darkness","Unheard"];
+        const tournamentProfile = ["Tournament"];
+        const sptProfiles       = ["SPT Zero to hero","SPT Easy start"];
+        const devSPTProfile     = ["SPT Developer"];
+
+
 
         if (config.main.SOF5.SOF5_Base)			    this.mProfs.sof5Base(this.container);
         if (config.main.SOF5.SOF5_Plus)             this.mProfs.sof5Plus(this.container);
@@ -64,6 +73,11 @@ class ProfileLoader implements IPostDBLoadMod
         if (config.requested.BareBones_VixeusVii)   this.rProfs.zthVixeusVii(this.container);
 
         if (config.devProfile)                      this.dProf.exampleDev(this.container);
+
+        if (config.other.hideStandardProfiles)      coreConfig.features.createNewProfileTypesBlacklist.push(...standardProfiles);
+        if (config.other.hideSPTProfiles)           coreConfig.features.createNewProfileTypesBlacklist.push(...sptProfiles);
+        if (config.other.hideTourneyProfile)        coreConfig.features.createNewProfileTypesBlacklist.push(...tournamentProfile);
+        if (config.other.hideSPTDevProfile)         coreConfig.features.createNewProfileTypesBlacklist.push(...devSPTProfile);
     }
 }
 

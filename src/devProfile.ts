@@ -5,7 +5,6 @@ import { ILogger } from "@spt/models/spt/utils/ILogger";
 import { ProfileHandler } from "./profilesHandler";
 import { readFileSync } from "fs";
 import { join } from "path";
-
 export class DevProfile
 {
     private logger: ILogger;

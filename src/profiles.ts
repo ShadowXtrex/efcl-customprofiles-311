@@ -2,6 +2,7 @@
 import { DependencyContainer } from "tsyringe";
 import { DatabaseServer } from "@spt/servers/DatabaseServer";
 import { IDatabaseTables } from "@spt/models/spt/server/IDatabaseTables";
+
 import { ILogger } from "@spt/models/spt/utils/ILogger";
 import { ProfileHandler } from "./profilesHandler";
 import { readFileSync } from "fs";
