@@ -32,18 +32,20 @@ export class DevProfile
         this.initialize(container);
 
         const profileID = "678224eb6b37730561c47a5d";   // Dev use only. You can generate a new one from here https://observablehq.com/@hugodf/mongodb-objectid-generator
+        
         const profileName = "ExampleProfile";           // The profile name displayed in the launcher
         const profileDescKey = "customprofile-devProfile";  // description-locale-key; will have a use in future updates. Its linked to the content in locale.json
 
         const gameVersion = this.db.templates.profiles["Edge Of Darkness"]; // Profile to use as base. If you delete ["Edge Of Darkness"] and write [ will appear the options.
         const profileData = "../db/profiles/dev/Example";                   // Your profile files location
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        
+        this.db.locales.server['en'][profileDescKey] = profileDescription;
+
         /* Under this line do not edit anything*/
         const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
-        this.db.locales.server['en'][profileDescKey] = profileDescription;
+        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
 
-        this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
+        this.logger.success(`Added profile [${profileName}] to the database. The internal key is [${profileID}].`);
     }
 }

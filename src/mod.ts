@@ -24,46 +24,46 @@ class ProfileLoader implements IPostDBLoadMod
         this.mProfs = new CustomProfiles();
         this.lProfs = new CustomProfiles();
         this.rProfs = new CustomProfiles();
-        this.dProf = new DevProfile();
+        this.dProf  = new DevProfile();
 
         const config = jsonc.parse(this.vfs.readFile(path.resolve(__dirname, "../config/config.jsonc")));
 
-        if (config.main.SOF5.SOF5_Base)						this.mProfs.sof5Base(this.container);
-        if (config.main.SOF5.SOF5_Plus)         	this.mProfs.sof5Plus(this.container);
-        if (config.main.SOF5.SOF5_Merged)       	this.mProfs.sof5Merged(this.container);
+        if (config.main.SOF5.SOF5_Base)			    this.mProfs.sof5Base(this.container);
+        if (config.main.SOF5.SOF5_Plus)             this.mProfs.sof5Plus(this.container);
+        if (config.main.SOF5.SOF5_Merged)           this.mProfs.sof5Merged(this.container);
 
-        if (config.main.SOF7.SOF7_Base)         	this.mProfs.sof7Base(this.container)
-        if (config.main.SOF7.SOF7_Plus)         	this.mProfs.sof7Plus(this.container);
-        if (config.main.SOF7.SOF7_Merged)       	this.mProfs.sof7Merged(this.container);
+        if (config.main.SOF7.SOF7_Base)             this.mProfs.sof7Base(this.container)
+        if (config.main.SOF7.SOF7_Plus)             this.mProfs.sof7Plus(this.container);
+        if (config.main.SOF7.SOF7_Merged)           this.mProfs.sof7Merged(this.container);
 
-        if (config.main.WorseThan)              	this.mProfs.worseThan(this.container);
-        if (config.main.ShadowXtrex_fPMC)       	this.mProfs.unhShadowXtrexfPMC(this.container);
+        if (config.main.WorseThan)                  this.mProfs.worseThan(this.container);
+        if (config.main.ShadowXtrex_fPMC)           this.mProfs.unhShadowXtrexfPMC(this.container);
 
-        if (config.LegacyPlus.Standard_exp)     	this.lProfs.expStandard(this.container);
-        if (config.LegacyPlus.LB_exp)           	this.lProfs.expLeftBehind(this.container);
-        if (config.LegacyPlus.PFE_exp)          	this.lProfs.expPrepareForEscape(this.container);
-        if (config.LegacyPlus.EOD_exp)          	this.lProfs.expEdgeOfDarkness(this.container);
-        if (config.LegacyPlus.Unheard_exp)      	this.lProfs.expTheUnheard(this.container);
+        if (config.legacyPlus.Standard_exp)         this.lProfs.expStandard(this.container);
+        if (config.legacyPlus.LB_exp)               this.lProfs.expLeftBehind(this.container);
+        if (config.legacyPlus.PFE_exp)              this.lProfs.expPrepareForEscape(this.container);
+        if (config.legacyPlus.EOD_exp)              this.lProfs.expEdgeOfDarkness(this.container);
+        if (config.legacyPlus.Unheard_exp)          this.lProfs.expTheUnheard(this.container);
 
-        if (config.requested.Rocky_Standard)			this.rProfs.stdRocky(this.container);
+        if (config.requested.Rocky_Standard)	    this.rProfs.stdRocky(this.container);
 
-        if (config.requested.GC_Kronzky)          this.rProfs.gigachadKronzky(this.container);
+        if (config.requested.GC_Kronzky)            this.rProfs.gigachadKronzky(this.container);
 
-        if (config.requested.GC_KushJones)        this.rProfs.gigachadKushJones(this.container);
+        if (config.requested.GC_KushJones)          this.rProfs.gigachadKushJones(this.container);
 
-        if (config.requested.SOF7_Tabi)           this.rProfs.sof7Tabi(this.container);
-        if (config.requested.Tabi_Standard)       this.rProfs.stdTabi(this.container);
-        if (config.requested.Tabi_Standard2)      this.rProfs.mxstdTabi(this.container);
+        if (config.requested.SOF7_Tabi)             this.rProfs.sof7Tabi(this.container);
+        if (config.requested.Tabi_Standard)         this.rProfs.stdTabi(this.container);
+        if (config.requested.Tabi_StandardMaxed)    this.rProfs.mxstdTabi(this.container);
 
-        if (config.requested.ZTH_TASBot)          this.rProfs.zthTASBot(this.container);
+        if (config.requested.ZTH_TASBot)            this.rProfs.zthTASBot(this.container);
 
-        if (config.requested.ZTH_Gray404)         this.rProfs.zthGray404(this.container);
+        if (config.requested.ZTH_Gray404)           this.rProfs.zthGray404(this.container);
         
-        if (config.requested.ZTH_Jed16338)        this.rProfs.zthJed16338(this.container);
+        if (config.requested.ZTH_Jed16338)          this.rProfs.zthJed16338(this.container);
         
-        if (config.requested.BareBones_VixeusVii) this.rProfs.zthVixeusVii(this.container);
+        if (config.requested.BareBones_VixeusVii)   this.rProfs.zthVixeusVii(this.container);
 
-        if (config.devProfile)                    this.dProf.exampleDev(this.container);
+        if (config.devProfile)                      this.dProf.exampleDev(this.container);
     }
 }
 

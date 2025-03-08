@@ -16,7 +16,7 @@
         "ShadowXtrex_fPMC":     false   // This is my profile start like from PvE ( Unheard LegacyPlus + Some WeaponsPresets + Needs WTT-PackNStrap!!!!)
     },
 
-    "LegacyPlus":{                      // Legacy editions but with Expansions added: 5 Apparel Unlocked, 28 additional stash lines.
+    "legacyPlus":{                      // Legacy editions but with Expansions added: 5 Apparel Unlocked, 28 additional stash lines.
         "Standard_exp":         false,  // 
         "LB_exp":               false,  // 
         "PFE_exp":              false,  // 
@@ -31,6 +31,7 @@
         "GC_KushJones":         true,   // Gigachad profile but based in SPT Developer profile. By KushJones | Ported to SPT 3.10.x
         "SOF7_Tabi":            true,   // Same as Standard Edition in 'soul' but with part of the SOF7 stuff. By Tabi. | Ported to SPT 3.10.x
         "Tabi_Standard":        true,   // Same as Standard account but with the Secure Container Gamma. By Tabi
+        "Tabi_StandardMaxed":   true,   // Same as Standard account but with extended Stash and maxed Hideout for FIKA. by Tabi
         "ZTH_TASBot":           true,   // Based in SPT Zero to Hero but with Sektant outfit. By TASBot. | Ported to SPT 3.10.x
         "ZTH_Gray404":          true,   // Based in SPT Zero to Hero with some personal modifications by Gray404. | Ported to SPT 3.10.x
         "ZTH_Jed16338":         true,   // Based in SPT Zero to Hero using Unheard edition pockets. By Jed16338. | Ported to SPT 3.10.x
