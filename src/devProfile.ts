@@ -2,7 +2,9 @@ import { DependencyContainer } from "tsyringe";
 import { DatabaseServer } from "@spt/servers/DatabaseServer";
 import { IDatabaseTables } from "@spt/models/spt/server/IDatabaseTables";
 import { ILogger } from "@spt/models/spt/utils/ILogger";
-import { ProfileHandler } from "./profileHandler";
+import { ProfileHandler } from "./profilesHandler";
+import { readFileSync } from "fs";
+import { join } from "path";
 
 export class DevProfile
 {
@@ -35,10 +37,12 @@ export class DevProfile
 
         const gameVersion = this.db.templates.profiles["Edge Of Darkness"]; // Profile to use as base. If you delete ["Edge Of Darkness"] and write [ will appear the options.
         const profileData = "../db/profiles/dev/Example";                   // Your profile files location
+        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         
         /* Under this line do not edit anything*/
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData, profileDescKey);
+        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
+        this.db.locales.server['en'][profileDescKey] = profileDescription;
 
         this.logger.success(`Added profile [${profileID}] as [${profileName}] to the database`);
     }
