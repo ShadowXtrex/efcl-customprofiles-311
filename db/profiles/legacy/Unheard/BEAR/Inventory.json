@@ -3404,16 +3404,6 @@
                 "StackObjectsCount": 30
             }
         }, {
-            "_id": "664113fa049fd2369707c4ef",
-            "_tpl": "619bc61e86e01e16f839a999",
-            "parentId": "664113fa049fd2369707c4eb",
-            "slotId": "hideout",
-            "location": {
-                "x": 6,
-                "y": 49,
-                "r": 0
-            }
-        }, {
             "_id": "664113fa049fd2369707c4ee",
             "_tpl": "602543c13fee350cd564d032"
         }, {

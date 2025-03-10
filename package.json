@@ -1,6 +1,6 @@
 {
     "name": "EFCL-CustomProfiles",
-    "version": "4.0.1",
+    "version": "4.1.0",
     "sptVersion": "~3.10",
     "loadBefore": [],
     "loadAfter": [],

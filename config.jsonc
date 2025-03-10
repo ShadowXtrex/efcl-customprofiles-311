@@ -1,0 +1,49 @@
+{
+    // To enable/disable any profile, use false/true value only.
+    
+    "main":{
+        "SOF5":{
+            "SOF5_Base":        true,   // Same as EoD in 'soul'. Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
+            "SOF5_Plus":        true,   // Same as SOF5, but weapons have more mods, and some Gifts are added with the ammo upgrade included. Old SOF5 Unheard.
+            "SOF5_Merged":      true    // Same as SOF5Plus but with USEC and BEAR inventory merged in cases.
+        },
+        "SOF7":{
+            "SOF7_Base":        true,   // Same as EoD in 'soul' but in caliber 7.xx variation. As SOF5, Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
+            "SOF7_Plus":        true,   // Same as SOF7, but weapons have more mods, and some Gifts are added with the ammo upgrade included. Old SOF7 Unheard
+            "SOF7_Merged":      true    // Same as SOF7Plus but with USEC and BEAR inventory merged in cases.
+        },
+        "WorseThan":            true,    // Based in Standard Edition but worse. But with 'some money'. Shitty ammo, weapons in bad state, and traders with negative standing. | Ported to SPT 3.10.x
+        "ShadowXtrex_fPMC":     false   // This is my profile start like from PvE ( Unheard LegacyPlus + Some WeaponsPresets + Needs WTT-PackNStrap!!!!)
+    },
+
+    "legacyPlus":{                      // Legacy editions but with Expansions added: 5 Apparel Unlocked, 28 additional stash lines.
+        "Standard_exp":         false,  // 
+        "LB_exp":               false,  // 
+        "PFE_exp":              false,  // 
+        "EOD_exp":              false,  // 
+        "Unheard_exp":          false   // 
+    },
+
+
+    "requested":{
+        "Rocky_Standard":       true,   // Rocky's Standard 2025
+        "GC_Kronzky":           true,   // By Kronzky: this profile which lets you start out at the level of some of the top Tarkov players. | Ported to SPT 3.10.x
+        "GC_KushJones":         true,   // Gigachad profile but based in SPT Developer profile. By KushJones | Ported to SPT 3.10.x
+        "SOF7_Tabi":            true,   // Same as Standard Edition in 'soul' but with part of the SOF7 stuff. By Tabi. | Ported to SPT 3.10.x
+        "Tabi_Standard":        true,   // Same as Standard account but with the Secure Container Gamma. By Tabi
+        "Tabi_StandardMaxed":   true,   // Same as Standard account but with extended Stash and maxed Hideout for FIKA. by Tabi
+        "ZTH_TASBot":           true,   // Based in SPT Zero to Hero but with Sektant outfit. By TASBot. | Ported to SPT 3.10.x
+        "ZTH_Gray404":          true,   // Based in SPT Zero to Hero with some personal modifications by Gray404. | Ported to SPT 3.10.x
+        "ZTH_Jed16338":         true,   // Based in SPT Zero to Hero using Unheard edition pockets. By Jed16338. | Ported to SPT 3.10.x
+        "BareBones_VixeusVii":  true   // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.10.x
+    },
+
+    "other":{
+        "hideStandardProfiles":     true,   // Hide standard EFT profiles from launcher.
+        "hidehideTourneyProfile":   true,   // Hide EFT Tournament profile from launcher.
+        "hideSPTProfile":           true,   // Hide SPT Easy Stard and SPT Zero to Hero profiles launcher.
+        "hideSPTDevProfile":        true    // Hide SPT Developer from launcher.
+    },
+
+    "devProfile":               true    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
+}
