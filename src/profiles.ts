@@ -173,8 +173,8 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Standard - Store Expanded";
-        const profileDescKey = "customprofile-legacy-standard";
+        const profileName = "Standard Enhanced";
+        const profileDescKey = "legacy-standard";
 
         const gameVersion = this.db.templates.profiles["Standard"]
         const profileData = "../db/profiles/legacy/Standard";
@@ -192,8 +192,8 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Left Behind - Store Expanded";
-        const profileDescKey = "customprofile-legacy-leftbehind";
+        const profileName = "Left Behind Enhanced";
+        const profileDescKey = "legacy-leftbehind-enh";
 
         const gameVersion = this.db.templates.profiles["Left Behind"];
         const profileData = "../db/profiles/legacy/LeftBehind";
@@ -211,8 +211,8 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Prepare for Escape - Store Expanded";
-        const profileDescKey = "customprofile-legacy-prepareforescape";
+        const profileName = "Prepare for Escape Enhanced";
+        const profileDescKey = "legacy-prepareforescape-enh";
 
         const gameVersion = this.db.templates.profiles["Prepare To Escape"];
         const profileData = "../db/profiles/legacy/PFE";
@@ -230,8 +230,8 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Edge Of Darkness - Store Expanded";
-        const profileDescKey = "customprofile-legacy-edgeofdarkness";
+        const profileName = "Edge Of Darkness Enhanced";
+        const profileDescKey = "legacy-edgeofdarkness-enh";
 
         const gameVersion = this.db.templates.profiles["Edge Of Darkness"];
         const profileData = "../db/profiles/legacy/EOD";
@@ -249,8 +249,8 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "The Unheard - Store Expanded";
-        const profileDescKey = "customprofile-legacy-unheard";
+        const profileName = "The Unheard Enhanced";
+        const profileDescKey = "legacy-unheard-enh";
 
         const gameVersion = this.db.templates.profiles["Unheard"];
         const profileData = "../db/profiles/legacy/Unheard";
