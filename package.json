@@ -1,7 +1,7 @@
 {
     "name": "EFCL-CustomProfiles",
     "version": "4.1.1",
-    "sptVersion": "~3.10",
+    "sptVersion": "~3.11",
     "loadBefore": [],
     "loadAfter": [],
     "incompatibilities": [],
@@ -13,7 +13,7 @@
         "buildinfo": "node ./build.mjs --verbose"
     },
     "devDependencies": {
-        "@types/node": "20.11",
+        "@types/node": "22.12",
         "@typescript-eslint/eslint-plugin": "7.2",
         "@typescript-eslint/parser": "7.2",
         "archiver": "^6.0",
@@ -21,10 +21,13 @@
         "fs-extra": "11.2",
         "ignore": "^5.2",
         "tsyringe": "4.8.0",
-        "typescript": "5.4",
+        "typescript": "5.8",
         "winston": "3.12"
     },
     "author": "ShadowXtrex",
     "contributors": [],
-    "license": "MIT"
+    "license": "MIT",
+    "dependencies": {
+        "jsonc": "^2.0.0"
+    }
 }
