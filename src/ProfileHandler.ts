@@ -36,6 +36,32 @@ export class ProfileHandler
         return cloneProfile;
     }
 
+    public basicClone(gameVersion: any, profileName: string, profileData: string): any
+    {
+        /*
+        * On this one: Clothes, Inventory Size, Inventory Stuff and custom presets will be loaded.
+        * If you need more changes, please refer to defaultCloneProfile
+        */
+
+        const cloneProfile          = JSON.parse(JSON.stringify(gameVersion));
+        const inventorySizeCommon   = this.loadData(`${profileData}/Bonuses.json`);
+        const userPresetsCommon     = this.loadData(`${profileData}/userPresets.json`);
+    
+        const loadDataContent = (pmc: string) => 
+        {
+            cloneProfile[pmc].character.Bonuses = inventorySizeCommon;
+            cloneProfile[pmc].character.Info.IsStreamerModeAvailable = true;
+            cloneProfile[pmc].character.Inventory = this.loadData(`${profileData}/${pmc}/Inventory.json`);
+            cloneProfile[pmc].suits = this.loadData(`${profileData}/${pmc}/Suits.json`);
+            cloneProfile[pmc].userbuilds = userPresetsCommon;
+        }
+
+        loadDataContent("bear");
+        loadDataContent("usec");
+
+        return cloneProfile;
+    }
+
     public enhancedClone(gameVersion: any, profileName: string, profileData: string): any
     {
         /*
@@ -54,32 +80,6 @@ export class ProfileHandler
             cloneProfile[pmc].character.Bonuses = inventorySizeCommon;
             cloneProfile[pmc].character.Info.IsStreamerModeAvailable = true;
             cloneProfile[pmc].suits = this.loadData(`${commonData}/${pmc}/Suits.json`);
-            cloneProfile[pmc].userbuilds = userPresetsCommon;
-        }
-
-        loadDataContent("bear");
-        loadDataContent("usec");
-
-        return cloneProfile;
-    }
-
-    public basicClone(gameVersion: any, profileName: string, profileData: string): any
-    {
-        /*
-        * On this one: Clothes, Inventory Size, Inventory Stuff and custom presets will be loaded.
-        * If you need more changes, please refer to defaultCloneProfile
-        */
-
-        const cloneProfile          = JSON.parse(JSON.stringify(gameVersion));
-        const inventorySizeCommon   = this.loadData(`${profileData}/Bonuses.json`);
-        const userPresetsCommon     = this.loadData(`${profileData}/userPresets.json`);
-    
-        const loadDataContent = (pmc: string) => 
-        {
-            cloneProfile[pmc].character.Bonuses = inventorySizeCommon;
-            cloneProfile[pmc].character.Info.IsStreamerModeAvailable = true;
-            cloneProfile[pmc].character.Inventory = this.loadData(`${profileData}/${pmc}/Inventory.json`);
-            cloneProfile[pmc].suits = this.loadData(`${profileData}/${pmc}/Suits.json`);
             cloneProfile[pmc].userbuilds = userPresetsCommon;
         }
 
@@ -111,5 +111,9 @@ export class ProfileHandler
 
         return cloneProfile;
     }
+
+    
+
+    
 }
 
