@@ -12,9 +12,9 @@
         "6617beeaa9cfa777ca915b7c": 4
     },
     "initialStanding": {
-        "default": 6.5
+        "default": 6
     },
-    "initialSalesSum": 10000000,
+    "initialSalesSum": 2600000,
     "jaegerUnlocked": true,
     "lockedByDefaultOverride": [
         "579dc571d53a0658a154fbec"

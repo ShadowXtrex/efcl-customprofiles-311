@@ -13,62 +13,62 @@
             "Id": "Endurance",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Strength",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Vitality",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Health",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "StressResistance",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Metabolism",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Immunity",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Perception",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Intellect",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Attention",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Charisma",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Memory",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Pistol",
             "LastAccess": 0,
@@ -138,37 +138,37 @@
             "Id": "RecoilControl",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "AimDrills",
             "LastAccess": -2147483648,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "TroubleShooting",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Surgery",
             "LastAccess": -2147483648,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "CovertMovement",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Search",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "MagDrills",
             "LastAccess": -2147483648,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Sniping",
             "LastAccess": 0,
@@ -178,27 +178,27 @@
             "Id": "ProneMovement",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "FieldMedicine",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "FirstAid",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "LightVests",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "HeavyVests",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "WeaponModding",
             "LastAccess": 0,
@@ -208,7 +208,7 @@
             "Id": "AdvancedModding",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "NightOps",
             "LastAccess": 0,
@@ -248,7 +248,7 @@
             "Id": "Barter",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "Shadowconnections",
             "LastAccess": 0,
@@ -263,12 +263,12 @@
             "Id": "Crafting",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "HideoutManagement",
             "LastAccess": 0,
             "PointsEarnedDuringSession": 0,
-            "Progress": 4000
+            "Progress": 0
         }, {
             "Id": "BearAssaultoperations",
             "Progress": 0,

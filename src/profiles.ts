@@ -4,7 +4,7 @@ import { DatabaseServer } from "@spt/servers/DatabaseServer";
 import { IDatabaseTables } from "@spt/models/spt/server/IDatabaseTables";
 
 import { ILogger } from "@spt/models/spt/utils/ILogger";
-import { ProfileHandler } from "./profilesHandler";
+import { ProfileHandler } from "./ProfileHandler";
 import { readFileSync } from "fs";
 import { join } from "path";
 
@@ -38,7 +38,7 @@ export class CustomProfiles
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
         const gameVersion = this.db.templates.profiles["Edge Of Darkness"];
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -58,7 +58,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
 
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
 
@@ -77,7 +77,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -96,7 +96,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -115,7 +115,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
 
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
 
@@ -134,7 +134,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -147,136 +147,14 @@ export class CustomProfiles
         this.initialize(container);
 
         const profileName = "Worse Than";
-        const profileDescKey = "customprofile-shadowxtrex-sof7m";
+        const profileDescKey = "customprofile-shadowxtrex-worse";
 
         const gameVersion = this.db.templates.profiles["Standard"];
         const profileData = "../db/profiles/main/WorseThan";
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
-        this.db.templates.profiles[profileName] = clonedProfile;
-        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
-        
-        this.logger.success(`Added profile [${profileName}] to the database`);
-    }
-
-    /*
-    *
-    *
-    * LEGACY EXTENDED PROFILES BELOW THIS LINE
-    * 
-    * 
-    */
-   
-    public expStandard (container: DependencyContainer): void
-    {
-        this.initialize(container);
-
-        const profileName = "Standard - Store Expanded";
-        const profileDescKey = "customprofile-legacy-standard";
-
-        const gameVersion = this.db.templates.profiles["Standard"]
-        const profileData = "../db/profiles/legacy/Standard";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.db.locales.server['en'][profileDescKey] = profileDescription;
-
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
-        this.db.templates.profiles[profileName] = clonedProfile;
-        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
-        
-        this.logger.success(`Added profile [${profileName}] to the database`);
-    }
-
-    public expLeftBehind (container: DependencyContainer): void
-    {
-        this.initialize(container);
-
-        const profileName = "Left Behind - Store Expanded";
-        const profileDescKey = "customprofile-legacy-leftbehind";
-
-        const gameVersion = this.db.templates.profiles["Left Behind"];
-        const profileData = "../db/profiles/legacy/LeftBehind";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.db.locales.server['en'][profileDescKey] = profileDescription;
-
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
-        this.db.templates.profiles[profileName] = clonedProfile;
-        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
-
-        this.logger.success(`Added profile [${profileName}] to the database`);
-    }
-
-    public expPrepareForEscape (container: DependencyContainer): void
-    {
-        this.initialize(container);
-
-        const profileName = "Prepare for Escape - Store Expanded";
-        const profileDescKey = "customprofile-legacy-prepareforescape";
-
-        const gameVersion = this.db.templates.profiles["Prepare To Escape"];
-        const profileData = "../db/profiles/legacy/PFE";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.db.locales.server['en'][profileDescKey] = profileDescription;
-        
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
-        this.db.templates.profiles[profileName] = clonedProfile;
-        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
-        
-        this.logger.success(`Added profile [${profileName}] to the database`);
-    }
-
-    public expEdgeOfDarkness (container: DependencyContainer): void
-    {
-        this.initialize(container);
-
-        const profileName = "Edge Of Darkness - Store Expanded";
-        const profileDescKey = "customprofile-legacy-edgeofdarkness";
-
-        const gameVersion = this.db.templates.profiles["Edge Of Darkness"];
-        const profileData = "../db/profiles/legacy/EOD";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.db.locales.server['en'][profileDescKey] = profileDescription;
-        
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
-        this.db.templates.profiles[profileName] = clonedProfile;
-        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
-        
-        this.logger.success(`Added profile [${profileName}] to the database`);
-    }
-
-    public expTheUnheard (container: DependencyContainer): void
-    {
-        this.initialize(container);
-
-        const profileName = "The Unheard - Store Expanded";
-        const profileDescKey = "customprofile-legacy-unheard";
-
-        const gameVersion = this.db.templates.profiles["Unheard"];
-        const profileData = "../db/profiles/legacy/Unheard";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.db.locales.server['en'][profileDescKey] = profileDescription;
-
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
-        this.db.templates.profiles[profileName] = clonedProfile;
-        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
-
-        this.logger.success(`Added profile [${profileName}] to the database`);
-    }
-
-    public unhShadowXtrexfPMC (container: DependencyContainer): void
-    {
-        this.initialize(container);
-
-        const profileName = "ShadowXtrex Unheard from PVE with friendlyPMC presets";
-        const profileDescKey = "customprofile-shadowxtrex-fpmc";
-
-        const gameVersion = this.db.templates.profiles.Unheard;
-        const profileData = "../db/profiles/main/fPMC";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.db.locales.server['en'][profileDescKey] = profileDescription;
-        
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -302,7 +180,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.basicClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -321,7 +199,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
 
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -340,7 +218,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
 
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
 
@@ -359,7 +237,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
 
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.noPlusClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -378,7 +256,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
 
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.noPlusClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
 
@@ -397,7 +275,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
 
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
 
@@ -416,7 +294,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.basicClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -435,7 +313,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.noPlusClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -454,7 +332,7 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.noPlusClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
@@ -473,10 +351,128 @@ export class CustomProfiles
         const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
         this.db.locales.server['en'][profileDescKey] = profileDescription;
         
-        const clonedProfile = this.profileHandler.cloneProfile(gameVersion, profileName, profileData);
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
         this.db.templates.profiles[profileName] = clonedProfile;
         this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
         
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public unhShadowXtrexfPMC (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileName = "ShadowXtrex for Friendly PMC";
+        const profileDescKey = "customprofile-shadowxtrex-fpmc";
+
+        const gameVersion = this.db.templates.profiles.Unheard;
+        const profileData = "../db/profiles/main/fPMC";
+        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
+        this.db.locales.server['en'][profileDescKey] = profileDescription;
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
+        this.db.templates.profiles[profileName] = clonedProfile;
+        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    /*
+    * ENHANCED PROFILES UNDER THIS LINE
+    */
+
+    public enhancedStandard (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileName = "Standard Enhanced";
+        const profileDescKey = "standard-enhanced";
+
+        const gameVersion = this.db.templates.profiles["Standard"]
+        const profileData = "../db/profiles/enhanced/Standard";
+        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
+        this.db.locales.server['en'][profileDescKey] = profileDescription;
+
+        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
+        this.db.templates.profiles[profileName] = clonedProfile;
+        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public enhancedLeftBehind (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileName = "Left Behind Enhanced";
+        const profileDescKey = "leftbehind-enhanced";
+
+        const gameVersion = this.db.templates.profiles["Left Behind"];
+        const profileData = "../db/profiles/enhanced/LeftBehind";
+        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
+        this.db.locales.server['en'][profileDescKey] = profileDescription;
+
+        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
+        this.db.templates.profiles[profileName] = clonedProfile;
+        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
+
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public enhancedPrepareForEscape (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileName = "Prepare for Escape Enhanced";
+        const profileDescKey = "prepareforescape-enhanced";
+
+        const gameVersion = this.db.templates.profiles["Prepare To Escape"];
+        const profileData = "../db/profiles/enhanced/PFE";
+        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
+        this.db.locales.server['en'][profileDescKey] = profileDescription;
+        
+        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
+        this.db.templates.profiles[profileName] = clonedProfile;
+        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public enhancedEdgeOfDarkness (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileName = "Edge Of Darkness Enhanced";
+        const profileDescKey = "edgeofdarkness-enhanced";
+
+        const gameVersion = this.db.templates.profiles["Edge Of Darkness"];
+        const profileData = "../db/profiles/enhanced/EOD";
+        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
+        this.db.locales.server['en'][profileDescKey] = profileDescription;
+        
+        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
+        this.db.templates.profiles[profileName] = clonedProfile;
+        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public enhancedTheUnheard (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileName = "The Unheard Enhanced";
+        const profileDescKey = "unheard-enhanced";
+
+        const gameVersion = this.db.templates.profiles["Unheard"];
+        const profileData = "../db/profiles/enhanced/Unheard";
+        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
+        this.db.locales.server['en'][profileDescKey] = profileDescription;
+
+        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
+        this.db.templates.profiles[profileName] = clonedProfile;
+        this.db.templates.profiles[profileName].descriptionLocaleKey = profileDescKey;
+
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
 }
