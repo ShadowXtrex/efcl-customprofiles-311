@@ -3653,5 +3653,6 @@
     "questRaidItems": "664115f68b8ae85875060b3a",
     "questStashItems": "664115f68b8ae85875060b3b",
     "sortingTable": "664115f68b8ae85875060b3c",
-    "stash": "664115f68b8ae85875060b39"
+    "stash": "664115f68b8ae85875060b39",
+    "hideoutCustomizationStashId": "676db384777490e23c45b657"
 }
