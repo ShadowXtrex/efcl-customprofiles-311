@@ -1,0 +1,3688 @@
+{
+    "equipment": "1da05b4ad6ef023dea6da284",
+    "fastPanel": {},
+    "favoriteItems": [],
+    "hideoutAreaStashes": {},
+    "items": [
+        {
+            "_id": "1da05b4ad6ef023dea6da284",
+            "_tpl": "55d7217a4bdc2d86028b456d"
+        },
+        {
+            "_id": "765b09835d6c4f8d232d14c9",
+            "_tpl": "5ac4cd105acfc40016339859",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "FirstPrimaryWeapon",
+            "upd": {
+                "FireMode": {
+                    "FireMode": "single"
+                },
+                "Foldable": {
+                    "Folded": false
+                }
+            }
+        },
+        {
+            "_id": "f041495711cedffc6c2e7119",
+            "_tpl": "59c6633186f7740cf0493bb9",
+            "parentId": "765b09835d6c4f8d232d14c9",
+            "slotId": "mod_gas_block"
+        },
+        {
+            "_id": "8d11a23eb90e861f6b5768ce",
+            "_tpl": "5cf4e3f3d7f00c06595bc7f0",
+            "parentId": "f041495711cedffc6c2e7119",
+            "slotId": "mod_handguard"
+        },
+        {
+            "_id": "e2594efbc045b23f4de9f78f",
+            "_tpl": "615d8f5dd92c473c770212ef",
+            "parentId": "765b09835d6c4f8d232d14c9",
+            "slotId": "mod_muzzle"
+        },
+        {
+            "_id": "8ca08f9f8bb8e24102eec0f7",
+            "_tpl": "5649ae4a4bdc2d1b2b8b4588",
+            "parentId": "765b09835d6c4f8d232d14c9",
+            "slotId": "mod_pistol_grip"
+        },
+        {
+            "_id": "8e55250a2db19980d361f446",
+            "_tpl": "5d2c770c48f0354b4a07c100",
+            "parentId": "765b09835d6c4f8d232d14c9",
+            "slotId": "mod_reciever"
+        },
+        {
+            "_id": "c4f72fa6c3f34bf43383cd6b",
+            "_tpl": "5ac72e475acfc400180ae6fe",
+            "parentId": "765b09835d6c4f8d232d14c9",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "3426a2cce3130ba66ec1bbaa",
+            "_tpl": "5cf50fc5d7f00c056c53f83c",
+            "parentId": "765b09835d6c4f8d232d14c9",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "c837c44c3b1f2c5adad9a693",
+            "_tpl": "5fce16961f152d4312622bc9",
+            "parentId": "3426a2cce3130ba66ec1bbaa",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "ebddd9f0a52beeabebdb6bf3",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "parentId": "765b09835d6c4f8d232d14c9",
+            "slotId": "mod_magazine"
+        },
+        {
+            "_id": "e00c227cc97d3260888a2aef",
+            "_tpl": "61962b617c6c7b169525f168",
+            "parentId": "ebddd9f0a52beeabebdb6bf3",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "f52a82a2773e06a5216f9312",
+            "_tpl": "5bffdc370db834001d23eca8",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "Scabbard"
+        },
+        {
+            "_id": "d7c6b72691aa42500b19c85d",
+            "_tpl": "5aa2b87de5b5b00016327c25",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "Headwear"
+        },
+        {
+            "_id": "c0f0b98abcc7824ff118e978",
+            "_tpl": "603648ff5a45383c122086ac",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "TacticalVest"
+        },
+        {
+            "_id": "e9870b573c89bba0318ec10d",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "c0f0b98abcc7824ff118e978",
+            "slotId": "1"
+        },
+        {
+            "_id": "d6af3094ad72b858a1754439",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "e9870b573c89bba0318ec10d",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "72fd71dbbda3c62e31dc5b5c",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "c0f0b98abcc7824ff118e978",
+            "slotId": "2"
+        },
+        {
+            "_id": "c9fd9bc4fee65107c979725e",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "72fd71dbbda3c62e31dc5b5c",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "40c9c08ddc1a4dd982386fc2",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "c0f0b98abcc7824ff118e978",
+            "slotId": "3"
+        },
+        {
+            "_id": "db56577c43925e9528e79ec2",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "40c9c08ddc1a4dd982386fc2",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "307dcb5ac085e22223dcd87e",
+            "_tpl": "590c678286f77426c9660122",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "c0f0b98abcc7824ff118e978",
+            "slotId": "4"
+        },
+        {
+            "_id": "b1344dbfaec2e786ff7f4320",
+            "_tpl": "5857a8bc2459772bad15db29",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "SecuredContainer"
+        },
+        {
+            "_id": "731141c856daec716766c65e",
+            "_tpl": "5ca20d5986f774331e7c9602",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "Backpack"
+        },
+        {
+            "_id": "26c7098d5180d4d5ac334ca1",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 0
+            },
+            "parentId": "731141c856daec716766c65e",
+            "slotId": "main",
+            "upd": {
+                "StackObjectsCount": 60
+            }
+        },
+        {
+            "_id": "6fcccc181540cb1853b806fa",
+            "_tpl": "61962b617c6c7b169525f168",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 1
+            },
+            "parentId": "731141c856daec716766c65e",
+            "slotId": "main",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "2c9df0a260d36fa2658f5910",
+            "_tpl": "5e8f3423fd7471236e6e3b64",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "731141c856daec716766c65e",
+            "slotId": "main"
+        },
+        {
+            "_id": "8f28d1921272f8874e4b0609",
+            "_tpl": "590c5d4b86f774784e1b9c45",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 1,
+                "y": 0
+            },
+            "parentId": "731141c856daec716766c65e",
+            "slotId": "main"
+        },
+        {
+            "_id": "8a4d1cf82b5fca771f81bc00",
+            "_tpl": "609e8540d5c319764c2bc2e9",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "ArmorVest"
+        },
+        {
+            "_id": "3378c4091d0da6158e3de983",
+            "_tpl": "6572e5221b5bc1185508c24f",
+            "parentId": "8a4d1cf82b5fca771f81bc00",
+            "slotId": "Soft_armor_front",
+            "upd": {}
+        },
+        {
+            "_id": "88f834e3e0df7357b5643a23",
+            "_tpl": "6572e52f73c0eabb700109a0",
+            "parentId": "8a4d1cf82b5fca771f81bc00",
+            "slotId": "Soft_armor_back",
+            "upd": {}
+        },
+        {
+            "_id": "8f61aac5340c392372471535",
+            "_tpl": "6572e53c73c0eabb700109a4",
+            "parentId": "8a4d1cf82b5fca771f81bc00",
+            "slotId": "Soft_armor_left",
+            "upd": {}
+        },
+        {
+            "_id": "7d5feb28fe9c3c3b8949c791",
+            "_tpl": "6572e54873c0eabb700109a8",
+            "parentId": "8a4d1cf82b5fca771f81bc00",
+            "slotId": "soft_armor_right",
+            "upd": {}
+        },
+        {
+            "_id": "aeefa3e59dd0f6c1d4e773a5",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "parentId": "8a4d1cf82b5fca771f81bc00",
+            "slotId": "Front_plate",
+            "upd": {}
+        },
+        {
+            "_id": "203404f08740b745b93cea2d",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "parentId": "8a4d1cf82b5fca771f81bc00",
+            "slotId": "Back_plate",
+            "upd": {}
+        },
+        {
+            "_id": "421d801548a602274fec52e5",
+            "_tpl": "627a4e6b255f7527fb05a0f6",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "Pockets"
+        },
+        {
+            "_id": "8c354d2c6035233a5730aaa9",
+            "_tpl": "544fb3364bdc2d34748b456a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "421d801548a602274fec52e5",
+            "slotId": "pocket1"
+        },
+        {
+            "_id": "e356c6ef7d06ea5fddba5ecb",
+            "_tpl": "5755383e24597772cb798966",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "421d801548a602274fec52e5",
+            "slotId": "pocket2"
+        },
+        {
+            "_id": "99091d6cd1e22486ec3584f8",
+            "_tpl": "5751a25924597722c463c472",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "421d801548a602274fec52e5",
+            "slotId": "pocket3"
+        },
+        {
+            "_id": "e690e113ecfea6dde6fb3302",
+            "_tpl": "5aa2ba71e5b5b000137b758f",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "Earpiece"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78b8",
+            "_tpl": "5811ce772459770e9e5f9532"
+        },
+        {
+            "_id": "dac9015896e3199187a6910e",
+            "_tpl": "590c678286f77426c9660122",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "cfc8b20d6a878f1c6c511c6e",
+            "_tpl": "609e8540d5c319764c2bc2e9",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 0
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "35a2d1f1d87ddd09a34ae045",
+            "_tpl": "6572e5221b5bc1185508c24f",
+            "parentId": "cfc8b20d6a878f1c6c511c6e",
+            "slotId": "Soft_armor_front",
+            "upd": {}
+        },
+        {
+            "_id": "71bc295239d963605a3b49b2",
+            "_tpl": "6572e52f73c0eabb700109a0",
+            "parentId": "cfc8b20d6a878f1c6c511c6e",
+            "slotId": "Soft_armor_back",
+            "upd": {}
+        },
+        {
+            "_id": "eb85cff64c4de2eb5448360b",
+            "_tpl": "6572e53c73c0eabb700109a4",
+            "parentId": "cfc8b20d6a878f1c6c511c6e",
+            "slotId": "Soft_armor_left",
+            "upd": {}
+        },
+        {
+            "_id": "83e1f0667002efdfb84b1de2",
+            "_tpl": "6572e54873c0eabb700109a8",
+            "parentId": "cfc8b20d6a878f1c6c511c6e",
+            "slotId": "soft_armor_right",
+            "upd": {}
+        },
+        {
+            "_id": "58047be136e3b45c5da8c05b",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "parentId": "cfc8b20d6a878f1c6c511c6e",
+            "slotId": "Front_plate",
+            "upd": {}
+        },
+        {
+            "_id": "d51932a980fc1b82e4fa510f",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "parentId": "cfc8b20d6a878f1c6c511c6e",
+            "slotId": "Back_plate",
+            "upd": {}
+        },
+        {
+            "_id": "86388242f70a16313bcd6ccc",
+            "_tpl": "5e32f56fcb6d5863cc5e5ee4",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 13
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "25245142bb56999a3b950b23",
+            "_tpl": "628e4e576d783146b124c64d",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 9
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "38313668af785a06b45ad3f8",
+            "_tpl": "603648ff5a45383c122086ac",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 0
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "fd2446709974b60d73dff67b",
+            "_tpl": "603409c80ca681766b6a0fb2",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 22
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "24a913947aff0b17239f945e",
+            "_tpl": "5e32f56fcb6d5863cc5e5ee4",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 13
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "0936fbf322b074b5cb3ee26f",
+            "_tpl": "603648ff5a45383c122086ac",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 3
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "8bf738d41ab3c0c360667b2c",
+            "_tpl": "590c678286f77426c9660122",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "915ee07f3cdd47989c953bc0",
+            "_tpl": "5d40407c86f774318526545a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 0
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "25f251c75361e32237480226",
+            "_tpl": "5449016a4bdc2d6f028b456f",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 1
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 500000
+            }
+        },
+        {
+            "_id": "caad49daf2bf2db6402c0a14",
+            "_tpl": "5c0672ed0db834001b7353f3",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "f3b49bfaac558b8d482a37f1",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "caad49daf2bf2db6402c0a14",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "c8a64497a9cc0d4e03d3fb67",
+            "_tpl": "609e8540d5c319764c2bc2e9",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 3
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "8162987ab3d79d9507b934e7",
+            "_tpl": "6572e5221b5bc1185508c24f",
+            "parentId": "c8a64497a9cc0d4e03d3fb67",
+            "slotId": "Soft_armor_front",
+            "upd": {}
+        },
+        {
+            "_id": "6ac2ea8652e7101edf8edc25",
+            "_tpl": "6572e52f73c0eabb700109a0",
+            "parentId": "c8a64497a9cc0d4e03d3fb67",
+            "slotId": "Soft_armor_back",
+            "upd": {}
+        },
+        {
+            "_id": "e7b2f60472b9165f30db46b5",
+            "_tpl": "6572e53c73c0eabb700109a4",
+            "parentId": "c8a64497a9cc0d4e03d3fb67",
+            "slotId": "Soft_armor_left",
+            "upd": {}
+        },
+        {
+            "_id": "38c2bedf85536bace537de47",
+            "_tpl": "6572e54873c0eabb700109a8",
+            "parentId": "c8a64497a9cc0d4e03d3fb67",
+            "slotId": "soft_armor_right",
+            "upd": {}
+        },
+        {
+            "_id": "bf1e78fa215f329b1de19d42",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "parentId": "c8a64497a9cc0d4e03d3fb67",
+            "slotId": "Front_plate",
+            "upd": {}
+        },
+        {
+            "_id": "aa1d999cd6f8ca9e280d86d2",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "parentId": "c8a64497a9cc0d4e03d3fb67",
+            "slotId": "Back_plate",
+            "upd": {}
+        },
+        {
+            "_id": "8eb87abdf9f58335f0545b5c",
+            "_tpl": "5aa2b87de5b5b00016327c25",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 0
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "eecc982b95e684faf2cde9f4",
+            "_tpl": "5aa2b87de5b5b00016327c25",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 0
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "0372e316c82f07557fe61519",
+            "_tpl": "628e4e576d783146b124c64d",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 11
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "00abf41c18e64cae7fdc53d1",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 1,
+                "y": 10
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 50
+            }
+        },
+        {
+            "_id": "11d4b36b02a149f10403d7cb",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 3
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "77e8d6f82f7aa3857a947020",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "11d4b36b02a149f10403d7cb",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "1e63e380a59e01fd8a7052d7",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 4
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "e94fa9115edacbcdce44017b",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "1e63e380a59e01fd8a7052d7",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "dbb1516b55bfe377b240afbf",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 6
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "6942debcbcf03325dc07526b",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "dbb1516b55bfe377b240afbf",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "7bc6aff80176f67e996cf2e4",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 5
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "8b13e5c164896b38471b5a8e",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "7bc6aff80176f67e996cf2e4",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "b919a4511e965667fcf98a23",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 10
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "bb6b81d01281085524bfb062",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 10
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "a7fb3225e6f50b8e81a390f5",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 10
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 50
+            }
+        },
+        {
+            "_id": "8d6722017c2d902b9b1e0c29",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 10
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 50
+            }
+        },
+        {
+            "_id": "2339532b9cacf690c1ee5a82",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "b6b483a9b6df345a32385de3",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 10
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "e41e9c269a710bc046eefa84",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "a1b97e7fad081873a5713532",
+            "_tpl": "5c0672ed0db834001b7353f3",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 1,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "e0f277a1c5e6394c72bd1c8c",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "a1b97e7fad081873a5713532",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "c0ad383ba15533020dfb7de0",
+            "_tpl": "5c0672ed0db834001b7353f3",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "4d7f26118864b8ef196d6068",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "c0ad383ba15533020dfb7de0",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "dab99e8c338993f52f8d6a2d",
+            "_tpl": "5c0672ed0db834001b7353f3",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "ed62fdf9ba9a1d8724f22c95",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "dab99e8c338993f52f8d6a2d",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "68435a848e6957f526832e29",
+            "_tpl": "5c0672ed0db834001b7353f3",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "2fd25c3bbd010a126aeff607",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "68435a848e6957f526832e29",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "f70e30001940345800962a54",
+            "_tpl": "5c0672ed0db834001b7353f3",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "f546c60629261348dbd19c7f",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "f70e30001940345800962a54",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "392ae06654942818ea52ef2f",
+            "_tpl": "5ca20d5986f774331e7c9602",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 11
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "3462997b052b798edd178c46",
+            "_tpl": "5ca20d5986f774331e7c9602",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 11
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "cfa399777f067bbe1b9e3e2b",
+            "_tpl": "61962b617c6c7b169525f168",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 17
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "e82a9abf36932ecd5540618f",
+            "_tpl": "590c661e86f7741e566b646a",
+            "location": {
+                "isSearched": true,
+                "r": 1,
+                "x": 8,
+                "y": 32
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "0194854beeef7673766bac1c",
+            "_tpl": "5449016a4bdc2d6f028b456f",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 1
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 500000
+            }
+        },
+        {
+            "_id": "1896dee737a35a345aa6dc60",
+            "_tpl": "590c661e86f7741e566b646a",
+            "location": {
+                "isSearched": true,
+                "r": 1,
+                "x": 8,
+                "y": 30
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "7b662aa379ba0fd5560caeba",
+            "_tpl": "5751a89d24597722aa0e8db0",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "6f94664ede87d39425be6b75",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 21
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "be15877db01ba74a0c46908f",
+            "_tpl": "619256e5f8af2c1a4e1f5d92",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 15
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "dbaa86d25f4d12423412c5f2",
+            "_tpl": "619256e5f8af2c1a4e1f5d92",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 15
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "594fe71a589623808e106f49",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 16
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "27c4a743022fbe29b6d0fa76",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "594fe71a589623808e106f49",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "e392e4f776bf0b9936686c1b",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 16
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "2880b868c92752212ac6259e",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "e392e4f776bf0b9936686c1b",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "59bb423741570f07306b84d3",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 16
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "18f26bdd330a07cbe494129c",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "59bb423741570f07306b84d3",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "2fce0e0055bed73ac2e5698a",
+            "_tpl": "61962b617c6c7b169525f168",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 16
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "0f8f5b2ab8bb8c65758460f6",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 16
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "8a84726e39c19c080b8edb74",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "0f8f5b2ab8bb8c65758460f6",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "db316d866fdfd043bf0612f8",
+            "_tpl": "590c5d4b86f774784e1b9c45",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 30
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "ce5d548bc4cea173af80d786",
+            "_tpl": "590c5d4b86f774784e1b9c45",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 30
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "482d17c475a7f79d31be7922",
+            "_tpl": "590c5d4b86f774784e1b9c45",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 30
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "17a3b14a28460c8b252bfb6c",
+            "_tpl": "5e8f3423fd7471236e6e3b64",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 32
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "a428f0c1ca63e0781be1f14e",
+            "_tpl": "5e8f3423fd7471236e6e3b64",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 32
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "7727c9a4d291d3e56f4eefbd",
+            "_tpl": "5e8f3423fd7471236e6e3b64",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 32
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "58b0940e1c13a769c577388a",
+            "_tpl": "57347da92459774491567cf5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 29
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "f8638a8789cfff3c3c0a567d",
+            "_tpl": "57347da92459774491567cf5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 29
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "9f6be705ead494dda3421e68",
+            "_tpl": "5e831507ea0a7c419c2f9bd9",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "a92248b094fa5812641b7756",
+            "_tpl": "5e831507ea0a7c419c2f9bd9",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "d3ed02984d566cd81ee6537b",
+            "_tpl": "5e831507ea0a7c419c2f9bd9",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "345cf194524aa582db3c163a",
+            "_tpl": "544fb3364bdc2d34748b456a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "97d0421e44a854b4d5622a24",
+            "_tpl": "544fb3364bdc2d34748b456a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "0a71560cd8970d8bbfabd714",
+            "_tpl": "544fb3364bdc2d34748b456a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "240893ef33b6e33167633301",
+            "_tpl": "590c678286f77426c9660122",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 1,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "5f99af83595662c94481a043",
+            "_tpl": "590c678286f77426c9660122",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "cbe7e5ce0cb0e01789952ca0",
+            "_tpl": "544fb25a4bdc2dfb738b4567",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 37
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "776b0fcf4bdf4846ce26254b",
+            "_tpl": "544fb25a4bdc2dfb738b4567",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 37
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "e47bb51e959aa5cad923f984",
+            "_tpl": "544fb25a4bdc2dfb738b4567",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "a214bc7c16c12e537f5285fa",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 7
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "cf821083ce9591c5abb27cb7",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "a214bc7c16c12e537f5285fa",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "4175bdccb329277c6e67b01e",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 6
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "d5c17e852d1bc576a1ae67da",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "4175bdccb329277c6e67b01e",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "fe92b34d620a69b5e6cd3333",
+            "_tpl": "5d6e68c4a4b9361b93413f79",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 18
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 20
+            }
+        },
+        {
+            "_id": "786815d679cb6aa29ca1703e",
+            "_tpl": "619256e5f8af2c1a4e1f5d92",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 14
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "1f64e0bccfedb9695282da23",
+            "_tpl": "619256e5f8af2c1a4e1f5d92",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 14
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "13eb3c2959734e87b633a0c5",
+            "_tpl": "57347da92459774491567cf5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 28
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "1846b141e538c6f21b1bd048",
+            "_tpl": "5d02778e86f774203e7dedbe",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "35b545567377f723dac5e316",
+            "_tpl": "544fb45d4bdc2dee738b4568",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "821b875be80850a72f4e5ad1",
+            "_tpl": "5e831507ea0a7c419c2f9bd9",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 1,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "570b04ffe99927294b6f25d3",
+            "_tpl": "5c0e530286f7747fa1419862",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 37
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "79692eb6fc2979a38c85cd29",
+            "_tpl": "5c0e530286f7747fa1419862",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 37
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "2fca1f5ce08062e21b1105a6",
+            "_tpl": "5751a25924597722c463c472",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "36c8832141b930216e029a40",
+            "_tpl": "5751a25924597722c463c472",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "df6125f423344ae298f5757c",
+            "_tpl": "5696686a4bdc2da3298b456a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 2
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 1000
+            }
+        },
+        {
+            "_id": "e904fa0782a71bbd8d663be8",
+            "_tpl": "5696686a4bdc2da3298b456a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 2
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 1000
+            }
+        },
+        {
+            "_id": "de9b3940349425726bccf52f",
+            "_tpl": "5d6e68c4a4b9361b93413f79",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 18
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 20
+            }
+        },
+        {
+            "_id": "4263d2631237621c11610b8b",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 10
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 50
+            }
+        },
+        {
+            "_id": "d90c983ef153013fab161831",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 10
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "0ed81a3c32ed790c56f65211",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 9
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "4b275203e424d678b53fec1f",
+            "_tpl": "5f5f41476bdad616ad46d631",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 19
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "ffe6eb841f79bd32413d18c9",
+            "_tpl": "65731b46cea9255e2102360a",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Soft_armor_front",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "88c4e62b9242d29088028746",
+            "_tpl": "65731b4fcea9255e2102360e",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Soft_armor_back",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "5890652ac595c9e98a0d6fe9",
+            "_tpl": "65731b576e709cddd001ec3f",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Soft_armor_left",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "25c8bb0bbb6fbf14581f4eb1",
+            "_tpl": "65731b60ff6dc44a7d068c4a",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "soft_armor_right",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "0f9ad8b83104f0ef1092810d",
+            "_tpl": "65731b666e709cddd001ec43",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Collar",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "a9cee237bb4315cca9acb53a",
+            "_tpl": "65731b716e709cddd001ec47",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Groin",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "3042dd61540f9764229172f0",
+            "_tpl": "65731b6b6042b0f210020ef6",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Groin_back",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "d63366a67ed6df15c39782ad",
+            "_tpl": "656f664200d62bcd2e024077",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Front_plate",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "9a29fd01d35c0e2c7447f170",
+            "_tpl": "654a4f8bc721968a4404ef18",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Left_side_plate",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "4658cb898b5bba86417c24c9",
+            "_tpl": "654a4f8bc721968a4404ef18",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Right_side_plate",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "9156b533609e76fb42e11dbc",
+            "_tpl": "657b2797c3dbcb01d60c35ea",
+            "parentId": "4b275203e424d678b53fec1f",
+            "slotId": "Back_plate",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "520f54366f9f31c9aa3965c1",
+            "_tpl": "5d6e68c4a4b9361b93413f79",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 18
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 20
+            }
+        },
+        {
+            "_id": "28b68d1ad1e3a6576a5cd983",
+            "_tpl": "5d1b36a186f7742523398433",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 38
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "ba61679e66670fb6ce4b1045",
+            "_tpl": "5d1b371186f774253763a656",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 38
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "97394c766c07e4e8eed315e3",
+            "_tpl": "5e32f56fcb6d5863cc5e5ee4",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 21
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "a6b756ab872580b9e9b7bbaa",
+            "_tpl": "5e32f56fcb6d5863cc5e5ee4",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 21
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "de6be18eb24e3dee712e70cf",
+            "_tpl": "559ba5b34bdc2d1f1a8b4582",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 18
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "5f2010d5daef17147c9d732c",
+            "_tpl": "5e023d34e8a400319a28ed44",
+            "parentId": "de6be18eb24e3dee712e70cf",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 10
+            }
+        },
+        {
+            "_id": "59ea91beabd928acbe8db030",
+            "_tpl": "559ba5b34bdc2d1f1a8b4582",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 20
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "81e520d48cbc6b9924a483ea",
+            "_tpl": "5e023d34e8a400319a28ed44",
+            "parentId": "59ea91beabd928acbe8db030",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 10
+            }
+        },
+        {
+            "_id": "060f6064ff1003b9fc15ff6c",
+            "_tpl": "559ba5b34bdc2d1f1a8b4582",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 19
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "1294e2174fc8850791ae6f05",
+            "_tpl": "5e023d34e8a400319a28ed44",
+            "parentId": "060f6064ff1003b9fc15ff6c",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 10
+            }
+        },
+        {
+            "_id": "6e5dc66b639f316132a36aa2",
+            "_tpl": "5d02778e86f774203e7dedbe",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "546ce8db5107aeea97140e2a",
+            "_tpl": "5af0454c86f7746bf20992e8",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "bc3578fb5172bea835f9db09",
+            "_tpl": "5b432d215acfc4771e1c6624",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 23
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "dd16a9123c575952478eef71",
+            "_tpl": "657bb92fa1c61ee0c303631f",
+            "parentId": "bc3578fb5172bea835f9db09",
+            "slotId": "Helmet_top",
+            "upd": {}
+        },
+        {
+            "_id": "f4612501862703ccfd9323e1",
+            "_tpl": "657bb99db30eca976305117f",
+            "parentId": "bc3578fb5172bea835f9db09",
+            "slotId": "Helmet_back",
+            "upd": {}
+        },
+        {
+            "_id": "cfc68731cdad4a50dec8c38a",
+            "_tpl": "5ab8f39486f7745cd93a1cca",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 22
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "521f61357e784d90939148e4",
+            "_tpl": "5755383e24597772cb798966",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 32
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "b31e08c8b9d1599ab774fae0",
+            "_tpl": "569668774bdc2da2298b4568",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 2
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 1000
+            }
+        },
+        {
+            "_id": "d9ce80ca13b3f9c191ad3c2c",
+            "_tpl": "544fb45d4bdc2dee738b4568",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 1,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "6cc5e883d186ec7504f0bce8",
+            "_tpl": "544fb45d4bdc2dee738b4568",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 36
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "b7b990fd72d6583e010f6b10",
+            "_tpl": "5af0454c86f7746bf20992e8",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "5507f9ee5be1fc2c92edf246",
+            "_tpl": "5d5d940f86f7742797262046",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 29
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "77855e453841ae2df484892f",
+            "_tpl": "57cd379a24597778e7682ecf",
+            "location": {
+                "isSearched": true,
+                "r": 1,
+                "x": 4,
+                "y": 23
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "b95ada3c6c253b74cd8f27c3",
+            "_tpl": "5e32f56fcb6d5863cc5e5ee4",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 21
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "aaa49ce724e0f8aa040b0586",
+            "_tpl": "5e32f56fcb6d5863cc5e5ee4",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 22
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "0ea953e9d4621c5766a1509b",
+            "_tpl": "5ab8f39486f7745cd93a1cca",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 21
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "90abbe9b7cdd72573e7aa660",
+            "_tpl": "5e2af47786f7746d404f3aaa",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 40
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "1aba04f7c98ead26d511d315",
+            "_tpl": "628cd624459354321c4b7fa2",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 25
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "6a671f9fc401e20d9a2a204d",
+            "_tpl": "64afdcb83efdfea28601d041",
+            "parentId": "1aba04f7c98ead26d511d315",
+            "slotId": "Front_plate",
+            "upd": {}
+        },
+        {
+            "_id": "9ec747ccd3b361d5af339f95",
+            "_tpl": "64afdcb83efdfea28601d041",
+            "parentId": "1aba04f7c98ead26d511d315",
+            "slotId": "Back_plate",
+            "upd": {}
+        },
+        {
+            "_id": "3ae6d7d595b050344035a448",
+            "_tpl": "5ab8dced86f774646209ec87",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 25
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "60ac6b5d37e7d82d04ebd86a",
+            "_tpl": "6570f6e774d84423df065f21",
+            "parentId": "3ae6d7d595b050344035a448",
+            "slotId": "Soft_armor_front",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "7f5cd84b84f6101426b29145",
+            "_tpl": "6570f71dd67d0309980a7af8",
+            "parentId": "3ae6d7d595b050344035a448",
+            "slotId": "Soft_armor_back",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "35c1d833bdaf396bb416bcad",
+            "_tpl": "6570f74774d84423df065f25",
+            "parentId": "3ae6d7d595b050344035a448",
+            "slotId": "Soft_armor_left",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "3654e421f74da4b46aef5959",
+            "_tpl": "6570f79c4c65ab77a6015121",
+            "parentId": "3ae6d7d595b050344035a448",
+            "slotId": "soft_armor_right",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "22e90a4a62fd2280a016cd51",
+            "_tpl": "656fa25e94b480b8a500c0e0",
+            "parentId": "3ae6d7d595b050344035a448",
+            "slotId": "Front_plate",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "b66934f0b0e8577052f74308",
+            "_tpl": "656fa25e94b480b8a500c0e0",
+            "parentId": "3ae6d7d595b050344035a448",
+            "slotId": "Back_plate",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "e88b2b0f8dbf1c2b6c4d61bc",
+            "_tpl": "5a154d5cfcdbcb001a3b00da",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 23
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "7a485452a59e72902c48bf58",
+            "_tpl": "657f8ec5f4c82973640b234c",
+            "parentId": "e88b2b0f8dbf1c2b6c4d61bc",
+            "slotId": "Helmet_top",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "39a66635343f9879b8412884",
+            "_tpl": "657f8f10f4c82973640b2350",
+            "parentId": "e88b2b0f8dbf1c2b6c4d61bc",
+            "slotId": "Helmet_back",
+            "upd": {
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "249078c9e11d5cf9fb02ee04",
+            "_tpl": "5e8488fa988a8701445df1e4",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 37
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "5ad37c7986273186bc4fb351",
+            "_tpl": "5e8488fa988a8701445df1e4",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 37
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "0dd572956ef290f66d2ddb7f",
+            "_tpl": "60098ad7c2240c0fe85c570a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 38
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "64f43764f33a441f2c8aa69e",
+            "_tpl": "60098ad7c2240c0fe85c570a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 39
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "0b21b31f6aebf382a08f1f3b",
+            "_tpl": "60098ad7c2240c0fe85c570a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 38
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "b5ee14e3b31cb77cca7a2903",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 28
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "c2ab4db4502c1af2757aebdb",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "b5ee14e3b31cb77cca7a2903",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "55f8832da6806b039d973e1f",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 28
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 60
+            }
+        },
+        {
+            "_id": "bc1f254aba21fa731e1931ff",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 28
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 60
+            }
+        },
+        {
+            "_id": "7b342419bfa2ef267699a657",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 23
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "e89ab099bbf4dac33adf43ac",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "7b342419bfa2ef267699a657",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "b140d3bfee7dc323e761c02a",
+            "_tpl": "5c0e534186f7747fa1419867",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 8,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "2e3210af51ef1ed837cae2b8",
+            "_tpl": "5c0e534186f7747fa1419867",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "b7a6b6393b409ca9a6825301",
+            "_tpl": "559ba5b34bdc2d1f1a8b4582",
+            "parentId": "dc061c222a60be09ba6c698f",
+            "slotId": "mod_magazine"
+        },
+        {
+            "_id": "13eb0c085d7c2196f2fdba31",
+            "_tpl": "5e023d34e8a400319a28ed44",
+            "parentId": "b7a6b6393b409ca9a6825301",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 10
+            }
+        },
+        {
+            "_id": "2e9e2a2a8651a44286b8124e",
+            "_tpl": "591c4efa86f7741030027726",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 24
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "c7346b0dac9a75c0ac0b2ad1",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 25
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "c8e7662a00058be17a2f9128",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "c7346b0dac9a75c0ac0b2ad1",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "d7a8fb36fc8394b8c4a5cb09",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "location": {
+                "isSearched": true,
+                "r": 1,
+                "x": 5,
+                "y": 24
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "54ad0c96ae1f0a15d5dc4848",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "d7a8fb36fc8394b8c4a5cb09",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "c5df8d0529682a623d746c9f",
+            "_tpl": "590c657e86f77412b013051d",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 38
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "a5da01fb375bd64f0b14752f",
+            "_tpl": "5af0454c86f7746bf20992e8",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "205f417b92148bc120e4fd36",
+            "_tpl": "628e4e576d783146b124c64d",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 21
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "133fe2cce48ea64b5d1e1e0e",
+            "_tpl": "57347da92459774491567cf5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 27
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "a629314d243e1c34ce8748c0",
+            "_tpl": "5e023d34e8a400319a28ed44",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 22
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 40
+            }
+        },
+        {
+            "_id": "373c4eb30b804520c04c4da2",
+            "_tpl": "5755383e24597772cb798966",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 34
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "811080d978eaf061f75c60b8",
+            "_tpl": "5755383e24597772cb798966",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 33
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "ae7fab5ca81714160fe4e31b",
+            "_tpl": "5e2af47786f7746d404f3aaa",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 38
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "a49f5e69a3d952ad8582ceaf",
+            "_tpl": "5e2af47786f7746d404f3aaa",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 39
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "b558fb7711e208996eebbb37",
+            "_tpl": "5e2af47786f7746d404f3aaa",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 2,
+                "y": 40
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "62b1b7ac02025299addece8d",
+            "_tpl": "544fb3f34bdc2d03748b456a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "1a91d7e0d7f373991cba9165",
+            "_tpl": "544fb3f34bdc2d03748b456a",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 35
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "6509aa3cbf758469a9c21ba4",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 6
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "c320164feb765f8d2e4d44af",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "6509aa3cbf758469a9c21ba4",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "a8700832deb9cb9ae7ba44a2",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 6
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "90d5ec2ee9c973282ed6e2ca",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "a8700832deb9cb9ae7ba44a2",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "611b9a9c33888b351f3f70e8",
+            "_tpl": "602286df23506e50807090c6",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 7
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "19f49ff4cb1c1d8ef74a850a",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "611b9a9c33888b351f3f70e8",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "18698850aa3d0e427715a152",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 6,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "5b5d38c706c763225a8a6974",
+            "_tpl": "5aa2ba71e5b5b000137b758f",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 23
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "5c50f5fb7e71671a044d5b9d",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 9
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "75b925f647615fa96ef0cde5",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 8
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "baf75836018b923caa1f15fa",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 7
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "7faef15b92ef4f59612f3346",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 7
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "StackObjectsCount": 27
+            }
+        },
+        {
+            "_id": "592fb6f5f82f339dac67a221",
+            "_tpl": "57347da92459774491567cf5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 30
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "7a93cd5e0fb7658227973176",
+            "_tpl": "57347da92459774491567cf5",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 31
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "cbe68c6061ec7bdf50e4b85a",
+            "_tpl": "544fb25a4bdc2dfb738b4567",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 5,
+                "y": 37
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "9eeb4892e4bfd5e8d7987394",
+            "_tpl": "602a9740da11d6478d5a06dc",
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 4
+            },
+            "upd": {
+                "StackObjectsCount": 1,
+                "FireMode": {
+                    "FireMode": "single"
+                }
+            }
+        },
+        {
+            "_id": "5bd1c4d3260a7c357386deef",
+            "_tpl": "602a95edda11d6478d5a06da",
+            "parentId": "9eeb4892e4bfd5e8d7987394",
+            "slotId": "mod_barrel",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "a07dc66b9d3b4cf6102ff9c0",
+            "_tpl": "60228924961b8d75ee233c32",
+            "parentId": "9eeb4892e4bfd5e8d7987394",
+            "slotId": "mod_reciever",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "4682a674115092531eb0aef9",
+            "_tpl": "602286df23506e50807090c6",
+            "parentId": "9eeb4892e4bfd5e8d7987394",
+            "slotId": "mod_magazine",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "4096eb7258daaf4e989d069c",
+            "_tpl": "60229948cacb6b0506369e27",
+            "parentId": "a07dc66b9d3b4cf6102ff9c0",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "1100e01d28f8065ed3529569",
+            "_tpl": "60228a76d62c9b14ed777a66",
+            "parentId": "a07dc66b9d3b4cf6102ff9c0",
+            "slotId": "mod_sight_front",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "4538ca3a8feef206ffb8f995",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "4682a674115092531eb0aef9",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "0857f9ff90cbffb9c3ca6451",
+            "_tpl": "59984ab886f7743e98271174",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 6
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "FireMode": {
+                    "FireMode": "single"
+                },
+                "Foldable": {
+                    "Folded": false
+                }
+            }
+        },
+        {
+            "_id": "1ebf59e55c2db32a5e407236",
+            "_tpl": "5649ae4a4bdc2d1b2b8b4588",
+            "parentId": "0857f9ff90cbffb9c3ca6451",
+            "slotId": "mod_pistol_grip"
+        },
+        {
+            "_id": "f0c91dd83d1671af6d89cede",
+            "_tpl": "5cf50fc5d7f00c056c53f83c",
+            "parentId": "0857f9ff90cbffb9c3ca6451",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "5ea99c7eb77b4ebbf7a67704",
+            "_tpl": "5fbbaa86f9986c4cff3fe5f6",
+            "parentId": "f0c91dd83d1671af6d89cede",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "9e2079b15fbec69808cde3c4",
+            "_tpl": "5c0672ed0db834001b7353f3",
+            "parentId": "0857f9ff90cbffb9c3ca6451",
+            "slotId": "mod_magazine"
+        },
+        {
+            "_id": "b41996962263e344f3c4a366",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "9e2079b15fbec69808cde3c4",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "62041f4f2d72dee2a0c954ae",
+            "_tpl": "5998598e86f7740b3f498a86",
+            "parentId": "0857f9ff90cbffb9c3ca6451",
+            "slotId": "mod_muzzle"
+        },
+        {
+            "_id": "88f07b6f6ea68677e3a05cd0",
+            "_tpl": "59985a6c86f77414ec448d17",
+            "parentId": "0857f9ff90cbffb9c3ca6451",
+            "slotId": "mod_reciever"
+        },
+        {
+            "_id": "03ff298102b97cbb98652b88",
+            "_tpl": "599860e986f7743bb57573a6",
+            "parentId": "0857f9ff90cbffb9c3ca6451",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "dc04015c94dd041e46f2f869",
+            "_tpl": "59ccd11386f77428f24a488f",
+            "parentId": "0857f9ff90cbffb9c3ca6451",
+            "slotId": "mod_gas_block"
+        },
+        {
+            "_id": "e12446037e2325bdc699c2e7",
+            "_tpl": "5648b4534bdc2d3d1c8b4580",
+            "parentId": "dc04015c94dd041e46f2f869",
+            "slotId": "mod_handguard"
+        },
+        {
+            "_id": "dd7bd1910c1dedc261346a49",
+            "_tpl": "602a9740da11d6478d5a06dc",
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 3
+            },
+            "upd": {
+                "StackObjectsCount": 1,
+                "FireMode": {
+                    "FireMode": "single"
+                }
+            }
+        },
+        {
+            "_id": "c5cebb5e3e01ef5a00504be8",
+            "_tpl": "602a95edda11d6478d5a06da",
+            "parentId": "dd7bd1910c1dedc261346a49",
+            "slotId": "mod_barrel",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "efbed1e5febef1512776a87a",
+            "_tpl": "60228924961b8d75ee233c32",
+            "parentId": "dd7bd1910c1dedc261346a49",
+            "slotId": "mod_reciever",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "24214014fbef476ff26fc714",
+            "_tpl": "602286df23506e50807090c6",
+            "parentId": "dd7bd1910c1dedc261346a49",
+            "slotId": "mod_magazine",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "213c4b06cad82adbddeaa080",
+            "_tpl": "60229948cacb6b0506369e27",
+            "parentId": "efbed1e5febef1512776a87a",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "2fdc3ce9575636af445f2391",
+            "_tpl": "60228a76d62c9b14ed777a66",
+            "parentId": "efbed1e5febef1512776a87a",
+            "slotId": "mod_sight_front",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "93cb08bf8e2c14ab73409024",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "24214014fbef476ff26fc714",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "d3def66652f0b5b947161bbf",
+            "_tpl": "602a9740da11d6478d5a06dc",
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 3,
+                "y": 5
+            },
+            "upd": {
+                "StackObjectsCount": 1,
+                "FireMode": {
+                    "FireMode": "single"
+                }
+            }
+        },
+        {
+            "_id": "3fbc4b773c67c149bfb92e29",
+            "_tpl": "602a95edda11d6478d5a06da",
+            "parentId": "d3def66652f0b5b947161bbf",
+            "slotId": "mod_barrel",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "06a9fbbdbded57f87a8b37a8",
+            "_tpl": "60228924961b8d75ee233c32",
+            "parentId": "d3def66652f0b5b947161bbf",
+            "slotId": "mod_reciever",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "0ccee40753fd12fc3982303b",
+            "_tpl": "602286df23506e50807090c6",
+            "parentId": "d3def66652f0b5b947161bbf",
+            "slotId": "mod_magazine",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "9ebcc36c0a6664d81df993be",
+            "_tpl": "60229948cacb6b0506369e27",
+            "parentId": "06a9fbbdbded57f87a8b37a8",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "b1fa4138797215719c31d5ad",
+            "_tpl": "60228a76d62c9b14ed777a66",
+            "parentId": "06a9fbbdbded57f87a8b37a8",
+            "slotId": "mod_sight_front",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "8df2193c8ba07ae00ec4911c",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "0ccee40753fd12fc3982303b",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 16
+            }
+        },
+        {
+            "_id": "d445625dc65309496d6b601e",
+            "_tpl": "59984ab886f7743e98271174",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 7,
+                "y": 6
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "FireMode": {
+                    "FireMode": "single"
+                },
+                "Foldable": {
+                    "Folded": false
+                }
+            }
+        },
+        {
+            "_id": "4bfe04509e1fcaacd00aa9b5",
+            "_tpl": "5649ae4a4bdc2d1b2b8b4588",
+            "parentId": "d445625dc65309496d6b601e",
+            "slotId": "mod_pistol_grip"
+        },
+        {
+            "_id": "0ab155d52bcd1d2bf317a589",
+            "_tpl": "5cf50fc5d7f00c056c53f83c",
+            "parentId": "d445625dc65309496d6b601e",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "f0c2d961715d9b43065d0965",
+            "_tpl": "5fbbaa86f9986c4cff3fe5f6",
+            "parentId": "0ab155d52bcd1d2bf317a589",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "99fee581928815fe95e2bd70",
+            "_tpl": "5c0672ed0db834001b7353f3",
+            "parentId": "d445625dc65309496d6b601e",
+            "slotId": "mod_magazine"
+        },
+        {
+            "_id": "8738c3dccf157e34c3374ad9",
+            "_tpl": "5c925fa22e221601da359b7b",
+            "parentId": "99fee581928815fe95e2bd70",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "d406cbbaf11808edd8371698",
+            "_tpl": "5998598e86f7740b3f498a86",
+            "parentId": "d445625dc65309496d6b601e",
+            "slotId": "mod_muzzle"
+        },
+        {
+            "_id": "a156c5ab9ff8550ec6d9498c",
+            "_tpl": "59985a6c86f77414ec448d17",
+            "parentId": "d445625dc65309496d6b601e",
+            "slotId": "mod_reciever"
+        },
+        {
+            "_id": "76c0b51139a0b75d969d734f",
+            "_tpl": "599860e986f7743bb57573a6",
+            "parentId": "d445625dc65309496d6b601e",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "122de2a3f969098e145b83e5",
+            "_tpl": "59ccd11386f77428f24a488f",
+            "parentId": "d445625dc65309496d6b601e",
+            "slotId": "mod_gas_block"
+        },
+        {
+            "_id": "9d8089583759b0c8083506e1",
+            "_tpl": "5648b4534bdc2d3d1c8b4580",
+            "parentId": "122de2a3f969098e145b83e5",
+            "slotId": "mod_handguard"
+        },
+        {
+            "_id": "e59725a756f0ccf3b47cd4ce",
+            "_tpl": "5ac4cd105acfc40016339859",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 16
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "FireMode": {
+                    "FireMode": "single"
+                },
+                "Foldable": {
+                    "Folded": false
+                }
+            }
+        },
+        {
+            "_id": "c8db13c9fff94621b2d59253",
+            "_tpl": "59c6633186f7740cf0493bb9",
+            "parentId": "e59725a756f0ccf3b47cd4ce",
+            "slotId": "mod_gas_block"
+        },
+        {
+            "_id": "f3fe397d9b43155e8a653118",
+            "_tpl": "5cf4e3f3d7f00c06595bc7f0",
+            "parentId": "c8db13c9fff94621b2d59253",
+            "slotId": "mod_handguard"
+        },
+        {
+            "_id": "32645b85677dbcb93ae4a786",
+            "_tpl": "615d8f5dd92c473c770212ef",
+            "parentId": "e59725a756f0ccf3b47cd4ce",
+            "slotId": "mod_muzzle"
+        },
+        {
+            "_id": "3ec995fe192741277b171bcd",
+            "_tpl": "5649ae4a4bdc2d1b2b8b4588",
+            "parentId": "e59725a756f0ccf3b47cd4ce",
+            "slotId": "mod_pistol_grip"
+        },
+        {
+            "_id": "363f294180462799b881cb25",
+            "_tpl": "5d2c770c48f0354b4a07c100",
+            "parentId": "e59725a756f0ccf3b47cd4ce",
+            "slotId": "mod_reciever"
+        },
+        {
+            "_id": "9a380e0a2cf8e0bc084de4fe",
+            "_tpl": "5ac72e475acfc400180ae6fe",
+            "parentId": "e59725a756f0ccf3b47cd4ce",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "ca16a029324eb436775b25e2",
+            "_tpl": "5cf50fc5d7f00c056c53f83c",
+            "parentId": "e59725a756f0ccf3b47cd4ce",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "d74aeb5fc5dccf8a0bb4ffcc",
+            "_tpl": "5fce16961f152d4312622bc9",
+            "parentId": "ca16a029324eb436775b25e2",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "ead691ac3d30772c69a277b5",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "parentId": "e59725a756f0ccf3b47cd4ce",
+            "slotId": "mod_magazine"
+        },
+        {
+            "_id": "c322d7d5ce3049f89ec50986",
+            "_tpl": "61962b617c6c7b169525f168",
+            "parentId": "ead691ac3d30772c69a277b5",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "666160903138cde56983f020",
+            "_tpl": "5e870397991fd70db46995c8",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 0,
+                "y": 18
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "FireMode": {
+                    "FireMode": "single"
+                }
+            }
+        },
+        {
+            "_id": "9b53c534ec19b390096320f2",
+            "_tpl": "5e87071478f43e51ca2de5e1",
+            "parentId": "666160903138cde56983f020",
+            "slotId": "mod_barrel"
+        },
+        {
+            "_id": "54485aaa22e72dd1597815f8",
+            "_tpl": "5e8708d4ae379e67d22e0102",
+            "parentId": "9b53c534ec19b390096320f2",
+            "slotId": "mod_sight_front",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "f5c9d19f5213eb2ec470c3ad",
+            "_tpl": "5eea21647547d6330471b3c9",
+            "parentId": "666160903138cde56983f020",
+            "slotId": "mod_handguard"
+        },
+        {
+            "_id": "603434472ee55b5edfae055b",
+            "_tpl": "5e87080c81c4ed43e83cefda",
+            "parentId": "666160903138cde56983f020",
+            "slotId": "mod_magazine"
+        },
+        {
+            "_id": "e3849604c184f2e62babda21",
+            "_tpl": "5d6e68c4a4b9361b93413f79",
+            "parentId": "603434472ee55b5edfae055b",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 8
+            }
+        },
+        {
+            "_id": "ae30ff9d55eaeb2816e15031",
+            "_tpl": "5e87116b81c4ed43e83cefdd",
+            "parentId": "666160903138cde56983f020",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "b7820ae4a62ba77922761d5a",
+            "_tpl": "5eeb2ff5ea4f8b73c827350b",
+            "parentId": "666160903138cde56983f020",
+            "slotId": "mod_mount",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "0fcd2d90a86a8df33ae0b644",
+            "_tpl": "5d6e68c4a4b9361b93413f79",
+            "parentId": "666160903138cde56983f020",
+            "slotId": "patron_in_weapon"
+        },
+        {
+            "_id": "15d5c891db0973dc68835483",
+            "_tpl": "559ba5b34bdc2d1f1a8b4582",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 9,
+                "y": 18
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout"
+        },
+        {
+            "_id": "f26f0ec297864129f4042f05",
+            "_tpl": "5e023d34e8a400319a28ed44",
+            "parentId": "15d5c891db0973dc68835483",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 10
+            }
+        },
+        {
+            "_id": "6d67c4ffcd6c1f0ad0dc6df2",
+            "_tpl": "5beed0f50db834001c062b12",
+            "location": {
+                "isSearched": true,
+                "r": 1,
+                "x": 7,
+                "y": 25
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "FireMode": {
+                    "FireMode": "single"
+                },
+                "Foldable": {
+                    "Folded": false
+                }
+            }
+        },
+        {
+            "_id": "b552a5dcef9062bb405ec949",
+            "_tpl": "6087e663132d4d12c81fd96b",
+            "parentId": "6d67c4ffcd6c1f0ad0dc6df2",
+            "slotId": "mod_pistol_grip"
+        },
+        {
+            "_id": "a0005ef29a043a80c15f8272",
+            "_tpl": "5beec91a0db834001961942d",
+            "parentId": "6d67c4ffcd6c1f0ad0dc6df2",
+            "slotId": "mod_reciever"
+        },
+        {
+            "_id": "0432eeb57288645e2912a34c",
+            "_tpl": "5beec9450db83400970084fd",
+            "parentId": "a0005ef29a043a80c15f8272",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "da25cb82d301410d817143fe",
+            "_tpl": "5bf3f59f0db834001a6fa060",
+            "parentId": "0432eeb57288645e2912a34c",
+            "slotId": "mod_sight_rear",
+            "upd": {
+                "Sight": {
+                    "ScopesCurrentCalibPointIndexes": [
+                        0
+                    ],
+                    "ScopesSelectedModes": [
+                        0
+                    ],
+                    "SelectedScope": 0
+                }
+            }
+        },
+        {
+            "_id": "13f0e858943e6fec5f1fd76e",
+            "_tpl": "5aaa4194e5b5b055d06310a5",
+            "parentId": "6d67c4ffcd6c1f0ad0dc6df2",
+            "slotId": "mod_magazine"
+        },
+        {
+            "_id": "6e12b8e7082f06e65e1278d1",
+            "_tpl": "56dff061d2720bb5668b4567",
+            "parentId": "13f0e858943e6fec5f1fd76e",
+            "slotId": "cartridges",
+            "upd": {
+                "StackObjectsCount": 30
+            }
+        },
+        {
+            "_id": "f88d4321109ac71b549bdb01",
+            "_tpl": "5beec8b20db834001961942a",
+            "parentId": "6d67c4ffcd6c1f0ad0dc6df2",
+            "slotId": "mod_stock_001"
+        },
+        {
+            "_id": "54cd6b51ebea9d3fec090734",
+            "_tpl": "5fbbaa86f9986c4cff3fe5f6",
+            "parentId": "f88d4321109ac71b549bdb01",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "c186bda42f228846fde07e81",
+            "_tpl": "5beec3e30db8340019619424",
+            "parentId": "6d67c4ffcd6c1f0ad0dc6df2",
+            "slotId": "mod_handguard"
+        },
+        {
+            "_id": "cd50c20da104562b75c2e4f5",
+            "_tpl": "5beecbb80db834001d2c465e",
+            "parentId": "c186bda42f228846fde07e81",
+            "slotId": "mod_mount_000"
+        },
+        {
+            "_id": "cee7b0d47b6f835bc86d13c1",
+            "_tpl": "5beecbb80db834001d2c465e",
+            "parentId": "c186bda42f228846fde07e81",
+            "slotId": "mod_mount_001"
+        },
+        {
+            "_id": "0c7e01c626dc178fc8794b2f",
+            "_tpl": "5beec1bd0db834001e6006f3",
+            "parentId": "6d67c4ffcd6c1f0ad0dc6df2",
+            "slotId": "mod_barrel"
+        },
+        {
+            "_id": "7cb529e8d3bad5e1453e9586",
+            "_tpl": "5cc9a96cd7f00c011c04e04a",
+            "parentId": "0c7e01c626dc178fc8794b2f",
+            "slotId": "mod_muzzle"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78ba",
+            "_tpl": "5963866b86f7747bfa1c4462"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78b9",
+            "_tpl": "5963866286f7747bf429b572"
+        },
+        {
+            "_id": "60dca3da42ad9b706b369aca",
+            "_tpl": "602543c13fee350cd564d032"
+        },
+        {
+            "_id": "dc061c222a60be09ba6c698f",
+            "_tpl": "55801eed4bdc2d89578b4588",
+            "location": {
+                "isSearched": true,
+                "r": 0,
+                "x": 4,
+                "y": 19
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "upd": {
+                "FireMode": {
+                    "FireMode": "single"
+                },
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "1b4657bc899ee808475702d9",
+            "_tpl": "56083eab4bdc2d26448b456a",
+            "parentId": "dc061c222a60be09ba6c698f",
+            "slotId": "mod_tactical",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "eae519847faba59074ff77c3",
+            "_tpl": "5c4ee3d62e2216152006f302",
+            "parentId": "dc061c222a60be09ba6c698f",
+            "slotId": "mod_muzzle",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "3932bced9b6d06f81f38b1e6",
+            "_tpl": "61faa91878830f069b6b7967",
+            "parentId": "dc061c222a60be09ba6c698f",
+            "slotId": "mod_stock",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "c807f775781ba6c0c5d264b1",
+            "_tpl": "56ea8222d2720b69698b4567",
+            "parentId": "3932bced9b6d06f81f38b1e6",
+            "slotId": "mod_bipod",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "5522384e232d21314ca65683",
+            "_tpl": "619bdd8886e01e16f839a99c",
+            "parentId": "1da05b4ad6ef023dea6da284",
+            "slotId": "ArmBand",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "c3ffbe0974060cf21fc189a8",
+            "_tpl": "5b2389515acfc4771e1be0c0",
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "slotId": "hideout",
+            "location": {
+                "x": 4,
+                "y": 40,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        },
+        {
+            "_id": "7bc34f54cb241d5e2a193f4b",
+            "_tpl": "5b3b99475acfc432ff4dcbee",
+            "parentId": "c3ffbe0974060cf21fc189a8",
+            "slotId": "mod_scope_000",
+            "upd": {
+                "StackObjectsCount": 1
+            }
+        }
+    ],
+    "questRaidItems": "5fe49444ae6628187a2e78b9",
+    "questStashItems": "5fe49444ae6628187a2e78ba",
+    "sortingTable": "60dca3da42ad9b706b369aca",
+    "stash": "5fe49444ae6628187a2e78b8",
+    "hideoutCustomizationStashId": "676db384777490e23c45b657"
+}

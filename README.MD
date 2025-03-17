@@ -1,4 +1,4 @@
-# EFCL-CustomProfiles v4.1.1
+# EFCL-CustomProfiles v4.1.2
 The mod had a refactor, now is more easy to fix issues (to me) and more easy to create new profiles (you).
 
 Inspired by the method used by @TheDevilsrevenge but with some important changes to make it work as expected.
