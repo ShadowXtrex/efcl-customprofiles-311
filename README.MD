@@ -1,4 +1,4 @@
-# EFCL-CustomProfiles v4.2.0
+# EFCL-CustomProfiles v4.2.1
 The mod had a refactor, now is more easy to fix issues (to me) and more easy to create new profiles (you).
 
 Inspired by the method used by @TheDevilsrevenge but with some important changes to make it work as expected.
@@ -17,15 +17,17 @@ modfolder/
             ├─── BEAR/
                 ├─── Inventory.json  <- Inventory items.
                 ├─── Skills.json     <- Skills and masteries.
-                └─── Customisation.json      <- Suits unlocked
+                ├─── Customisation.json      <- Suits unlocked
+                └─── Info.json       <- Character info, like starting level, version, etc.
             ├─── USEC/
                 ├─── Inventory.json  <- Inventory items.
                 ├─── Skills.json     <- Skills and masteries.
-                └─── Customisation.json      <- Suits unlocked
+                ├─── Customisation.json      <- Suits unlocked
+                └─── Info.json       <- Character info, like starting level, version, etc.
             ├─── Bonuses.json        <- Common config: Stash size
             ├─── Hideout.json        <- Common config: Hideout modules build.
-            ├─── locale.json         <- Will be used in a future update for the description of the profile.
-            ├─── userPresets.json    <- Common config: PMC Presets, Weapon presets and Magazine presets. You can found it in profiles.json in the fields with same names.
+            ├─── ProfileInfo.json         <- Will be used in a future update for the description of the profile.
+            ├─── Presets.json    <- Common config: PMC Presets, Weapon presets and Magazine presets. You can found it in profiles.json in the fields with same names.
             └─── Traders.json        <- Common config: Traders loyalty and unlocks info.
 ```
 
@@ -45,3 +47,23 @@ SPT(Root)
 ```
 
 equipmentBuilds = pmcPresets 
+
+As optional with the new profiles, the structure is this: 
+modfolder/
+
+└─── Example
+    ├─── BEAR/
+        ├─── Inventory.json  <- Inventory items.
+        ├─── Skills.json     <- Skills and masteries.
+        └─── Customisation.json      <- Suits unlocked
+    ├─── USEC/
+        ├─── Inventory.json  <- Inventory items.
+        ├─── Skills.json     <- Skills and masteries.
+        └─── Customisation.json      <- Suits unlocked
+    ├─── Bonuses.json        <- Common config: Stash size
+    ├─── Customization.json  <- Common config: Contains the info of Head, body, hands, feets.
+    ├─── Health.json         <- Common config: health values of the profile.
+    ├─── Hideout.json        <- Common config: Hideout modules build.
+    ├─── ProfileInfo.json         <- Will be used in a future update for the description of the profile.
+    ├─── Presets.json    <- Common config: PMC Presets, Weapon presets and Magazine presets. You can found it in profiles.json in the fields with same names.
+    └─── Traders.json        <- Common config: Traders loyalty and unlocks info.

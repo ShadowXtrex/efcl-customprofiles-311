@@ -8,3 +8,4 @@ build.mjs
 .eslintignore
 .eslintrc.json
 profiles.json
+/dist

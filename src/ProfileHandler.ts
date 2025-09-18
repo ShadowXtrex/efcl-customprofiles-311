@@ -18,9 +18,9 @@ export class ProfileHandler
             includeCustomization?     : boolean,
             includeHealth?      : boolean,
             includeHideout?     : boolean,
+            includeInfo?        : boolean,
             includeInventory?   : boolean,
             includeSkills?      : boolean,
-            includeInfo?        : boolean,
             includeCustomUnlocks?     : boolean,
             includeTraders?     : boolean,
             includePresets?     : boolean
@@ -183,12 +183,12 @@ export class ProfileHandler
                 cloneProfile, profileData, pmc,
                 {
                     includeBonuses: true,
+                    includeCustomization: true,
                     includeHealth: true,
                     includeHideout: true,
+                    includeInfo: true,
                     includeInventory: true,
                     includeSkills: true,
-                    includeInfo: true,
-                    includeCustomization: true,
                     includeCustomUnlocks: true,
                     includeTraders: true,
                     includePresets: true
