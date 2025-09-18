@@ -49,7 +49,7 @@ SPT(Root)
 
 equipmentBuilds = pmcPresets 
 
-As optional with the new profiles, the structure is this: 
+As optional with the new profiles from LiNvsk, the structure is this: 
 modfolder/
 ```
 modfolder/
