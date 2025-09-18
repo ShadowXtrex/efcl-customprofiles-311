@@ -1,5 +1,5 @@
 {
-    "name": "EFCL-CustomProfiles",
+    "name": "efcl-customprofiles",
     "version": "4.2.1",
     "sptVersion": "~3.11",
     "loadBefore": [],
