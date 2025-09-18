@@ -15,9 +15,12 @@ export class ProfileHandler
         options:
         {
             includeBonuses?     : boolean,
+            includeCustomization?     : boolean,
+            includeHealth?      : boolean,
             includeHideout?     : boolean,
             includeInventory?   : boolean,
             includeSkills?      : boolean,
+            includeInfo?        : boolean,
             includeCustomUnlocks?     : boolean,
             includeTraders?     : boolean,
             includePresets?     : boolean
@@ -31,6 +34,18 @@ export class ProfileHandler
         {
             const accInventorySlots = this.loadData(`${profileData}/Bonuses.json`);
             cloneProfile[pmc].character.Bonuses = accInventorySlots;
+        }
+
+        if (options.includeCustomization)
+        {
+            const accCustomization = this.loadData(`${profileData}/Customization.json`);
+            cloneProfile[pmc].character.Hideout = accCustomization;
+        }
+
+        if (options.includeHealth)
+        {
+            const accHealth = this.loadData(`${profileData}/Health.json`);
+            cloneProfile[pmc].character.Health = accHealth;
         }
 
         if (options.includeHideout)
@@ -49,6 +64,12 @@ export class ProfileHandler
         {
             const pmcSkills = this.loadData(`${profileData}/${pmc}/Skills.json`);
             cloneProfile[pmc].character.Skills = pmcSkills;
+        }
+
+        if (options.includeInfo)
+        {
+            const pmcInfo = this.loadData(`${profileData}/${pmc}/Info.json`);
+            cloneProfile[pmc].character.Info = pmcInfo;
         }
 
         if (options.includeCustomUnlocks)
@@ -148,6 +169,33 @@ export class ProfileHandler
                 }
             );
         });
+        return cloneProfile;
+    }
+
+    public fullchanges(gameEdition: any, profileData: string): any
+    {
+        const cloneProfile = this.initializeClone(gameEdition);
+        
+
+        ["bear", "usec"].forEach(pmc =>
+        {
+            this.loadDataContent(
+                cloneProfile, profileData, pmc,
+                {
+                    includeBonuses: true,
+                    includeHealth: true,
+                    includeHideout: true,
+                    includeInventory: true,
+                    includeSkills: true,
+                    includeInfo: true,
+                    includeCustomization: true,
+                    includeCustomUnlocks: true,
+                    includeTraders: true,
+                    includePresets: true
+                }
+            );
+        });
+
         return cloneProfile;
     }
 }

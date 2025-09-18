@@ -79,7 +79,13 @@ class ProfileLoader implements IPostDBLoadMod
         
         if (config.requested.BareBones_VixeusVii)   this.cProfiles.zthVixeusVii(this.container);
 
-        if (config.devProfile)                      this.dProf.exampleDev(this.container);                 
+        if (config.devProfile)                      this.dProf.exampleDev(this.container);
+        
+        if (config.custom.LiNvsk.Veteran)                 this.cProfiles.Veteran(this.container);
+        if (config.custom.LiNvsk.Newbie)                  this.cProfiles.Newbie(this.container);
+        if (config.custom.LiNvsk.Local)                   this.cProfiles.Local(this.container);
+        if (config.custom.LiNvsk.Victim)                  this.cProfiles.Victim(this.container);
+        if (config.custom.LiNvsk.Samuel_curious_meow)     this.cProfiles.Samuel_curious_meow(this.container);
     }
 }
 

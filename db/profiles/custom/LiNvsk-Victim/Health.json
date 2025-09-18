@@ -1,0 +1,59 @@
+{
+   "BodyParts": {
+      "Chest": {
+         "Health": {
+            "Current": 70,
+            "Maximum": 70
+         }
+      },
+      "Head": {
+         "Health": {
+            "Current": 35,
+            "Maximum": 35
+         }
+      },
+      "LeftArm": {
+         "Health": {
+            "Current": 50,
+            "Maximum": 50
+         }
+      },
+      "LeftLeg": {
+         "Health": {
+            "Current": 50,
+            "Maximum": 50
+         }
+      },
+      "RightArm": {
+         "Health": {
+            "Current": 50,
+            "Maximum": 50
+         }
+      },
+      "RightLeg": {
+         "Health": {
+            "Current": 50,
+            "Maximum": 50
+         }
+      },
+      "Stomach": {
+         "Health": {
+            "Current": 80,
+            "Maximum": 80
+         }
+      }
+   },
+   "Energy": {
+      "Current": 130,
+      "Maximum": 130
+   },
+   "Hydration": {
+      "Current": 110,
+      "Maximum": 110
+   },
+   "Temperature": {
+      "Current": 36.6,
+      "Maximum": 40
+   },
+   "UpdateTime": 1739279631
+}

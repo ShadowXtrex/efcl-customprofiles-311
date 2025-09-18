@@ -1,0 +1,32 @@
+{
+   "AccountType": 0,
+   "BannedState": false,
+   "BannedUntil": 0,
+   "Bans": [],
+   "Experience": 161139,
+   "GameVersion": "unheard_edition",
+   "IsStreamerModeAvailable": false,
+   "LastTimePlayedAsSavage": 0,
+   "Level": 15,
+   "LowerNickname": "__REPLACEME__",
+   "MemberCategory": 1024,
+   "isMigratedSkills": false,
+   "SelectedMemberCategory": 1024,
+   "NeedWipeOptions": [],
+   "Nickname": "__REPLACEME__",
+   "NicknameChangeDate": 0,
+   "RegistrationDate": "__REPLACEME__",
+   "SavageLockTime": 0,
+   "Settings": {
+       "AggressorBonus": 0,
+       "BotDifficulty": "hard",
+       "Experience": -1,
+       "Role": "assault",
+       "StandingForKill": 0
+   },
+   "Side": "Usec",
+   "SquadInviteRestriction": false,
+   "HasCoopExtension": false,
+   "Voice": "__REPLACEME__",
+   "lockedMoveCommands": false
+}

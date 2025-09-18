@@ -45,5 +45,15 @@
         "BareBones_VixeusVii":  false   // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.11
     },
 
+    "custom": {
+        "LiNvsk":{
+            "Veteran":              true,   // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+            "Newbie":               true,   // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+            "Victim":               true,   // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+            "Local":                true,   // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+            "Samuel_curious_meow":  true    // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+        }
+    },
+
     "devProfile":              false    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
 }

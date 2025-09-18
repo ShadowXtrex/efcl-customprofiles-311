@@ -1,0 +1,24 @@
+[{
+    "id": "64f5b9e5fa34f11b380756c0",
+    "templateId": "566abbc34bdc2d92178b4576",
+    "type": "StashSize"
+}, {
+    "id": "64f5b9e5fa34f11b380756c2",
+    "templateId": "5811ce572459770cba1a34ea",
+    "type": "StashSize"
+}, {
+    "id": "64f5b9e5fa34f11b380756c4",
+    "templateId": "5811ce662459770f6f490f32",
+    "type": "StashSize"
+}, {
+    "id": "64f5b9e5fa34f11b380756c6",
+    "templateId": "5811ce772459770e9e5f9532",
+    "type": "StashSize"
+}, {
+    "id": "57087a3a6da6831c8495275e",
+    "value": 10,
+    "type": "StashRows",
+    "passive": true,
+    "visible": true,
+    "production": false
+}]
