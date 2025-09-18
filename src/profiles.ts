@@ -14,11 +14,13 @@ import { join } from "path";
 
 export class CustomProfiles
 {
-    private logger: ILogger;
-    private dbSrv: DatabaseServer;
-    private db: ITemplates;
-    private profileHandler: ProfileHandler;
-    private loca: ILocaleBase;
+    private logger          : ILogger;
+    private dbSrv           : DatabaseServer;
+    private templates       : ITemplates;
+    private profileHandler  : ProfileHandler;
+    private locales         : ILocaleBase;
+
+    private readonly profilePath = "../db/profiles";
 
     public constructor()
     {
@@ -27,26 +29,37 @@ export class CustomProfiles
 
     private initialize(container: DependencyContainer): void
     {
-        this.logger = container.resolve<ILogger>("WinstonLogger");
-        this.dbSrv = container.resolve<DatabaseServer>("DatabaseServer");
-        this.db = this.dbSrv.getTables().templates;
-        this.loca = this.dbSrv.getTables().locales;
+        this.logger     = container.resolve<ILogger>("WinstonLogger");
+        this.dbSrv      = container.resolve<DatabaseServer>("DatabaseServer");
+        this.templates  = this.dbSrv.getTables().templates;
+        this.locales    = this.dbSrv.getTables().locales;
+    }
+
+    private loadData(path:string): any
+    {
+        return JSON.parse(readFileSync(join(__dirname, path), "utf-8"));
     }
 
     public sof5Base (container: DependencyContainer): void
     {
         this.initialize(container);
 
-        const profileName = "Special Operations Forces '5'";
-        const profileDescKey = "customprofile-shadowxtrex-sof5b";
-        const profileData = "../db/profiles/main/SOF5/Base";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/main/SOF5/Base`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
         
-        const gameVersion = this.db.profiles["Edge Of Darkness"];
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Edge Of Darkness"];    
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
 
         this.logger.success(`Added profile [${profileName}] to the database`);
@@ -56,36 +69,46 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Special Operations Forces '5' Plus";
-        const profileDescKey = "customprofile-shadowxtrex-sof5p";
+        const profileData = `${this.profilePath}/main/SOF5/Plus`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Unheard"];
-        const profileData = "../db/profiles/main/SOF5/Plus";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
 
-    public sof5Merged (container: DependencyContainer): void
+    public sof5PlusMerged (container: DependencyContainer): void
     {
         this.initialize(container);
 
-        const profileName = "Special Operations Forces '5' Merged";
-        const profileDescKey = "customprofile-shadowxtrex-sof5m";
-
-        const gameVersion = this.db.profiles["Unheard"];
-        const profileData = "../db/profiles/main/SOF5/Merged";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/main/SOF5/PlusMerged`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -94,17 +117,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Special Operations Forces '7'";
-        const profileDescKey = "customprofile-shadowxtrex-sof7b";
-
-        const gameVersion = this.db.profiles["Edge Of Darkness"];
-        const profileData = "../db/profiles/main/SOF7/Base";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/main/SOF7/Base`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Edge Of Darkness"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -113,36 +141,46 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Special Operations Forces '7' Plus";
-        const profileDescKey = "customprofile-shadowxtrex-sof7p";
+        const profileData = `${this.profilePath}/main/SOF7/Plus`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Unheard"];
-        const profileData = "../db/profiles/main/SOF7/Plus";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
 
-    public sof7Merged (container: DependencyContainer): void
+    public sof7PlusMerged (container: DependencyContainer): void
     {
         this.initialize(container);
 
-        const profileName = "Special Operations Forces '7' Merged";
-        const profileDescKey = "customprofile-shadowxtrex-sof7m";
-
-        const gameVersion = this.db.profiles["Unheard"];
-        const profileData = "../db/profiles/main/SOF7/Merged";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/main/SOF7/PlusMerged`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -156,17 +194,22 @@ export class CustomProfiles
 
         this.initialize(container);
 
-        const profileName = "Worse Than";
-        const profileDescKey = "customprofile-shadowxtrex-worse";
-
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/spins/WorseThan";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/spins/WorseThan`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -175,17 +218,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "ShadowXtrex for Friendly PMC";
-        const profileDescKey = "customprofile-shadowxtrex-fpmc";
-
-        const gameVersion = this.db.profiles["Unheard"];
-        const profileData = "../db/profiles/spins/fPMC";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/spins/fPMC`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -198,17 +246,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Rocky's Standard 2025";
-        const profileDescKey = "customprofile-rocky-standard";
-
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/custom/ItsRock/RockysStandard";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/custom/ItsRock-RockysStandard`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.basicClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.basicClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -217,17 +270,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Gigachad by Kronzky";
-        const profileDescKey = "customprofile-kronzky-gigachad";
+        const profileData = `${this.profilePath}/custom/Kronzky-Gigachad`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Unheard"];
-        const profileData = "../db/profiles/custom/Kronzky/Gigachad";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -236,17 +294,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Gigachad by KushJones";
-        const profileDescKey = "customprofile-kushjones-gigachad";
+        const profileData = `${this.profilePath}/custom/KushJones-Gigachad`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Unheard"];
-        const profileData = "../db/profiles/custom/KushJones/Gigachad";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -255,17 +318,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Special Operations Forces '7' Tabi";
-        const profileDescKey = "customprofile-tabi-sof7";
+        const profileData = `${this.profilePath}/custom/Tabi-SOF7`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/custom/Tabi/SOF7";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.noPlusClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.noPlusClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -274,17 +342,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Tabi's Standard";
-        const profileDescKey = "customprofile-tabi-standard";
+        const profileData = `${this.profilePath}/custom/Tabi-StandardPlus1`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/custom/Tabi/Standard";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.noPlusClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.noPlusClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -293,17 +366,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Tabi's Standard Maxed";
-        const profileDescKey = "customprofile-tabi-standard";
+        const profileData = `${this.profilePath}/custom/Tabi-StandardPlus2`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/custom/Tabi/Standard_Maxed";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -312,17 +390,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Zero to Hero by TASBot";
-        const profileDescKey = "customprofile-TASBot-ZeroToHero";
-
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/custom/TASBot/ZeroToHero";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/custom/TASBot-ZeroToHero`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.basicClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.basicClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -331,17 +414,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Zero to Hero by Gray404";
-        const profileDescKey = "customprofile-Gray404-ZeroToHero";
-
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/custom/Gray404/ZeroToHero";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/custom/Gray404-ZeroToHero`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.noPlusClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.noPlusClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -350,17 +438,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Zero to Hero by Jed16338";
-        const profileDescKey = "customprofile-Jed16338-ZeroToHero";
-
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/custom/Jed16338/ZeroToHero";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/custom/Jed16338-ZeroToHero`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.noPlusClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.noPlusClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -369,17 +462,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "BareBones by VixeusVii";
-        const profileDescKey = "customprofile-VixeusVii-BareBones";
-
-        const gameVersion = this.db.profiles["Standard"];
-        const profileData = "../db/profiles/custom/VixeusVii/BareBones";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/custom/VixeusVii-BareBones`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.defaultClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Standard"];
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -392,17 +490,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Standard Enhanced";
-        const profileDescKey = "standard-enhanced";
+        const profileData = `${this.profilePath}/enhanced/Standard`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Standard"]
-        const profileData = "../db/profiles/enhanced/Standard";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Standard"]
+        
+        const clonedProfile = this.profileHandler.enhancedClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -411,17 +514,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Left Behind Enhanced";
-        const profileDescKey = "leftbehind-enhanced";
+        const profileData = `${this.profilePath}/enhanced/LeftBehind`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Left Behind"];
-        const profileData = "../db/profiles/enhanced/LeftBehind";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Left Behind"];
+        
+        const clonedProfile = this.profileHandler.enhancedClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -430,17 +538,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Prepare for Escape Enhanced";
-        const profileDescKey = "prepareforescape-enhanced";
-
-        const gameVersion = this.db.profiles["Prepare To Escape"];
-        const profileData = "../db/profiles/enhanced/PFE";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/enhanced/PFE`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Prepare To Escape"];
+        
+        const clonedProfile = this.profileHandler.enhancedClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -449,17 +562,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "Edge Of Darkness Enhanced";
-        const profileDescKey = "edgeofdarkness-enhanced";
-
-        const gameVersion = this.db.profiles["Edge Of Darkness"];
-        const profileData = "../db/profiles/enhanced/EOD";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        const profileData = `${this.profilePath}/enhanced/EOD`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
-        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Edge Of Darkness"];
+        
+        const clonedProfile = this.profileHandler.enhancedClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
@@ -468,17 +586,22 @@ export class CustomProfiles
     {
         this.initialize(container);
 
-        const profileName = "The Unheard Enhanced";
-        const profileDescKey = "unheard-enhanced";
+        const profileData = `${this.profilePath}/enhanced/Unheard`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
 
-        const gameVersion = this.db.profiles["Unheard"];
-        const profileData = "../db/profiles/enhanced/Unheard";
-        const profileDescription = JSON.parse(readFileSync(join(__dirname, (`${profileData}/locale.json`)), "utf-8"));
-        this.loca.server['en'][profileDescKey] = profileDescription;
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
 
-        const clonedProfile = this.profileHandler.enhancedClone(gameVersion, profileName, profileData);
-        this.db.profiles[profileName] = clonedProfile;
-        this.db.profiles[profileName].descriptionLocaleKey = profileDescKey;
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.profileHandler.enhancedClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database`);
     }

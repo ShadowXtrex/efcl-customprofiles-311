@@ -3,114 +3,151 @@ import { join } from "path";
 
 export class ProfileHandler
 {
-
-
     private loadData(path:string): any
     {
         return JSON.parse(readFileSync(join(__dirname, path), "utf-8"));
     }
 
-    public defaultClone(gameVersion: any, profileName: string, profileData: string): any
-    {
-        const cloneProfile          = JSON.parse(JSON.stringify(gameVersion));
-        const inventorySizeCommon   = this.loadData(`${profileData}/Bonuses.json`);
-        const hideoutConfigCommon   = this.loadData(`${profileData}/Hideout.json`);
-        const tradersConfigCommon   = this.loadData(`${profileData}/Traders.json`);
-        const userPresetsCommon     = this.loadData(`${profileData}/userPresets.json`);
-    
-        const loadDataContent = (pmc: string) => 
+    private loadDataContent (
+        cloneProfile    : any,
+        profileData     : string,
+        pmc             : string,
+        options:
         {
-            cloneProfile[pmc].character.Bonuses = inventorySizeCommon;
-            cloneProfile[pmc].character.Hideout = hideoutConfigCommon;
-            cloneProfile[pmc].character.Inventory = this.loadData(`${profileData}/${pmc}/Inventory.json`);
-            cloneProfile[pmc].character.Skills = this.loadData(`${profileData}/${pmc}/Skills.json`);
+            includeBonuses?     : boolean,
+            includeHideout?     : boolean,
+            includeInventory?   : boolean,
+            includeSkills?      : boolean,
+            includeCustomUnlocks?     : boolean,
+            includeTraders?     : boolean,
+            includePresets?     : boolean
+        }
+    ): void
+    {
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        cloneProfile.descriptionLocaleKey = profileInfo.descriptionLocaleKey;
 
-            //cloneProfile[pmc].suits = this.loadData(`${profileData}/${pmc}/Suits.json`);
-            cloneProfile[pmc].trader = tradersConfigCommon;
-            cloneProfile[pmc].userbuilds = userPresetsCommon;
+        if (options.includeBonuses)
+        {
+            const accInventorySlots = this.loadData(`${profileData}/Bonuses.json`);
+            cloneProfile[pmc].character.Bonuses = accInventorySlots;
         }
 
-        loadDataContent("bear");
-        loadDataContent("usec");
+        if (options.includeHideout)
+        {
+            const accHideoutModLv = this.loadData(`${profileData}/Hideout.json`);
+            cloneProfile[pmc].character.Hideout = accHideoutModLv;
+        }
+
+        if (options.includeInventory)
+        {
+            const pmcInventory = this.loadData(`${profileData}/${pmc}/Inventory.json`);
+            cloneProfile[pmc].character.Inventory = pmcInventory;
+        }
+
+        if (options.includeSkills)
+        {
+            const pmcSkills = this.loadData(`${profileData}/${pmc}/Skills.json`);
+            cloneProfile[pmc].character.Skills = pmcSkills;
+        }
+
+        if (options.includeCustomUnlocks)
+        {
+            const pmcCustomUnlocks = this.loadData(`${profileData}/${pmc}/Customisation.json`);
+            cloneProfile[pmc].suits = pmcCustomUnlocks;
+        }
+
+        if (options.includeTraders)
+        {
+            const accTradersLLv = this.loadData(`${profileData}/Traders.json`);
+            cloneProfile[pmc].trader = accTradersLLv;
+        }
+
+        if (options.includePresets)
+        {
+            const accPresets = this.loadData(`${profileData}/Presets.json`);
+            cloneProfile[pmc].userbuilds = accPresets;
+        }
+    }
+
+    private initializeClone(gameEdition: any): any
+    {
+        return JSON.parse(JSON.stringify(gameEdition));
+    }
+
+    public defaultClone(gameEdition: any, profileData: string): any
+    {
+        const cloneProfile = this.initializeClone(gameEdition);
+        
+
+        ["bear", "usec"].forEach(pmc =>
+        {
+            this.loadDataContent(
+                cloneProfile, profileData, pmc,
+                {
+                    includeBonuses: true,
+                    includeHideout: true,
+                    includeInventory: true,
+                    includeSkills: true,
+                    includeCustomUnlocks: true,
+                    includeTraders: true,
+                    includePresets: true
+                }
+            );
+        });
 
         return cloneProfile;
     }
 
-    public basicClone(gameVersion: any, profileName: string, profileData: string): any
+    public basicClone(gameEdition: any, profileData: string): any
     {
-        /*
-        * On this one: Clothes, Inventory Size, Inventory Stuff and custom presets will be loaded.
-        * If you need more changes, please refer to defaultCloneProfile
-        */
+        const cloneProfile = this.initializeClone(gameEdition);
 
-        const cloneProfile          = JSON.parse(JSON.stringify(gameVersion));
-        const inventorySizeCommon   = this.loadData(`${profileData}/Bonuses.json`);
-        const userPresetsCommon     = this.loadData(`${profileData}/userPresets.json`);
-    
-        const loadDataContent = (pmc: string) => 
+        ["bear", "usec"].forEach(pmc =>
         {
-            cloneProfile[pmc].character.Bonuses = inventorySizeCommon;
-            cloneProfile[pmc].character.Inventory = this.loadData(`${profileData}/${pmc}/Inventory.json`);
-
-            //cloneProfile[pmc].suits = this.loadData(`${profileData}/${pmc}/Suits.json`);
-            cloneProfile[pmc].userbuilds = userPresetsCommon;
-        }
-
-        loadDataContent("bear");
-        loadDataContent("usec");
-
+            this.loadDataContent(
+                cloneProfile, profileData, pmc,
+                {
+                    includeBonuses: true,
+                    includeCustomUnlocks: true,
+                    includePresets: true
+                }
+            );
+        });
         return cloneProfile;
     }
 
-    public enhancedClone(gameVersion: any, profileName: string, profileData: string): any
+    public enhancedClone(gameEdition: any, profileData: string): any
     {
-        /*
-        * On this one: Clothes, Inventory Size, and custom presets will be loaded.
-        * If you need more changes, please refer to defaultClone
-        * 
-        */
+        const cloneProfile = this.initializeClone(gameEdition);
 
-        const cloneProfile          = JSON.parse(JSON.stringify(gameVersion));
-        const inventorySizeCommon   = this.loadData(`${profileData}/Bonuses.json`);
-        const userPresetsCommon     = this.loadData(`${profileData}/userPresets.json`);
-    
-        const loadDataContent = (pmc: string) => 
+        ["bear", "usec"].forEach(pmc =>
         {
-            cloneProfile[pmc].character.Bonuses = inventorySizeCommon;
-            //cloneProfile[pmc].suits = this.loadData(`${profileData}/${pmc}/Suits.json`);
-            cloneProfile[pmc].userbuilds = userPresetsCommon;
-        }
-
-        loadDataContent("bear");
-        loadDataContent("usec");
-
+            this.loadDataContent(
+                cloneProfile, profileData, pmc,
+                {
+                    includeBonuses: true,
+                    includeCustomUnlocks: true
+                }
+            );
+        });
         return cloneProfile;
     }
 
-    public noPlusClone(gameVersion: any, profileName: string, profileData: string): any
+    public noPlusClone(gameEdition: any, profileData: string): any
     {
-        /*
-        * On this one: Inventory Stuff and custom presets will be loaded.
-        * If you need more changes, please refer to defaultCloneProfile
-        */
+        const cloneProfile = this.initializeClone(gameEdition);
 
-        const cloneProfile          = JSON.parse(JSON.stringify(gameVersion));
-        const userPresetsCommon     = this.loadData(`${profileData}/userPresets.json`);
-    
-        const loadDataContent = (pmc: string) => 
+        ["bear", "usec"].forEach(pmc =>
         {
-            cloneProfile[pmc].character.Inventory = this.loadData(`${profileData}/${pmc}/Inventory.json`);
-            cloneProfile[pmc].userbuilds = userPresetsCommon;
-        }
-
-        loadDataContent("bear");
-        loadDataContent("usec");
-
+            this.loadDataContent(
+                cloneProfile, profileData, pmc,
+                {
+                    includeInventory: true,
+                    includePresets: true
+                }
+            );
+        });
         return cloneProfile;
     }
-
-    
-
-    
 }
-

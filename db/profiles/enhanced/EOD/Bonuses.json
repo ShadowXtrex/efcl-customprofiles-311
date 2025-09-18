@@ -16,7 +16,7 @@
     "type": "StashSize"
 }, {
     "id": "57087a3a6da6831c8495275e",
-    "value": 28,
+    "value": 56,
     "type": "StashRows",
     "passive": true,
     "visible": true,

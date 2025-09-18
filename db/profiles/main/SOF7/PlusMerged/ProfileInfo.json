@@ -1,0 +1,33 @@
+{
+    "name": "Special Operations Forces '7' Plus Merged",
+    "descriptionLocaleKey": "customprofile-sof7pm",
+    "description": {
+        "ar":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "cs":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "da":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "de":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "el":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "en":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "es-es":    "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "fr":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "hi":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "hu":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "id":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "it":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "ja":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "ko":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "nl":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "no":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "pl":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "pt-br":    "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "pt-pt":    "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "ru":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "sv":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "sv-se":    "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "tr":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "uk":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "vi":       "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "zh-cn":    "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
+        "zh-TW":    "Same as SOF7Plus but with USEC and BEAR inventory merged in cases."
+    }
+}
