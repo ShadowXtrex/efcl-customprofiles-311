@@ -1,0 +1,33 @@
+{
+    "name": "Edge Of Darkness Enhanced",
+    "descriptionLocaleKey": "customprofile-edgeofdarkness-enhanced",
+    "description": {
+        "ar":       "Profile Description",
+        "cs":       "Profile Description",
+        "da":       "Profile Description",
+        "de":       "Profile Description",
+        "el":       "Profile Description",
+        "en":       "Profile Description",
+        "es-es":    "Profile Description",
+        "fr":       "Profile Description",
+        "hi":       "Profile Description",
+        "hu":       "Profile Description",
+        "id":       "Profile Description",
+        "it":       "Profile Description",
+        "ja":       "Profile Description",
+        "ko":       "Profile Description",
+        "nl":       "Profile Description",
+        "no":       "Profile Description",
+        "pl":       "Profile Description",
+        "pt-br":    "Profile Description",
+        "pt-pt":    "Profile Description",
+        "ru":       "Profile Description",
+        "sv":       "Profile Description",
+        "sv-se":    "Profile Description",
+        "tr":       "Profile Description",
+        "uk":       "Profile Description",
+        "vi":       "Profile Description",
+        "zh-cn":    "Profile Description",
+        "zh-TW":    "Profile Description"
+    }
+}

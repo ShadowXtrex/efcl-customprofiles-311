@@ -1,0 +1,33 @@
+{
+    "name": "Tabi's Standard Plus Gamma",
+    "descriptionLocaleKey": "customprofile-tabi-std-plus1",
+    "description": {
+        "ar":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "cs":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "da":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "de":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "el":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "en":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "es-es":    "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "fr":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "hi":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "hu":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "id":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "it":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "ja":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "ko":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "nl":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "no":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "pl":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "pt-br":    "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "pt-pt":    "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "ru":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "sv":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "sv-se":    "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "tr":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "uk":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "vi":       "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "zh-cn":    "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
+        "zh-TW":    "Same as Standard account but with the Secure Container Gamma.\nBy Tabi."
+    }
+}

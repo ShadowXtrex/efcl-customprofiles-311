@@ -1,4 +1,4 @@
-# EFCL-CustomProfiles v4.1.2
+# EFCL-CustomProfiles v4.2.0
 The mod had a refactor, now is more easy to fix issues (to me) and more easy to create new profiles (you).
 
 Inspired by the method used by @TheDevilsrevenge but with some important changes to make it work as expected.
@@ -17,11 +17,11 @@ modfolder/
             ├─── BEAR/
                 ├─── Inventory.json  <- Inventory items.
                 ├─── Skills.json     <- Skills and masteries.
-                └─── Suits.json      <- Suits unlocked
+                └─── Customisation.json      <- Suits unlocked
             ├─── USEC/
                 ├─── Inventory.json  <- Inventory items.
                 ├─── Skills.json     <- Skills and masteries.
-                └─── Suits.json      <- Suits unlocked
+                └─── Customisation.json      <- Suits unlocked
             ├─── Bonuses.json        <- Common config: Stash size
             ├─── Hideout.json        <- Common config: Hideout modules build.
             ├─── locale.json         <- Will be used in a future update for the description of the profile.

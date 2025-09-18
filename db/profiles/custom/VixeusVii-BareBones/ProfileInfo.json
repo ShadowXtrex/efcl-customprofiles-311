@@ -1,0 +1,33 @@
+{
+    "name": "BareBones by VixeusVii",
+    "descriptionLocaleKey": "customprofile-vixeusvii-barebones",
+    "description": {
+        "ar":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "cs":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "da":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "de":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "el":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "en":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "es-es":    "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "fr":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "hi":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "hu":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "id":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "it":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "ja":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "ko":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "nl":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "no":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "pl":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "pt-br":    "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "pt-pt":    "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "ru":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "sv":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "sv-se":    "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "tr":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "uk":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "vi":       "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "zh-cn":    "Based in SPT Zero to Hero.\nBy VixeusVII.",
+        "zh-TW":    "Based in SPT Zero to Hero.\nBy VixeusVII."
+    }
+}

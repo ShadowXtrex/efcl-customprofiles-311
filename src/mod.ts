@@ -9,7 +9,7 @@ import { ICoreConfig } from "@spt/models/spt/config/ICoreConfig";
 import { ConfigTypes } from "@spt/models/enums/ConfigTypes";
 
 import { CustomProfiles } from "./profiles";
-import { DevProfile } from "./devProfile";
+import { DeveloperProfile } from "./developer";
 
 import { jsonc } from "jsonc";
 
@@ -17,7 +17,7 @@ class ProfileLoader implements IPostDBLoadMod
 {
     private container: DependencyContainer;
     private cProfiles: CustomProfiles;
-    private dProf: DevProfile;
+    private dProf: DeveloperProfile;
     private fSystemSync: FileSystemSync;
     private coreCfg: ICoreConfig;
     
@@ -26,7 +26,7 @@ class ProfileLoader implements IPostDBLoadMod
         this.fSystemSync = container.resolve<FileSystemSync>("FileSystemSync");
         this.container = container;
         this.cProfiles = new CustomProfiles();
-        this.dProf  = new DevProfile();
+        this.dProf  = new DeveloperProfile();
     
         this.coreCfg = container.resolve<ConfigServer>("ConfigServer").getConfig<ICoreConfig>(ConfigTypes.CORE);
         const profBL = this.coreCfg.features.createNewProfileTypesBlacklist;
@@ -52,11 +52,11 @@ class ProfileLoader implements IPostDBLoadMod
 
         if (config.main.SOF5.SOF5_Base)			    this.cProfiles.sof5Base(this.container);
         if (config.main.SOF5.SOF5_Plus)             this.cProfiles.sof5Plus(this.container);
-        if (config.main.SOF5.SOF5_Merged)           this.cProfiles.sof5Merged(this.container);
+        if (config.main.SOF5.SOF5_Merged)           this.cProfiles.sof5PlusMerged(this.container);
 
         if (config.main.SOF7.SOF7_Base)             this.cProfiles.sof7Base(this.container)
         if (config.main.SOF7.SOF7_Plus)             this.cProfiles.sof7Plus(this.container);
-        if (config.main.SOF7.SOF7_Merged)           this.cProfiles.sof7Merged(this.container);
+        if (config.main.SOF7.SOF7_Merged)           this.cProfiles.sof7PlusMerged(this.container);
 
         if (config.spins.WorseThan)                 this.cProfiles.worseThan(this.container);
         if (config.spins.ShadowXtrex_fPMC)          this.cProfiles.unhShadowXtrexfPMC(this.container);
