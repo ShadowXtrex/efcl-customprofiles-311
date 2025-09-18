@@ -605,4 +605,133 @@ export class CustomProfiles
 
         this.logger.success(`Added profile [${profileName}] to the database`);
     }
+
+    /*
+     * Content added by LiNvsk
+     */
+
+    public Veteran (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileData = `${this.profilePath}/custom/LiNvsk-Veteran`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+        
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Unheard"];    
+        
+        const clonedProfile = this.profileHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+        
+
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public Victim (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileData = `${this.profilePath}/custom/LiNvsk-Victim`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+        
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Standard"];    
+        
+        const clonedProfile = this.profileHandler.fullchanges(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+        
+
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public Local (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileData = `${this.profilePath}/custom/LiNvsk-Local`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+        
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Standard"];    
+        
+        const clonedProfile = this.profileHandler.fullchanges(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+        
+
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public Newbie (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileData = `${this.profilePath}/custom/LiNvsk-Newbie`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+        
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Unheard"];    
+        
+        const clonedProfile = this.profileHandler.fullchanges(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+        
+
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public Samuel_curious_meow (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileData = `${this.profilePath}/custom/LiNvsk-Samuel_curious_meow`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+        
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Unheard"];    
+        
+        const clonedProfile = this.profileHandler.fullchanges(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+        
+
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
 }

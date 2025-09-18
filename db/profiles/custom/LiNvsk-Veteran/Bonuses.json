@@ -1,0 +1,165 @@
+[
+				{
+					"id": "64f5b9e5fa34f11b380756c0",
+					"templateId": "566abbc34bdc2d92178b4576",
+					"type": "StashSize"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756c2",
+					"templateId": "5811ce572459770cba1a34ea",
+					"type": "StashSize"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756c4",
+					"templateId": "5811ce662459770f6f490f32",
+					"type": "StashSize"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756c6",
+					"templateId": "5811ce772459770e9e5f9532",
+					"type": "StashSize"
+				},
+				{
+					"filter": [
+						"64d0b40fbe2eed70e254e2d4"
+					],
+					"id": "669f9fbaddfe0dab8d0f359b",
+					"passive": true,
+					"production": false,
+					"type": "AdditionalSlots",
+					"value": 1,
+					"visible": false
+				},
+				{
+					"icon": "/files/Hideout/Icon_Cultist Zone_Small.png",
+					"id": "669fa357d562926a0e01fd65",
+					"type": "TextBonus",
+					"value": 0
+				},
+				{
+					"id": "57087a3a6da6831c8495275e",
+					"value": 10,
+					"type": "StashRows",
+					"passive": true,
+					"visible": true,
+					"production": false
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756ba",
+					"value": 1,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"type": "UnlockArmorRepair"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756b4",
+					"value": 2,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"filter": [
+						"5d1b371186f774253763a656",
+						"5d1b36a186f7742523398433"
+					],
+					"icon": "/files/Hideout/icon_hideout_fuelslots.png",
+					"type": "AdditionalSlots"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756ac",
+					"value": 4,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"type": "EnergyRegeneration"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756d0",
+					"value": 6,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"type": "HealthRegeneration"
+				},
+				{
+					"id": "5d8b89addfc57a648453e89d",
+					"value": 0,
+					"icon": "/files/Hideout/icon_hideout_createitem_meds.png",
+					"type": "TextBonus"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756d6",
+					"value": 10,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"type": "EnergyRegeneration"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756e0",
+					"value": -10,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"type": "DebuffEndDelay"
+				},
+				{
+					"id": "64f5b9e5fa34f11b38075707",
+					"value": 1,
+					"passive": true,
+					"production": false,
+					"visible": false,
+					"type": "UnlockWeaponModification"
+				},
+				{
+					"id": "5d78c1461d79cb822a38b5f7",
+					"value": 0,
+					"icon": "/files/Hideout/icon_hideout_unlocked.png",
+					"type": "TextBonus"
+				},
+				{
+					"id": "64f5b9e5fa34f11b38075708",
+					"value": 1,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"type": "UnlockWeaponRepair"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756c8",
+					"value": 10,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"type": "HydrationRegeneration"
+				},
+				{
+					"id": "5d6282a3b9c45949bb2992d6",
+					"value": 0,
+					"icon": "/files/Hideout/icon_hideout_shootingrangeunlock.png",
+					"type": "TextBonus"
+				},
+				{
+					"id": "5d6282a3b9c45949bb2992d6",
+					"value": 0,
+					"icon": "/files/Hideout/icon_hideout_shootingrangeunlock.png",
+					"type": "TextBonus"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756c8",
+					"value": 10,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"type": "HydrationRegeneration"
+				},
+				{
+					"id": "64f5b9e5fa34f11b380756c4",
+					"value": 0,
+					"passive": true,
+					"production": false,
+					"visible": true,
+					"templateId": "5811ce662459770f6f490f32",
+					"type": "StashSize"
+				}
+			]

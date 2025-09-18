@@ -1,0 +1,314 @@
+{
+    "equipment": "c1c054fe0918345108a687fb",
+    "fastPanel": {},
+    "hideoutAreaStashes": {},
+    "items": [
+        {
+            "_id": "c1c054fe0918345108a687fb",
+            "_tpl": "55d7217a4bdc2d86028b456d"
+        },
+        {
+            "_id": "d410fe481dc9d8ec4665165e",
+            "_tpl": "6401c7b213d9b818bf0e7dd7"
+        },
+        {
+            "_id": "ef21f0ea2c7273af95085f92",
+            "_tpl": "627a4e6b255f7527fb05a0f6",
+            "parentId": "c1c054fe0918345108a687fb",
+            "slotId": "Pockets"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78b8",
+            "_tpl": "566abbc34bdc2d92178b4576"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78ba",
+            "_tpl": "5963866b86f7747bfa1c4462"
+        },
+        {
+            "_id": "5fe49444ae6628187a2e78b9",
+            "_tpl": "5963866286f7747bf429b572"
+        },
+        {
+            "_id": "60dca3da42ad9b706b369aca",
+            "_tpl": "602543c13fee350cd564d032"
+        },
+        {
+            "_id": "60995e30eb480815866c784b",
+            "_tpl": "544fb3f34bdc2d03748b456a",
+            "slotId": "hideout",
+            "location": {
+                "x": 5,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "7081b051adf2049a268089ec",
+            "_tpl": "544fb3f34bdc2d03748b456a",
+            "slotId": "hideout",
+            "location": {
+                "x": 7,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "6157ee73618ccad957bd68ef",
+            "_tpl": "544fb3f34bdc2d03748b456a",
+            "slotId": "hideout",
+            "location": {
+                "x": 6,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "4fcd7225bddcc513e8482660",
+            "_tpl": "544fb3f34bdc2d03748b456a",
+            "slotId": "hideout",
+            "location": {
+                "x": 4,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "ff482bb866b23062a796090d",
+            "_tpl": "544fb3f34bdc2d03748b456a",
+            "slotId": "hideout",
+            "location": {
+                "x": 8,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "b22ac77b206444bf36540618",
+            "_tpl": "5c0e534186f7747fa1419867",
+            "slotId": "hideout",
+            "location": {
+                "x": 2,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 2,
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "2e969ae71f68b08ebdb5bbff",
+            "_tpl": "5c0e533786f7747fa23f4d47",
+            "slotId": "hideout",
+            "location": {
+                "x": 1,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 2,
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "7c9134202cb4a2257f78115e",
+            "_tpl": "5c0e530286f7747fa1419862",
+            "slotId": "hideout",
+            "location": {
+                "x": 0,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 3,
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "0b9e0554f1ec3704d0c1faa0",
+            "_tpl": "5fca138c2a7b221b2852a5c6",
+            "slotId": "hideout",
+            "location": {
+                "x": 3,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+            }
+        },
+        {
+            "_id": "1011191649870572056477eb",
+            "_tpl": "5c07df7f0db834001b73588a",
+            "slotId": "hideout",
+            "location": {
+                "x": 6,
+                "y": 1,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "101119180533689702910f5b",
+            "_tpl": "5755356824597772cb798962",
+            "slotId": "hideout",
+            "location": {
+                "x": 9,
+                "y": 0,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "101119180551339537571e4d",
+            "_tpl": "5755356824597772cb798962",
+            "slotId": "hideout",
+            "location": {
+                "x": 0,
+                "y": 1,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "10111918056061628803b5ad",
+            "_tpl": "5755356824597772cb798962",
+            "slotId": "hideout",
+            "location": {
+                "x": 1,
+                "y": 1,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "1011191830265735085e6385",
+            "_tpl": "5755356824597772cb798962",
+            "slotId": "hideout",
+            "location": {
+                "x": 2,
+                "y": 1,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "101119183081334957559d13",
+            "_tpl": "5755356824597772cb798962",
+            "slotId": "hideout",
+            "location": {
+                "x": 3,
+                "y": 1,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "1011192420468584250786be",
+            "_tpl": "60363c0c92ec1c31037959f5",
+            "slotId": "hideout",
+            "location": {
+                "x": 7,
+                "y": 1,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        },
+        {
+            "_id": "1011192436667293399491a3",
+            "_tpl": "590c595c86f7747884343ad7",
+            "slotId": "hideout",
+            "location": {
+                "x": 4,
+                "y": 1,
+                "r": "Horizontal",
+                "isSearched": true
+            },
+            "parentId": "5fe49444ae6628187a2e78b8",
+            "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": false
+            }
+        }
+    ],
+    "questRaidItems": "5fe49444ae6628187a2e78b9",
+    "questStashItems": "5fe49444ae6628187a2e78ba",
+    "sortingTable": "60dca3da42ad9b706b369aca",
+    "stash": "5fe49444ae6628187a2e78b8",
+    "favoriteItems": []
+}

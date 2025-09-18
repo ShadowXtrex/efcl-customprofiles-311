@@ -16,12 +16,12 @@
 
     "main":{
         "SOF5":{
-            "SOF5_Base":        false,   // Same as EoD in 'soul'. Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
+            "SOF5_Base":        true,   // Same as EoD in 'soul'. Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
             "SOF5_Plus":        false,   // Same as SOF5, but weapons have more mods, and some Gifts are added with the ammo upgrade included. Old SOF5 Unheard.
             "SOF5_Merged":      false    // Same as SOF5Plus but with USEC and BEAR inventory merged in cases.
         },
         "SOF7":{
-            "SOF7_Base":        false,   // Same as EoD in 'soul' but in caliber 7.xx variation. As SOF5, Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
+            "SOF7_Base":        true,   // Same as EoD in 'soul' but in caliber 7.xx variation. As SOF5, Double money, Illumination, Lavatory and Workbench at Lv 1. Better ammo, weapons moded, and some skills up to Lv 25.
             "SOF7_Plus":        false,   // Same as SOF7, but weapons have more mods, and some Gifts are added with the ammo upgrade included. Old SOF7 Unheard
             "SOF7_Merged":      false    // Same as SOF7Plus but with USEC and BEAR inventory merged in cases.
         }
@@ -43,6 +43,16 @@
         "ZTH_Gray404":          false,   // Based in SPT Zero to Hero with some personal modifications by Gray404. | Ported to SPT 3.11
         "ZTH_Jed16338":         false,   // Based in SPT Zero to Hero using Unheard edition pockets. By Jed16338. | Ported to SPT 3.11
         "BareBones_VixeusVii":  false   // Based in SPT Zero to Hero by VixeusVII. | Ported to SPT 3.11
+    },
+
+    "custom": {
+        "LiNvsk":{
+            "Veteran":              false,   // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+            "Newbie":               true,   // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+            "Victim":               false,   // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+            "Local":                false,   // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+            "Samuel_curious_meow":  false    // B站：Samuel是不是好奇猫制作的档案，用于《现实化诺文斯克》整合包
+        }
     },
 
     "devProfile":              false    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
