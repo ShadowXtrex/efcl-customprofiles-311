@@ -1,11 +1,8 @@
-# EFCL-CustomProfiles v4.2.1
-The mod had a refactor, now is more easy to fix issues (to me) and more easy to create new profiles (you).
-
+# EFCL-CustomProfiles v4.3.0
 Inspired by the method used by @TheDevilsrevenge but with some important changes to make it work as expected.
 
-Please note you can't move these profiles to this mod without do some changes, because you will see a lot of errors.
-
-On the other hand, I have included a 'dev' version of the playground so that you can use it yourself.
+The mod will load any profile data inside profile1/2/3 folders, but need to have all the files as requirement, like below
+A devProfile is included inside profiledb/developer to learn how to make your own profiles.
 
 The database management is as follows:
 
