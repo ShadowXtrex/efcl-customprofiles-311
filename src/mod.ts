@@ -18,7 +18,6 @@ import { ProfileHandler } from "./ProfileHandler";
 import { readFileSync } from "fs";
 import { join } from "path";
 
-import { ProfileDevel } from "./developer";
 
 import { jsonc } from "jsonc";
 
@@ -31,7 +30,6 @@ class ProfileLoader implements IPostDBLoadMod
 
     private mod: string;
     private logger: ILogger;
-    private PDevel: ProfileDevel;
     private PHandler: ProfileHandler;
 
     private fSystemSync: FileSystemSync;
@@ -63,7 +61,6 @@ class ProfileLoader implements IPostDBLoadMod
 
         this.fSystemSync = container.resolve<FileSystemSync>("FileSystemSync");
         this.container = container;
-        this.PDevel  = new ProfileDevel();
     
         this.coreCfg = container.resolve<ConfigServer>("ConfigServer").getConfig<ICoreConfig>(ConfigTypes.CORE);
         const profBL = this.coreCfg.features.createNewProfileTypesBlacklist;
@@ -85,16 +82,40 @@ class ProfileLoader implements IPostDBLoadMod
         if (config.Profiles.Profile2)   this.profile2(this.container);
         if (config.Profiles.Profile3)   this.profile3(this.container);
 
-        if (config.profiles.developer)  this.PDevel.profileDev(this.container);
+        if (config.profiles.developer)  this.develProfile(this.container);
+    }
 
+    public develProfile (container: DependencyContainer): void
+    {
+        this.initialize(container);
         
+        // Your profile files location
+        const profileData = `${this.mod}/activeProfiles/devel`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`); // Your profile info
+
+        const profileName       : string                  = profileInfo.name;
+        const profileDescKey    : string                  = profileInfo.descriptionLocaleKey;
+        const profileDescription: Record<string, string>  = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        // Profile to use as base. If you delete ["Edge Of Darkness"] and write [ will appear the options.
+        const gameEdition = this.templates.profiles["Edge Of Darkness"]; 
+        // On this line, use the config with better match to your profile content. Refer to ProfileHandler.ts to see what load every one.
+        const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+
+        this.logger.success(`Added profile [${profileName}] to the database.`);
     }
 
     public profile1 (container: DependencyContainer): void
     {
         this.initialize(container);
 
-        const profileData = `${this.mod}/profile1`;
+        const profileData = `${this.mod}/activeProfiles/profile1`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
 
         const profileName       : string        = profileInfo.name;
@@ -119,7 +140,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         this.initialize(container);
 
-        const profileData = `${this.mod}/profile2`;
+        const profileData = `${this.mod}/activeProfiles/profile2`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
         const profileName       : string        = profileInfo.name;
@@ -143,7 +164,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         this.initialize(container);
 
-        const profileData = `${this.mod}/profile3`;
+        const profileData = `${this.mod}/activeProfiles/profile3`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
         const profileName       : string        = profileInfo.name;
