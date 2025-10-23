@@ -4,29 +4,66 @@ import { DependencyContainer } from "tsyringe";
 import { IPostDBLoadMod } from "@spt/models/external/IPostDBLoadMod";
 import { FileSystemSync } from "@spt/utils/FileSystemSync";
 
+import { DatabaseServer } from "@spt/servers/DatabaseServer";
+import { ITemplates } from "@spt/models/spt/templates/ITemplates";
+import { ILocaleBase } from "@spt/models/spt/server/ILocaleBase";
+
+import { ILogger } from "@spt/models/spt/utils/ILogger";
+
 import { ConfigServer } from "@spt/servers/ConfigServer";
 import { ICoreConfig } from "@spt/models/spt/config/ICoreConfig";
 import { ConfigTypes } from "@spt/models/enums/ConfigTypes";
 
-import { CustomProfiles } from "./profiles";
-import { DeveloperProfile } from "./developer";
+import { ProfileHandler } from "./ProfileHandler";
+import { readFileSync } from "fs";
+import { join } from "path";
+
+import { ProfileDevel } from "./developer";
 
 import { jsonc } from "jsonc";
 
 class ProfileLoader implements IPostDBLoadMod
 {
     private container: DependencyContainer;
-    private cProfiles: CustomProfiles;
-    private dProf: DeveloperProfile;
+    private databaseServer: DatabaseServer;
+    private templates: ITemplates;
+    private locales: ILocaleBase;
+
+    private mod: string;
+    private logger: ILogger;
+    private PDevel: ProfileDevel;
+    private PHandler: ProfileHandler;
+
     private fSystemSync: FileSystemSync;
     private coreCfg: ICoreConfig;
+
+    constructor()
+    {
+        // eslint-disable-next-line @typescript-eslint/no-var-requires
+        this.mod = `${require("../package.json").name}`;
+    }
+    
+    private initialize(container: DependencyContainer):void
+    {
+        this.logger =   container.resolve<ILogger>("WinstonLogger");
+        this.databaseServer =   container.resolve<DatabaseServer>("DatabaseServer");
+        this.templates  =   this.databaseServer.getTables().templates;
+        this.locales    =   this.databaseServer.getTables().locales;
+    }
+
+    private loadData(path:string):any
+    {
+        return JSON.parse(readFileSync(join(__dirname, path), "utf-8"));
+    }
     
     public postDBLoad(container: DependencyContainer): void
     {
+        this.logger = container.resolve<ILogger>("WinstonLogger");
+        this.logger.debug(`[${this.mod}] CustomProfiles Loading... `);
+
         this.fSystemSync = container.resolve<FileSystemSync>("FileSystemSync");
         this.container = container;
-        this.cProfiles = new CustomProfiles();
-        this.dProf  = new DeveloperProfile();
+        this.PDevel  = new ProfileDevel();
     
         this.coreCfg = container.resolve<ConfigServer>("ConfigServer").getConfig<ICoreConfig>(ConfigTypes.CORE);
         const profBL = this.coreCfg.features.createNewProfileTypesBlacklist;
@@ -44,48 +81,86 @@ class ProfileLoader implements IPostDBLoadMod
             profBL.push(...sProfiles);
         }
         
-        if (config.enhanced.Standard)               this.cProfiles.enhancedStandard(this.container);
-        if (config.enhanced.LeftBehind)             this.cProfiles.enhancedLeftBehind(this.container);
-        if (config.enhanced.PrepareForEscape)       this.cProfiles.enhancedPrepareForEscape(this.container);
-        if (config.enhanced.EdgeOfDarkness)         this.cProfiles.enhancedEdgeOfDarkness(this.container);
-        if (config.enhanced.UnheardEdition)         this.cProfiles.enhancedTheUnheard(this.container);
+        if (config.Profiles.Profile1)   this.profile1(this.container);
+        if (config.Profiles.Profile2)   this.profile2(this.container);
+        if (config.Profiles.Profile3)   this.profile3(this.container);
 
-        if (config.main.SOF5.SOF5_Base)			    this.cProfiles.sof5Base(this.container);
-        if (config.main.SOF5.SOF5_Plus)             this.cProfiles.sof5Plus(this.container);
-        if (config.main.SOF5.SOF5_Merged)           this.cProfiles.sof5PlusMerged(this.container);
+        if (config.profiles.developer)  this.PDevel.profileDev(this.container);
 
-        if (config.main.SOF7.SOF7_Base)             this.cProfiles.sof7Base(this.container)
-        if (config.main.SOF7.SOF7_Plus)             this.cProfiles.sof7Plus(this.container);
-        if (config.main.SOF7.SOF7_Merged)           this.cProfiles.sof7PlusMerged(this.container);
-
-        if (config.spins.WorseThan)                 this.cProfiles.worseThan(this.container);
-        if (config.spins.ShadowXtrex_fPMC)          this.cProfiles.unhShadowXtrexfPMC(this.container);
-
-        if (config.requested.Rocky_Standard)	    this.cProfiles.stdRocky(this.container);
-
-        if (config.requested.GC_Kronzky)            this.cProfiles.gigachadKronzky(this.container);
-
-        if (config.requested.GC_KushJones)          this.cProfiles.gigachadKushJones(this.container);
-
-        if (config.requested.SOF7_Tabi)             this.cProfiles.sof7Tabi(this.container);
-        if (config.requested.Tabi_Standard)         this.cProfiles.stdTabi(this.container);
-        if (config.requested.Tabi_StandardMaxed)    this.cProfiles.mxstdTabi(this.container);
-
-        if (config.requested.ZTH_TASBot)            this.cProfiles.zthTASBot(this.container);
-
-        if (config.requested.ZTH_Gray404)           this.cProfiles.zthGray404(this.container);
         
-        if (config.requested.ZTH_Jed16338)          this.cProfiles.zthJed16338(this.container);
-        
-        if (config.requested.BareBones_VixeusVii)   this.cProfiles.zthVixeusVii(this.container);
+    }
 
-        if (config.devProfile)                      this.dProf.exampleDev(this.container);
+    public profile1 (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileData = `${this.mod}/profile1`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
         
-        if (config.custom.LiNvsk.Veteran)                 this.cProfiles.Veteran(this.container);
-        if (config.custom.LiNvsk.Newbie)                  this.cProfiles.Newbie(this.container);
-        if (config.custom.LiNvsk.Local)                   this.cProfiles.Local(this.container);
-        if (config.custom.LiNvsk.Victim)                  this.cProfiles.Victim(this.container);
-        if (config.custom.LiNvsk.Samuel_curious_meow)     this.cProfiles.Samuel_curious_meow(this.container);
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Edge Of Darkness"];    
+        
+        const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+        
+
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public profile2 (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileData = `${this.mod}/profile2`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+
+        this.logger.success(`Added profile [${profileName}] to the database`);
+    }
+
+    public profile3 (container: DependencyContainer): void
+    {
+        this.initialize(container);
+
+        const profileData = `${this.mod}/profile3`;
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
+        
+        const profileName       : string        = profileInfo.name;
+        const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
+        const profileDescription: string        = profileInfo.description;
+
+        for (const [locale, description] of Object.entries(profileDescription))
+        {
+            this.locales.server[locale][profileDescKey] = description;
+        }
+
+        const gameEdition = this.templates.profiles["Unheard"];
+        
+        const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
+        this.templates.profiles[profileName] = clonedProfile;
+        
+        this.logger.success(`Added profile [${profileName}] to the database`);
     }
 }
 

@@ -11,7 +11,7 @@ import { ProfileHandler } from "./ProfileHandler";
 import { readFileSync } from "fs";
 import { join } from "path";
 
-export class DeveloperProfile
+export class ProfileDevel
 {
     private logger          : ILogger;
     private dbSrv           : DatabaseServer;
@@ -41,7 +41,7 @@ export class DeveloperProfile
 
     /* If you are making your own mod, you can use mod.ts, profileHandler.ts and this file only to make all works, only copy the next code. Is one per profile */
 
-    public exampleDev (container: DependencyContainer): void
+    public profileDev (container: DependencyContainer): void
     {
         this.initialize(container);
         
