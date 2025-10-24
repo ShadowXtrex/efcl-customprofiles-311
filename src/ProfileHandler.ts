@@ -172,7 +172,7 @@ export class ProfileHandler
         return cloneProfile;
     }
 
-    public fullchanges(gameEdition: any, profileData: string): any
+    public fullChanges(gameEdition: any, profileData: string): any
     {
         const cloneProfile = this.initializeClone(gameEdition);
         
