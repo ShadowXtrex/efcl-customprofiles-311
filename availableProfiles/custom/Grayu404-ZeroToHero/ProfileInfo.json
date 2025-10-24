@@ -29,5 +29,6 @@
         "vi":       "Based in SPT Zero to Hero with some personal modifications.\nBy Gray404.",
         "zh-cn":    "Based in SPT Zero to Hero with some personal modifications.\nBy Gray404.",
         "zh-TW":    "Based in SPT Zero to Hero with some personal modifications.\nBy Gray404."
-    }
+    },
+    "gameEdition": "Standard"
 }

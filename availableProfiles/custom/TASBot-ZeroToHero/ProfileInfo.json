@@ -29,5 +29,6 @@
         "vi":       "Based in SPT Zero to Hero but with Sektant outfit.\nBy TASBot.",
         "zh-cn":    "Based in SPT Zero to Hero but with Sektant outfit.\nBy TASBot.",
         "zh-TW":    "Based in SPT Zero to Hero but with Sektant outfit.\nBy TASBot."
-    }
+    },
+    "gameEdition": "Standard"
 }

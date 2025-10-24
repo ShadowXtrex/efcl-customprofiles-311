@@ -1,6 +1,6 @@
 {
     "name": "「Live in Norvinsk」Profile-Elite Veteran",
-    "descriptionLocaleKey": "Imagine that you, as a PMC, have been in Tarkov for a long time and have accumulated rich combat experience and equipment.",
+    "descriptionLocaleKey": "customprofile-linvsk-veteran",
     "description": {
         "ar":       "Imagine that you, as a PMC, have been in Tarkov for a long time and have accumulated rich combat experience and equipment.",
         "cs":       "Imagine that you, as a PMC, have been in Tarkov for a long time and have accumulated rich combat experience and equipment.",
@@ -29,5 +29,6 @@
         "vi":       "Imagine that you, as a PMC, have been in Tarkov for a long time and have accumulated rich combat experience and equipment.",
         "zh-cn":    "想象你作为一个PMC已经在塔科夫混迹很久了，积累了丰富的战斗经验和装备。",
         "zh-TW":    "想像你作為一個PMC已經在塔科夫混跡很久了，累積了豐富的戰鬥經驗和裝備。"
-    }
+    },
+    "gameEdition": "Unheard"
 }

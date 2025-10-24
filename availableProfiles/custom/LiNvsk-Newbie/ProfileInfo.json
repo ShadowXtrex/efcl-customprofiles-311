@@ -1,6 +1,6 @@
 {
     "name": "「Live in Norvinsk」Profile-Lost Grunt",
-    "descriptionLocaleKey": "Lost in Tarkov PMC Grunt, Medium Difficulty, close to the original Unheard start. Includes basic equipment and skills.",
+    "descriptionLocaleKey": "customprofile-linvsk-newbie",
     "description": {
         "ar":       "Lost in Tarkov PMC Grunt, Medium Difficulty, close to the original Unheard start. Includes basic equipment and skills.",
         "cs":       "Lost in Tarkov PMC Grunt, Medium Difficulty, close to the original Unheard start. Includes basic equipment and skills.",
@@ -29,5 +29,6 @@
         "vi":       "Lost in Tarkov PMC Grunt, Medium Difficulty, close to the original Unheard start. Includes basic equipment and skills.",
         "zh-cn":    "迷失在塔科夫的PMC新兵，中等难度，接近正版蓝边开局。包含了基础装备和技能。",
         "zh-TW":    "迷失在塔科夫的PMC新兵，中等難度，接近正版藍邊開局。包含了基礎裝備和技能。"
-    }
+    },
+    "gameEdition": "Unheard"
 }

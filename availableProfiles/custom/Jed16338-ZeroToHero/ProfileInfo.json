@@ -29,5 +29,6 @@
         "vi":       "Based in SPT Zero to Hero using Unheard edition pockets.\nBy Jed16338.",
         "zh-cn":    "Based in SPT Zero to Hero using Unheard edition pockets.\nBy Jed16338.",
         "zh-TW":    "Based in SPT Zero to Hero using Unheard edition pockets.\nBy Jed16338."
-    }
+    },
+    "gameEdition": "Standard"
 }

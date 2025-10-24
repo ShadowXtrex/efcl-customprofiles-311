@@ -29,5 +29,6 @@
         "vi":       "Same as EoD in 'soul' but in caliber 7.xx variation.\nAs SOF5, Double money, Illumination, Lavatory and Workbench at Lv 1.\nBetter ammo, weapons moded, and some skills up to Lv 25.",
         "zh-cn":    "Same as EoD in 'soul' but in caliber 7.xx variation.\nAs SOF5, Double money, Illumination, Lavatory and Workbench at Lv 1.\nBetter ammo, weapons moded, and some skills up to Lv 25.",
         "zh-TW":    "Same as EoD in 'soul' but in caliber 7.xx variation.\nAs SOF5, Double money, Illumination, Lavatory and Workbench at Lv 1.\nBetter ammo, weapons moded, and some skills up to Lv 25."
-    }
+    },
+    "gameEdition": "EoD"
 }

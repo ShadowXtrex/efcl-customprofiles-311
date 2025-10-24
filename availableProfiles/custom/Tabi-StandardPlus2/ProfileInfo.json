@@ -29,5 +29,6 @@
         "vi":       "Standard gear with Gamma SecureContainer. Store clothes unlocked and Hideout Maxed.\nBy Tabi.",
         "zh-cn":    "Standard gear with Gamma SecureContainer. Store clothes unlocked and Hideout Maxed.\nBy Tabi.",
         "zh-TW":    "Standard gear with Gamma SecureContainer. Store clothes unlocked and Hideout Maxed.\nBy Tabi."
-    }
+    },
+    "gameEdition": "Standard"
 }

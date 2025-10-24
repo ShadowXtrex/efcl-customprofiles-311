@@ -20,6 +20,7 @@ import { join } from "path";
 
 
 import { jsonc } from "jsonc";
+import { isBreakStatement } from "typescript";
 
 class ProfileLoader implements IPostDBLoadMod
 {
@@ -91,19 +92,37 @@ class ProfileLoader implements IPostDBLoadMod
         
         // Your profile files location
         const profileData = `${this.mod}/activeProfiles/devel`;
-        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`); // Your profile info
 
-        const profileName       : string                  = profileInfo.name;
-        const profileDescKey    : string                  = profileInfo.descriptionLocaleKey;
-        const profileDescription: Record<string, string>  = profileInfo.description;
+        // Read important data for the profile configuration.
+        const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
 
+        // As you maybe know, is the profile name and will be showed in the Launcher.
+        const profileName       : string                    = profileInfo.name;
+
+        // This one is required for the description. Please do not use as description.
+        const profileDescKey    : string                    = profileInfo.descriptionLocaleKey;
+
+        // This line reads the description for the launcher... But for some reason is not working :)
+        const profileDescription: Record<string, string>    = profileInfo.description;
+
+        // This one is the line to set the description from profileDescription, but as I said, Is not working (only add the DescriptionLocaleKey)
         for (const [locale, description] of Object.entries(profileDescription))
         {
             this.locales.server[locale][profileDescKey] = description;
         }
 
-        // Profile to use as base. If you delete ["Edge Of Darkness"] and write [ will appear the options.
-        const gameEdition = this.templates.profiles["Edge Of Darkness"]; 
+        // This section reads which edition the profile is based on according to the ProfileInfo setting.
+        const selectorKey = new Map<string, string>([
+            ["Standard", "Standard"],
+            ["LeftBehind", "Left Behind"],
+            ["PoE", "Prepare To Escape"],
+            ["EoD", "Edge Of Darkness"],
+            ["Unheard", "Unheard"]
+        ]);
+        
+        const profileClass = selectorKey.get(profileInfo.gameEdition) ?? "Standard";
+        const gameEdition = this.templates.profiles[profileClass]; 
+
         // On this line, use the config with better match to your profile content. Refer to ProfileHandler.ts to see what load every one.
         const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
         this.templates.profiles[profileName] = clonedProfile;
@@ -121,14 +140,22 @@ class ProfileLoader implements IPostDBLoadMod
         const profileName       : string        = profileInfo.name;
         const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
         const profileDescription: string        = profileInfo.description;
-        
+
         for (const [locale, description] of Object.entries(profileDescription))
         {
             this.locales.server[locale][profileDescKey] = description;
         }
 
-        const gameEdition = this.templates.profiles["Edge Of Darkness"];    
+        const selectorKey = new Map<string, string>([
+            ["Standard", "Standard"],
+            ["LeftBehind", "Left Behind"],
+            ["PoE", "Prepare To Escape"],
+            ["EoD", "Edge Of Darkness"],
+            ["Unheard", "Unheard"]
+        ]);
         
+        const profileClass = selectorKey.get(profileInfo.gameEdition) ?? "Standard";
+        const gameEdition = this.templates.profiles[profileClass];
         const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
         this.templates.profiles[profileName] = clonedProfile;
         
@@ -152,8 +179,16 @@ class ProfileLoader implements IPostDBLoadMod
             this.locales.server[locale][profileDescKey] = description;
         }
 
-        const gameEdition = this.templates.profiles["Unheard"];
+        const selectorKey = new Map<string, string>([
+            ["Standard", "Standard"],
+            ["LeftBehind", "Left Behind"],
+            ["PoE", "Prepare To Escape"],
+            ["EoD", "Edge Of Darkness"],
+            ["Unheard", "Unheard"]
+        ]);
         
+        const profileClass = selectorKey.get(profileInfo.gameEdition) ?? "Standard";
+        const gameEdition = this.templates.profiles[profileClass];
         const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
         this.templates.profiles[profileName] = clonedProfile;
 
@@ -176,8 +211,16 @@ class ProfileLoader implements IPostDBLoadMod
             this.locales.server[locale][profileDescKey] = description;
         }
 
-        const gameEdition = this.templates.profiles["Unheard"];
+        const selectorKey = new Map<string, string>([
+            ["Standard", "Standard"],
+            ["LeftBehind", "Left Behind"],
+            ["PoE", "Prepare To Escape"],
+            ["EoD", "Edge Of Darkness"],
+            ["Unheard", "Unheard"]
+        ]);
         
+        const profileClass = selectorKey.get(profileInfo.gameEdition) ?? "Standard";
+        const gameEdition = this.templates.profiles[profileClass];
         const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
         this.templates.profiles[profileName] = clonedProfile;
         
