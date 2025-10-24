@@ -4,6 +4,11 @@ Inspired by the method used by @TheDevilsrevenge but with some important changes
 The mod will load any profile data inside profile1/2/3 folders, but need to have all the files as requirement, like below
 A devProfile is included inside profiledb/developer to learn how to make your own profiles.
 
+The default profiles are:
+- Profile1: SOF5
+- Profile2: SOF7Plus
+- Profile3: Rocky's Standard 2025
+
 The database management is as follows:
 
 ```
