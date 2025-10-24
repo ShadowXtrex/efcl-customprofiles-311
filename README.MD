@@ -1,13 +1,16 @@
 # EFCL-CustomProfiles v4.3.0
 Inspired by the method used by @TheDevilsrevenge but with some important changes to make it work as expected.
 
-The mod will load any profile data inside profile1/2/3 folders, but need to have all the files as requirement, like below
-A devProfile is included inside profiledb/developer to learn how to make your own profiles.
+The mod will load any profile data inside activeProfiles/profile# (# means 1 or 2 or 3) folders, but need to have all the files as requirement, like below
+A special profile to use as playground is inside  is included inside activeProfiles/devel to learn how to make your own profiles.
+mods.ts have a section fully documented to know what the mod do loading stuff.
 
 The default profiles are:
 - Profile1: SOF5
 - Profile2: SOF7Plus
 - Profile3: Rocky's Standard 2025
+
+Some profiles have 2 extra stash lines, this is by desing to avoid issue with other traders and their quests. The old value was 28.
 
 The database management is as follows:
 
@@ -49,7 +52,7 @@ SPT(Root)
 
 equipmentBuilds = pmcPresets 
 
-As optional with the new profiles from LiNvsk, the structure is this: 
+As optional with the new profiles from LiNvsk, the cloneTemplate is: `fullChanges` and the structure is this: 
 modfolder/
 ```
 modfolder/
