@@ -83,7 +83,7 @@ class ProfileLoader implements IPostDBLoadMod
         if (config.Profiles.Profile2)   this.profile2(this.container);
         if (config.Profiles.Profile3)   this.profile3(this.container);
 
-        if (config.profiles.devProfile)  this.develProfile(this.container);
+        if (config.Profiles.devProfile)  this.develProfile(this.container);
     }
 
     public develProfile (container: DependencyContainer): void
@@ -103,7 +103,7 @@ class ProfileLoader implements IPostDBLoadMod
         const profileDescKey    : string                    = profileInfo.descriptionLocaleKey;
 
         // This line reads the description for the launcher... But for some reason is not working :)
-        const profileDescription: Record<string, string>    = profileInfo.description;
+        const profileDescription = profileInfo.description as Record<string, string>;
 
         // This one is the line to set the description from profileDescription, but as I said, Is not working (only add the DescriptionLocaleKey)
         for (const [locale, description] of Object.entries(profileDescription))
@@ -130,7 +130,11 @@ class ProfileLoader implements IPostDBLoadMod
         ])
 
         const handlerType = handlerKey.get(profileInfo.cloneTemplate) ?? "defaultClone";
+
+        // This line call ProfileHandler.ts to make the content of the profile. Do not touch it.
         const clonedProfile = this.PHandler[handlerType](gameEdition, profileData);
+
+        // This one add the profile to the game and to the launcher.
         this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database.`);
@@ -145,7 +149,7 @@ class ProfileLoader implements IPostDBLoadMod
 
         const profileName       : string        = profileInfo.name;
         const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
-        const profileDescription: string        = profileInfo.description;
+        const profileDescription                = profileInfo.description as Record<string, string>;
 
         for (const [locale, description] of Object.entries(profileDescription))
             this.locales.server[locale][profileDescKey] = description;
@@ -185,7 +189,7 @@ class ProfileLoader implements IPostDBLoadMod
         
         const profileName       : string        = profileInfo.name;
         const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
-        const profileDescription: string        = profileInfo.description;
+        const profileDescription                = profileInfo.description as Record<string, string>;
 
         for (const [locale, description] of Object.entries(profileDescription))
             this.locales.server[locale][profileDescKey] = description;
@@ -224,7 +228,7 @@ class ProfileLoader implements IPostDBLoadMod
         
         const profileName       : string        = profileInfo.name;
         const profileDescKey    : string        = profileInfo.descriptionLocaleKey;
-        const profileDescription: string        = profileInfo.description;
+        const profileDescription                = profileInfo.description as Record<string, string>;
 
         for (const [locale, description] of Object.entries(profileDescription))
             this.locales.server[locale][profileDescKey] = description;
