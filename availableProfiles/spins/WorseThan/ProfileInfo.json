@@ -31,5 +31,5 @@
         "zh-TW":    "Profile Description"
     },
     "gameEdition": "Standard",
-    "cloneTemplate": ""
+    "cloneTemplate": "default"
 }

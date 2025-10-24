@@ -30,5 +30,6 @@
         "zh-cn":    "Profile Description",
         "zh-TW":    "Profile Description"
     },
-    "gameEdition": "EoD"
+    "gameEdition": "EoD",
+    "cloneTemplate": "default"
 }
