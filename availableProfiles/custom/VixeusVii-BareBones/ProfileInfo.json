@@ -30,5 +30,6 @@
         "zh-cn":    "Based in SPT Zero to Hero.\nBy VixeusVII.",
         "zh-TW":    "Based in SPT Zero to Hero.\nBy VixeusVII."
     },
-    "gameEdition": "Standard"
+    "gameEdition": "Standard",
+    "cloneTemplate": ""
 }

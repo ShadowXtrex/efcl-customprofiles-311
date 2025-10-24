@@ -30,5 +30,6 @@
         "zh-cn":    "Same as SOF5, but weapons have more mods, and some Gifts from WelcomeGifts are added with the ammo upgrade included.\nOld SOF5 Unheard",
         "zh-TW":    "Same as SOF5, but weapons have more mods, and some Gifts from WelcomeGifts are added with the ammo upgrade included.\nOld SOF5 Unheard"
     },
-    "gameEdition": "Unheard"
+    "gameEdition": "Unheard",
+    "cloneTemplate": ""
 }

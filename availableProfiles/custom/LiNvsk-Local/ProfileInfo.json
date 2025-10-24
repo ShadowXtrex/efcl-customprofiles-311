@@ -30,5 +30,6 @@
         "zh-cn":    "开局较难，适合喜欢挑战的玩家。模拟塔科夫市本地人，拥有较少的物资和技能。",
         "zh-TW":    "開局較難，適合喜歡挑戰的玩家。模擬塔科夫市本地人，擁有較少的物資和技能。"
     },
-    "gameEdition": "Standard"
+    "gameEdition": "Standard",
+    "cloneTemplate": "full"
 }

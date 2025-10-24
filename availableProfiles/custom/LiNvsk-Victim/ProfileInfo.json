@@ -30,5 +30,6 @@
         "zh-cn":    "你是从泰拉集团的实验室中逃脱的受害者。身上除了异常强大的生理技能，什么都没有。",
         "zh-TW":    "你是從泰拉集團的實驗室中逃脫的受害者。身上除了異常強大的生理技能，什麼都沒有。"
     },
-    "gameEdition": "Standard"
+    "gameEdition": "Standard",
+    "cloneTemplate": "full"
 }

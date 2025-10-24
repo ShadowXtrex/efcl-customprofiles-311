@@ -30,5 +30,6 @@
         "zh-cn":    "Same as SOF7Plus but with USEC and BEAR inventory merged in cases.",
         "zh-TW":    "Same as SOF7Plus but with USEC and BEAR inventory merged in cases."
     },
-    "gameEdition": "Unheard"
+    "gameEdition": "Unheard",
+    "cloneTemplate": ""
 }

@@ -30,5 +30,6 @@
         "zh-cn":    "迷失在塔科夫的PMC新兵，中等难度，接近正版蓝边开局。包含了基础装备和技能。",
         "zh-TW":    "迷失在塔科夫的PMC新兵，中等難度，接近正版藍邊開局。包含了基礎裝備和技能。"
     },
-    "gameEdition": "Unheard"
+    "gameEdition": "Unheard",
+    "cloneTemplate": "full"
 }

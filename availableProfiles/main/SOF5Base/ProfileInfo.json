@@ -30,5 +30,6 @@
         "zh-cn":    "Same as EoD in 'soul'.\nDouble money, Illumination, Lavatory and Workbench at Lv 1.\nBetter ammo, weapons moded, and some skills up to Lv 25",
         "zh-TW":    "Same as EoD in 'soul'.\nDouble money, Illumination, Lavatory and Workbench at Lv 1.\nBetter ammo, weapons moded, and some skills up to Lv 25"
     },
-    "gameEdition": "EoD"
+    "gameEdition": "EoD",
+    "cloneTemplate": ""
 }

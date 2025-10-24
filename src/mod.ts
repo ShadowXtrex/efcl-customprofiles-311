@@ -39,6 +39,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         // eslint-disable-next-line @typescript-eslint/no-var-requires
         this.mod = `${require("../package.json").name}`;
+        this.PHandler = new ProfileHandler();
     }
     
     private initialize(container: DependencyContainer):void
@@ -57,7 +58,7 @@ class ProfileLoader implements IPostDBLoadMod
     public postDBLoad(container: DependencyContainer): void
     {
         this.logger = container.resolve<ILogger>("WinstonLogger");
-        this.logger.debug(`[${this.mod}] CustomProfiles Loading... `);
+        this.logger.debug(`[${this.mod}] Loading... `);
 
         this.fSystemSync = container.resolve<FileSystemSync>("FileSystemSync");
         this.container = container;
@@ -82,7 +83,7 @@ class ProfileLoader implements IPostDBLoadMod
         if (config.Profiles.Profile2)   this.profile2(this.container);
         if (config.Profiles.Profile3)   this.profile3(this.container);
 
-        if (config.profiles.developer)  this.develProfile(this.container);
+        if (config.profiles.devProfile)  this.develProfile(this.container);
     }
 
     public develProfile (container: DependencyContainer): void
@@ -90,7 +91,7 @@ class ProfileLoader implements IPostDBLoadMod
         this.initialize(container);
         
         // Your profile files location
-        const profileData = `${this.mod}/activeProfiles/devel`;
+        const profileData = `../activeProfiles/devel`;
 
         // Read important data for the profile configuration.
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
@@ -106,24 +107,30 @@ class ProfileLoader implements IPostDBLoadMod
 
         // This one is the line to set the description from profileDescription, but as I said, Is not working (only add the DescriptionLocaleKey)
         for (const [locale, description] of Object.entries(profileDescription))
-        {
             this.locales.server[locale][profileDescKey] = description;
-        }
 
         // This section reads which edition the profile is based on according to the ProfileInfo setting.
-        const selectorKey = new Map<string, string>([
+        const editionKey = new Map<string, string>([
             ["Standard", "Standard"],
             ["LeftBehind", "Left Behind"],
             ["PoE", "Prepare To Escape"],
             ["EoD", "Edge Of Darkness"],
             ["Unheard", "Unheard"]
         ]);
-        
-        const profileClass = selectorKey.get(profileInfo.gameEdition) ?? "Standard";
-        const gameEdition = this.templates.profiles[profileClass]; 
 
-        // On this line, use the config with better match to your profile content. Refer to ProfileHandler.ts to see what load every one.
-        const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
+        const profileClass = editionKey.get(profileInfo.gameEdition) ?? "Standard";
+        const gameEdition = this.templates.profiles[profileClass];
+
+        // On this section, use the config with better match to your profile content. Refer to ProfileHandler.ts to see what load every one.
+        const handlerKey = new Map<string, string>([
+            ["default", "defaultClone"],
+            ["basic", "basicClone"],
+            ["noPlus", "noPlusClone"],
+            ["full", "fullChanges"]
+        ])
+
+        const handlerType = handlerKey.get(profileInfo.cloneTemplate) ?? "defaultClone";
+        const clonedProfile = this.PHandler[handlerType](gameEdition, profileData);
         this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database.`);
@@ -133,7 +140,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         this.initialize(container);
 
-        const profileData = `${this.mod}/activeProfiles/profile1`;
+        const profileData = `../activeProfiles/profile1`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
 
         const profileName       : string        = profileInfo.name;
@@ -141,11 +148,9 @@ class ProfileLoader implements IPostDBLoadMod
         const profileDescription: string        = profileInfo.description;
 
         for (const [locale, description] of Object.entries(profileDescription))
-        {
             this.locales.server[locale][profileDescKey] = description;
-        }
 
-        const selectorKey = new Map<string, string>([
+        const editionKey = new Map<string, string>([
             ["Standard", "Standard"],
             ["LeftBehind", "Left Behind"],
             ["PoE", "Prepare To Escape"],
@@ -153,9 +158,18 @@ class ProfileLoader implements IPostDBLoadMod
             ["Unheard", "Unheard"]
         ]);
         
-        const profileClass = selectorKey.get(profileInfo.gameEdition) ?? "Standard";
+        const profileClass = editionKey.get(profileInfo.gameEdition) ?? "Standard";
         const gameEdition = this.templates.profiles[profileClass];
-        const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
+
+        const handlerKey = new Map<string, string>([
+            ["default", "defaultClone"],
+            ["basic", "basicClone"],
+            ["noPlus", "noPlusClone"],
+            ["full", "fullChanges"]
+        ])
+
+        const handlerType = handlerKey.get(profileInfo.cloneTemplate) ?? "defaultClone";
+        const clonedProfile = this.PHandler[handlerType](gameEdition, profileData);
         this.templates.profiles[profileName] = clonedProfile;
         
 
@@ -166,7 +180,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         this.initialize(container);
 
-        const profileData = `${this.mod}/activeProfiles/profile2`;
+        const profileData = `../activeProfiles/profile2`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
         const profileName       : string        = profileInfo.name;
@@ -174,11 +188,9 @@ class ProfileLoader implements IPostDBLoadMod
         const profileDescription: string        = profileInfo.description;
 
         for (const [locale, description] of Object.entries(profileDescription))
-        {
             this.locales.server[locale][profileDescKey] = description;
-        }
 
-        const selectorKey = new Map<string, string>([
+        const editionKey = new Map<string, string>([
             ["Standard", "Standard"],
             ["LeftBehind", "Left Behind"],
             ["PoE", "Prepare To Escape"],
@@ -186,9 +198,18 @@ class ProfileLoader implements IPostDBLoadMod
             ["Unheard", "Unheard"]
         ]);
         
-        const profileClass = selectorKey.get(profileInfo.gameEdition) ?? "Standard";
+        const profileClass = editionKey.get(profileInfo.gameEdition) ?? "Standard";
         const gameEdition = this.templates.profiles[profileClass];
-        const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
+
+        const handlerKey = new Map<string, string>([
+            ["default", "defaultClone"],
+            ["basic", "basicClone"],
+            ["noPlus", "noPlusClone"],
+            ["full", "fullChanges"]
+        ])
+
+        const handlerType = handlerKey.get(profileInfo.cloneTemplate) ?? "defaultClone";
+        const clonedProfile = this.PHandler[handlerType](gameEdition, profileData);
         this.templates.profiles[profileName] = clonedProfile;
 
         this.logger.success(`Added profile [${profileName}] to the database`);
@@ -198,7 +219,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         this.initialize(container);
 
-        const profileData = `${this.mod}/activeProfiles/profile3`;
+        const profileData = `../activeProfiles/profile3`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
         const profileName       : string        = profileInfo.name;
@@ -206,11 +227,9 @@ class ProfileLoader implements IPostDBLoadMod
         const profileDescription: string        = profileInfo.description;
 
         for (const [locale, description] of Object.entries(profileDescription))
-        {
             this.locales.server[locale][profileDescKey] = description;
-        }
 
-        const selectorKey = new Map<string, string>([
+        const editionKey = new Map<string, string>([
             ["Standard", "Standard"],
             ["LeftBehind", "Left Behind"],
             ["PoE", "Prepare To Escape"],
@@ -218,9 +237,18 @@ class ProfileLoader implements IPostDBLoadMod
             ["Unheard", "Unheard"]
         ]);
         
-        const profileClass = selectorKey.get(profileInfo.gameEdition) ?? "Standard";
+        const profileClass = editionKey.get(profileInfo.gameEdition) ?? "Standard";
         const gameEdition = this.templates.profiles[profileClass];
-        const clonedProfile = this.PHandler.defaultClone(gameEdition, profileData);
+
+        const handlerKey = new Map<string, string>([
+            ["default", "defaultClone"],
+            ["basic", "basicClone"],
+            ["noPlus", "noPlusClone"],
+            ["full", "fullChanges"]
+        ])
+
+        const handlerType = handlerKey.get(profileInfo.cloneTemplate) ?? "defaultClone";
+        const clonedProfile = this.PHandler[handlerType](gameEdition, profileData);
         this.templates.profiles[profileName] = clonedProfile;
         
         this.logger.success(`Added profile [${profileName}] to the database`);

@@ -30,5 +30,6 @@
         "zh-cn":    "Rocky's Standard 2025.",
         "zh-TW":    "Rocky's Standard 2025."
     },
-    "gameEdition": "Standard"
+    "gameEdition": "Standard",
+    "cloneTemplate": "basic"
 }

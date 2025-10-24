@@ -30,5 +30,6 @@
         "zh-cn":    "Same as Standard Edition in 'soul' but with part of the SOF7 stuff.\nBy Tabi.",
         "zh-TW":    "Same as Standard Edition in 'soul' but with part of the SOF7 stuff.\nBy Tabi."
     },
-    "gameEdition": "Standard"
+    "gameEdition": "Standard",
+    "cloneTemplate": "noPlus"
 }

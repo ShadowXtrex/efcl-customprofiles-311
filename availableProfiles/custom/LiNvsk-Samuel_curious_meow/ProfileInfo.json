@@ -30,5 +30,6 @@
         "zh-cn":    "预设制作者自己的开局档案，因为用来测试时使用，各种库存积累都很多，开局非常容易，近乎作弊。",
         "zh-TW":    "預設製作者自己的開局檔案，因為用來測試時使用，各種庫存累積都很多，開局非常容易，近乎作弊。"
     },
-    "gameEdition": "Unheard"
+    "gameEdition": "Unheard",
+    "cloneTemplate": "full"
 }

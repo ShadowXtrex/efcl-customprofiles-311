@@ -30,5 +30,6 @@
         "zh-cn":    "Same as Standard account but with the Secure Container Gamma.\nBy Tabi.",
         "zh-TW":    "Same as Standard account but with the Secure Container Gamma.\nBy Tabi."
     },
-    "gameEdition": "Standard"
+    "gameEdition": "Standard",
+    "cloneTemplate": "noPlus"
 }
