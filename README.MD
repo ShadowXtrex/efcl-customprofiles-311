@@ -11,6 +11,7 @@ The default profiles are:
 - Profile3: Rocky's Standard 2025
 
 Some profiles have 2 extra stash lines, this is by desing to avoid issue with other traders and their quests. The old value was 28.
+The faction folders are in lowered case to avoid issues with linux systems.
 
 The database management is as follows:
 
@@ -18,12 +19,12 @@ The database management is as follows:
 modfolder/
 └─── activeProfiles
     └─── devel
-        ├─── BEAR/
+        ├─── bear/
             ├─── Inventory.json  <- Inventory items.
             ├─── Skills.json     <- Skills and masteries.
             ├─── Customisation.json      <- Suits unlocked
             └─── Info.json       <- Character info, like starting level, version, etc.
-        ├─── USEC/
+        ├─── usec/
             ├─── Inventory.json  <- Inventory items.
             ├─── Skills.json     <- Skills and masteries.
             ├─── Customisation.json      <- Suits unlocked
@@ -58,11 +59,11 @@ modfolder/
 modfolder/
 └─── activeProfiles
     └─── <profile1/2/3>
-        ├─── BEAR/
+        ├─── bear/
             ├─── Inventory.json  <- Inventory items.
             ├─── Skills.json     <- Skills and masteries.
             └─── Customisation.json      <- Suits unlocked
-        ├─── USEC/
+        ├─── usec/
             ├─── Inventory.json  <- Inventory items.
             ├─── Skills.json     <- Skills and masteries.
             └─── Customisation.json      <- Suits unlocked
