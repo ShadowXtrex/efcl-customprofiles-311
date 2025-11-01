@@ -249,7 +249,20 @@
             "lastRecipe": "",
             "level": 1,
             "passiveBonusesEnabled": true,
-            "slots": [],
+            "slots": [
+                {
+                    "locationIndex": 0,
+                    "item": [
+                        {
+                            "_id": "69058c776501746778034920",
+                            "_tpl": "64d0b40fbe2eed70e254e2d4",
+                            "upd": {
+                                "SpawnedInSession": true
+                            }
+                        }
+                    ]
+                }
+            ],
             "type": 27
         }
     ],
