@@ -11,6 +11,6 @@
         "Profile2":     true,
         "Profile3":     true,
 
-        "devProfile":   true    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
+        "devProfile":   false    // Developer profile. You can use that to make your own profile. Also you can ask to add to this mod (if you want ofc).
     }
 }
