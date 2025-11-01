@@ -62,6 +62,7 @@ class ProfileLoader implements IPostDBLoadMod
         if (sptlb)
         {
             this.logger.error(`[${this.mod}] ERROR - SPT-Leaderboard detected. Uninstall that mod or uninstall this mod.`)
+            throw new Error();
         }
 
     }
@@ -108,7 +109,7 @@ class ProfileLoader implements IPostDBLoadMod
         this.initialize(container);
         
         // Your profile files location
-        const profileData = `../activeProfiles/devel`;
+        const profileData = `../profiles/devel`;
 
         // Read important data for the profile configuration.
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
@@ -161,7 +162,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         this.initialize(container);
 
-        const profileData = `../activeProfiles/profile1`;
+        const profileData = `../profiles/profile1`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
 
         const profileName       : string        = profileInfo.name;
@@ -201,7 +202,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         this.initialize(container);
 
-        const profileData = `../activeProfiles/profile2`;
+        const profileData = `../profiles/profile2`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
         const profileName       : string        = profileInfo.name;
@@ -240,7 +241,7 @@ class ProfileLoader implements IPostDBLoadMod
     {
         this.initialize(container);
 
-        const profileData = `../activeProfiles/profile3`;
+        const profileData = `../profiles/profile3`;
         const profileInfo = this.loadData(`${profileData}/ProfileInfo.json`);
         
         const profileName       : string        = profileInfo.name;
