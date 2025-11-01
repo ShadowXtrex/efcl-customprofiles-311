@@ -1,25 +1,58 @@
 {
-    "equipment": "b49afab45e99753abe34246e",
+    "equipment": "5fe49444ae6628187a2e77b8",
     "fastPanel": {},
+    "favoriteItems": [],
     "hideoutAreaStashes": {
+        "16": "5d494a295b56502f18c98a08",
         "24": "63db64cbf9963741dc0d741f",
-        "25": "640b2d867f4185aa520d08ba"
+        "25": "640b2d867f4185aa520d08ba",
+        "26": "65e5bb1713227bb7690cea0a",
+        "27": "66c5bfd48a24042f1006eadc"
     },
-    "items": [
-        {
-            "_id": "b49afab45e99753abe34246e",
+    "items": [{
+            "_id": "5fe49444ae6628187a2e77b8",
             "_tpl": "55d7217a4bdc2d86028b456d"
         },
         {
-            "_id": "3b30ab2f9d435b821cc978e7",
-            "_tpl": "665ee77ccf2d642e98220bca",
-            "parentId": "b49afab45e99753abe34246e",
-            "slotId": "SecuredContainer"
+            "_id": "66c5bfd48a24042f1006eadc",
+            "_tpl": "66740c3739b9da6ce402ee65"
         },
         {
-            "_id": "9877335d43fce8a6da85c955",
+            "_id": "5d494a295b56502f18c98a08",
+            "_tpl": "6542435ea57eea37ed6562f0"
+        },
+        {
+            "_id": "640b2d867f4185aa520d08ba",
+            "_tpl": "64381b6e44b37a080d0245b9"
+        },
+        {
+            "_id": "65e5bb1713227bb7690cea0a",
+            "_tpl": "65e5957613227bb7690ce9f6"
+        },
+        {
+            "_id": "676db384777490e23c45b657",
+            "_tpl": "673c7b00cbf4b984b5099181"
+        },
+        {
+            "_id": "6905af840f8723626403b0be",
+            "_tpl": "55d7217a4bdc2d86028b456d",
+            "parentId": "65e5bb1713227bb7690cea0a",
+            "slotId": "Stand1"
+        },
+        {
+            "_id": "6905af840f8723626403b0bf",
             "_tpl": "65e080be269cbd5c5005e529",
-            "parentId": "b49afab45e99753abe34246e",
+            "parentId": "6905af840f8723626403b0be",
+            "slotId": "Pockets"
+        },
+        {
+            "_id": "63db64cbf9963741dc0d741f",
+            "_tpl": "64381b6e44b37a080d0245b9"
+        },
+        {
+            "_id": "6905af840f8723626403b0c0",
+            "_tpl": "65e080be269cbd5c5005e529",
+            "parentId": "5fe49444ae6628187a2e77b8",
             "slotId": "Pockets"
         },
         {
@@ -37,6 +70,10 @@
         {
             "_id": "60dca3da42ad9b706b369aca",
             "_tpl": "602543c13fee350cd564d032"
+        },
+        {
+            "_id": "6905af840f8723626403b0c1",
+            "_tpl": "5963866b86f7747bfa1c4462"
         },
         {
             "_id": "9fee1bebca46b2475de825dd",
@@ -102,7 +139,7 @@
                 "StackObjectsCount": 1,
                 "Tag": {
                     "Color": 0,
-                    "Name": ""
+                    "Name": "Fuel"
                 }
             }
         },
@@ -12851,14 +12888,6 @@
             }
         },
         {
-            "_id": "ff1a89f282a4724da2e106f4",
-            "_tpl": "64381b6e44b37a080d0245b9"
-        },
-        {
-            "_id": "0a48eff714986479d4cc95dc",
-            "_tpl": "64381b6e44b37a080d0245b9"
-        },
-        {
             "_id": "a7406134e14b49660e270e0a",
             "_tpl": "5ab8e79e86f7742d8b372e78",
             "upd": {
@@ -13690,14 +13719,6 @@
             "slotId": "front_plate"
         },
         {
-            "_id": "47e34d74d59f7508cc0531de",
-            "_tpl": "64381b6e44b37a080d0245b9"
-        },
-        {
-            "_id": "cead680a42d7d6d465b03012",
-            "_tpl": "64381b6e44b37a080d0245b9"
-        },
-        {
             "_id": "9011caafc1850d929b233d81",
             "_tpl": "5449016a4bdc2d6f028b456f",
             "parentId": "707b998d525ffb0117c16846",
@@ -13771,14 +13792,6 @@
             "upd": {
                 "StackObjectsCount": 500000
             }
-        },
-        {
-            "_id": "63db64cbf9963741dc0d741f",
-            "_tpl": "64381b6e44b37a080d0245b9"
-        },
-        {
-            "_id": "640b2d867f4185aa520d08ba",
-            "_tpl": "64381b6e44b37a080d0245b9"
         },
         {
             "_id": "02250055331181983817d52c",
@@ -13861,9 +13874,9 @@
             }
         }
     ],
-    "sortingTable": "60dca3da42ad9b706b369aca",
     "questRaidItems": "5fe49444ae6628187a2e78b9",
     "questStashItems": "5fe49444ae6628187a2e78ba",
+    "sortingTable": "60dca3da42ad9b706b369aca",
     "stash": "5fe49444ae6628187a2e78b8",
     "hideoutCustomizationStashId": "676db384777490e23c45b657"
 }

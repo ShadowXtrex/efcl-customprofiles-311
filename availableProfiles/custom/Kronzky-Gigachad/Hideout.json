@@ -42,7 +42,41 @@
             "lastRecipe": "",
             "level": 3,
             "passiveBonusesEnabled": true,
-            "slots": [],
+            "slots": [
+                {
+                    "locationIndex": 0,
+                    "item": [
+                        {
+                            "_id": "6905a7f6571a170e040357b8",
+                            "_tpl": "5d1b371186f774253763a656",
+                            "upd": {
+                                "StackObjectsCount": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "locationIndex": 1
+                },
+                {
+                    "locationIndex": 2
+                },
+                {
+                    "locationIndex": 3
+                },
+                {
+                    "locationIndex": 4
+                },
+                {
+                    "locationIndex": 5
+                },
+                {
+                    "locationIndex": 6
+                },
+                {
+                    "locationIndex": 7
+                }
+            ],
             "type": 4
         }, {
             "active": true,
