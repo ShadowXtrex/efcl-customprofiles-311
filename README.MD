@@ -10,6 +10,13 @@ The default profiles are:
 - Profile2: SOF7Plus
 - Profile3: Rocky's Standard 2025
 
+To change a profile you need to:
+- Delete all content of one or all profiles# folders.
+- Copy the content of one of the profiles where are inside availableProfiles folder
+  - Example: Delete all file/folders content inside activeProfiles/profile1
+  - Go to availableProfiles/Kronzky-Gigachad/ and copy all folder content.
+  - Paste it inside activeProfiles/profile1
+
 Some profiles have 2 extra stash lines, this is by desing to avoid issue with other traders and their quests. The old value was 28.
 The faction folders are in lowered case to avoid issues with linux systems.
 
