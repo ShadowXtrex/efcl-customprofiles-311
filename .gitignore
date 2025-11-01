@@ -9,3 +9,4 @@ build.mjs
 .eslintrc.json
 profiles.json
 /dist
+/need_check
