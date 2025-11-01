@@ -20,6 +20,7 @@ import { join } from "path";
 
 
 import { jsonc } from "jsonc";
+import { PreSptModLoader } from "@spt/loaders/PreSptModLoader";
 
 class ProfileLoader implements IPostDBLoadMod
 {
@@ -27,6 +28,7 @@ class ProfileLoader implements IPostDBLoadMod
     private databaseServer: DatabaseServer;
     private templates: ITemplates;
     private locales: ILocaleBase;
+    private preSptModLoader: PreSptModLoader;
 
     private mod: string;
     private logger: ILogger;
@@ -44,10 +46,24 @@ class ProfileLoader implements IPostDBLoadMod
     
     private initialize(container: DependencyContainer):void
     {
-        this.logger =   container.resolve<ILogger>("WinstonLogger");
-        this.databaseServer =   container.resolve<DatabaseServer>("DatabaseServer");
-        this.templates  =   this.databaseServer.getTables().templates;
-        this.locales    =   this.databaseServer.getTables().locales;
+        this.logger = this.container.resolve<ILogger>("WinstonLogger");
+        this.databaseServer = this.container.resolve<DatabaseServer>("DatabaseServer");
+        this.templates = this.databaseServer.getTables().templates;
+        this.locales = this.databaseServer.getTables().locales;
+    }
+
+    private modDetection()
+    {
+        this.logger = this.container.resolve<ILogger>("WinstonLogger");
+        this.preSptModLoader = this.container.resolve<PreSptModLoader>("PreSptModLoader");
+
+        const sptlb = this.preSptModLoader.getImportedModsNames().includes("SPT-Leaderboard");
+        
+        if (sptlb)
+        {
+            this.logger.error(`[${this.mod}] ERROR - SPT-Leaderboard detected. Uninstall that mod or uninstall this mod.`)
+        }
+
     }
 
     private loadData(path:string):any
@@ -62,7 +78,8 @@ class ProfileLoader implements IPostDBLoadMod
 
         this.fSystemSync = container.resolve<FileSystemSync>("FileSystemSync");
         this.container = container;
-    
+        this.modDetection();
+        
         this.coreCfg = container.resolve<ConfigServer>("ConfigServer").getConfig<ICoreConfig>(ConfigTypes.CORE);
         const profBL = this.coreCfg.features.createNewProfileTypesBlacklist;
         const config = jsonc.parse(this.fSystemSync.read(path.resolve(__dirname, "../config.jsonc")));
